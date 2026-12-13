@@ -2,6 +2,9 @@
 
 > Leo Chai is a software engineer working on AI systems and agent automation. The [OpenProjects](https://github.com/TheLeoChai/openprojects) MCP hub shares project context and delegates work across coding agents.
 
+Profiles: [GitHub](https://github.com/theleochai), [LinkedIn](https://www.linkedin.com/in/leochai/).
+Outside work: the Split Alice keyboard design, recipes and photography.
+
 ## English
 
 - [Home](https://theleochai.github.io/leochai-website/)

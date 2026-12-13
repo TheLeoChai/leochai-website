@@ -10,38 +10,32 @@
 
 XIAO ESP32S3 把音频分段写入 microSD 卡，用指示灯显示状态。按下按钮还可以拍照。文件先在卡上排队，桌面电脑关机时也能继续录音。
 
-<figure class="flow"><figcaption>示意图</figcaption><ol><li>麦克风</li><li>ESP32-S3</li><li>存储卡上的分段录音</li></ol></figure>
-
 ## 外壳与接口
 
 给充电插头留出开口，还得考虑旁边的卡能不能取出来。开口稍微挪一点，剩下的壳壁厚度也会变。量过电池后，我把内部平台降低了。V4C 还为模块设计了专用安装位，加上了麦克风密封件和导光柱。
 
 这些图展示的是 CAD 设计。麦克风响应、指示灯亮度、磁吸力和夹在衣物上会不会滑动，都还需要实物验证。
 
-<figure class="flow"><figcaption>示意图</figcaption><ol><li>电池实测尺寸</li><li>调低平台</li><li>检查插拔空间</li></ol></figure>
-
 ## 任务队列
 
 网络存储设备接收录音，给每份录音排好处理任务。桌面电脑有时没开机，显卡也要处理交互请求，所以处理程序每次只在一定期限内认领任务。即使中途离线，任务也能在租期结束后重新被认领。
 
-<figure class="flow"><figcaption>示意图</figcaption><ol><li>录音文件</li><li>持久化队列</li><li>桌面处理程序</li></ol></figure>
+<figure class="flow"><figcaption>一个任务的几种状态</figcaption><dl><dt>ready</dt><dd>等待认领</dd><dt>leased</dt><dd>已被限时认领。租期一过，可以重新认领。</dd><dt>blocked</dt><dd>等前一个任务完成</dd><dt>succeeded</dt><dd>已完成并返回结果</dd><dt>dead</dt><dd>重试次数用完，不再尝试</dd></dl><small>状态名来自代码。</small></figure>
 
 ## 语音转写
 
 要从一句话找回录音，光有文字还不够。桌面程序先找出有人说话的区间，区分不同说话人，再转写语音，把每个词对齐到录音里的时间点。服务端将片段整理成事件，还能生成每日回顾。如果有录音晚到，已经处理过的那一天也能重新整理。
 
-<figure class="flow"><figcaption>示意图</figcaption><ol><li>语音区间</li><li>转写与时间对齐</li><li>带时间戳的片段</li></ol></figure>
+<figure class="flow"><figcaption>一段录音会产生哪些任务</figcaption><dl><dt>transcribe_chunk</dt><dd>把一段音频转成带时间的文字</dd><dt>embed</dt><dd>让它可以按语义检索</dd><dt>summarize_episode</dt><dd>概括一段对话的内容</dd><dt>daily_recap</dt><dd>整理当天的回顾</dd></dl><small>代码中的四种任务类型。</small></figure>
 
 ## 记忆检索
 
 记得原话时可以搜关键词，只记得大意时可以按语义查，再用时间缩小范围。即使暂时无法生成语义向量，关键词和日期仍然可用。助手拿到相关片段后，就有了可以追溯的回答依据。
 
-<figure class="flow"><figcaption>示意图</figcaption><ol><li>问题与时间范围</li><li>记忆检索</li><li>录音片段与出处</li></ol></figure>
+<figure class="flow"><figcaption>一次检索会返回什么</figcaption><dl><dt>results</dt><dd>匹配的片段</dd><dt>parsed</dt><dd>对问题和日期的理解</dd><dt>degraded</dt><dd>哪些功能当时不可用，例如语义向量</dd><dt>evidence_strength</dt><dd>匹配结果能在多大程度上支持回答</dd></dl><small>字段名来自代码。</small></figure>
 
 ## 微信与 Discord
 
 微信消息经腾讯 iLink 进入 Hermes，再由适配器转给 Peak。这样，我从微信切到自己的 Discord 专用通道时，仍由 Peak 管理对话历史、模型选择和记忆检索。共享聊天走单独的通道。
 
 微信语音由桌面电脑转成文字。回复也可以合成语音，必要时退回文字。语音桥接已经过验证，手机端播放和在实际对话中切换回复模式仍待确认。
-
-<figure class="flow"><figcaption>示意图</figcaption><ol><li>微信语音</li><li>桌面转写</li><li>Peak</li><li>文字或语音回复</li></ol></figure>
