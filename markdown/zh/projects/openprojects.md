@@ -18,16 +18,37 @@ OpenProjects 是这个工具的公开版本。
 
 智能体会执行终端命令，其中有些不能不看就放行。可选的规则会先检查每条命令，连脚本和引号里的内容也会读，把危险命令包进另一条命令里也藏不住。
 
-<figure class="flow"><figcaption>规则给出的判断</figcaption><dl><dt>npm test</dt><dd>放行</dd><dt>git push origin search-fix</dt><dd>请示主智能体</dd><dt>bash -c "cd web &amp;&amp; git push --force origin main"</dt><dd>请示真人</dd><dt>git commit -m "never git push --force origin main"</dt><dd>放行，这些字只出现在提交说明里</dd><dt>cat ~/.codex/auth.json</dt><dd>拒绝，文件里存着登录凭证</dd></dl><small><a href="https://github.com/TheLeoChai/openprojects/blob/b7dc9aba0cd89beeed2339e7857c9d65eba273bc/src/policy/evaluate.ts">src/policy/evaluate.ts</a> 的输出。这些命令只做了检查，没有执行。</small></figure>
+**规则给出的判断**
+
+- `npm test`: 放行
+- `git push origin search-fix`: 请示主智能体
+- `bash -c "cd web && git push --force origin main"`: 请示真人
+- `git commit -m "never git push --force origin main"`: 放行，这些字只出现在提交说明里
+- `cat ~/.codex/auth.json`: 拒绝，文件里存着登录凭证
+
+[src/policy/evaluate.ts](https://github.com/TheLeoChai/openprojects/blob/b7dc9aba0cd89beeed2339e7857c9d65eba273bc/src/policy/evaluate.ts) 的输出。这些命令只做了检查，没有执行。
 
 ## 哪些组合实际跑过
 
 不同命令行工具启动会话、处理登录的方式各有差异。公开文档写明了哪些已经实际跑过，哪些只有代码。
 
-<figure class="flow"><figcaption>1.0 版的状态</figcaption><dl><dt class="plain">Claude Code、Codex、Antigravity</dt><dd>作为发起方和执行方都实际测试过</dd><dt class="plain">Cursor、Gemini CLI</dt><dd>已有代码，尚未测试</dd></dl><small>来自公开仓库的 README。</small></figure>
+**1.0 版的状态**
+
+- **Claude Code、Codex、Antigravity**: 作为发起方和执行方都实际测试过
+- **Cursor、Gemini CLI**: 已有代码，尚未测试
+
+来自公开仓库的 README。
 
 ## 崩溃之后怎样清理
 
 中枢如果被强行结束，它启动的智能体可能还在运行。下一个中枢启动时会读取归属记录，逐个判断这些遗留进程。光看进程编号不够，因为系统可能已经把这个编号分给了别的程序。
 
-<figure class="flow"><figcaption>下一个中枢怎样处理</figcaption><dl><dt class="plain">确认无人管理</dt><dd>连同它启动的子进程一起结束</dd><dt class="plain">已经退出</dt><dd>清掉记录</dd><dt class="plain">编号已被占用</dt><dd>不动新进程，只清掉记录</dd><dt class="plain">属于另一个运行中的中枢</dt><dd>不动它</dd><dt class="plain">无法确认</dt><dd>只报告，不结束任何进程</dd></dl><small>来自 <a href="https://github.com/TheLeoChai/openprojects/blob/b7dc9aba0cd89beeed2339e7857c9d65eba273bc/src/adapter-owners.ts">src/adapter-owners.ts</a>。</small></figure>
+**下一个中枢怎样处理**
+
+- **确认无人管理**: 连同它启动的子进程一起结束
+- **已经退出**: 清掉记录
+- **编号已被占用**: 不动新进程，只清掉记录
+- **属于另一个运行中的中枢**: 不动它
+- **无法确认**: 只报告，不结束任何进程
+
+来自 [src/adapter-owners.ts](https://github.com/TheLeoChai/openprojects/blob/b7dc9aba0cd89beeed2339e7857c9d65eba273bc/src/adapter-owners.ts)。
