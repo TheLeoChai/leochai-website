@@ -2,7 +2,7 @@
 
 取回结果只需要读取文件的权限。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/gpu-worker-artifacts/)
+[网页版本](https://www.leochai.com/zh/notes/gpu-worker-artifacts/)
 
 2026-09-25
 

@@ -2,7 +2,7 @@
 
 The December renders show the halves together and apart.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/split-alice-angles/)
+[Web version](https://www.leochai.com/notes/split-alice-angles/)
 
 2026-12-04
 

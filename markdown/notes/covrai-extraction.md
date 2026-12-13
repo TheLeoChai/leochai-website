@@ -2,7 +2,7 @@
 
 Job sites put the same information in different places.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/covrai-extraction/)
+[Web version](https://www.leochai.com/notes/covrai-extraction/)
 
 2024-09-07
 

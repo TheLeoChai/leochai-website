@@ -2,7 +2,7 @@
 
 The Python entry point shows how far the archived code goes.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/f-hacks-archive/)
+[Web version](https://www.leochai.com/notes/f-hacks-archive/)
 
 2020-06-20
 

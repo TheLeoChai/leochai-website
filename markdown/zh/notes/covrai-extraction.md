@@ -2,7 +2,7 @@
 
 同一类职位信息，在不同网站上可能放在完全不同的位置。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/covrai-extraction/)
+[网页版本](https://www.leochai.com/zh/notes/covrai-extraction/)
 
 2024-09-07
 

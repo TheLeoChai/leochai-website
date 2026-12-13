@@ -2,7 +2,7 @@
 
 运算结果也得按输入时选定的参数做规格化。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/pyfloat-normalization/)
+[网页版本](https://www.leochai.com/zh/notes/pyfloat-normalization/)
 
 2024-05-28
 

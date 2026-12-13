@@ -2,7 +2,7 @@
 
 A follow-up question needs the context of the first reply.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/openprojects-discussion/)
+[Web version](https://www.leochai.com/notes/openprojects-discussion/)
 
 2026-08-26
 

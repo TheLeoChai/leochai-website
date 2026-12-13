@@ -2,7 +2,7 @@
 
 A useful recall test needs questions with no relevant memory.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/ai-society-recall/)
+[Web version](https://www.leochai.com/notes/ai-society-recall/)
 
 2026-11-28
 

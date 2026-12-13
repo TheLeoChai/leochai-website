@@ -2,7 +2,7 @@
 
 A signup change touched both the web app and the browser extension.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/covrai-verification/)
+[Web version](https://www.leochai.com/notes/covrai-verification/)
 
 2025-01-14
 

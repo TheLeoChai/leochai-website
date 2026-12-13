@@ -2,7 +2,7 @@
 
 A wearable recorder and a local search system that let me ask about past conversations in WeChat or Discord and trace answers back to recordings.
 
-[Web version](https://theleochai.github.io/leochai-website/projects/peak/)
+[Web version](https://www.leochai.com/projects/peak/)
 
 Sometimes I remember the exact words. Other times I can place the conversation on a particular day but only remember the gist. I built Peak so either clue could lead me back to the same stretch of audio.
 

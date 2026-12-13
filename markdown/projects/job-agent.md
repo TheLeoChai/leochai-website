@@ -2,7 +2,7 @@
 
 A personal job search assistant that ranks listings and prepares applications for my approval.
 
-[Web version](https://theleochai.github.io/leochai-website/projects/job-agent/)
+[Web version](https://www.leochai.com/projects/job-agent/)
 
 The same opening can show up on several job boards. I built Job Agent to review it once. It normalizes incoming listings, removes duplicates and saves both the postings and my decisions in SQLite.
 

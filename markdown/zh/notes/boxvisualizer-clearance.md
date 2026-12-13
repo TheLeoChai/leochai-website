@@ -2,7 +2,7 @@
 
 加入手动编辑功能后，判断箱子能不能放下，还得看间距是否足够。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/boxvisualizer-clearance/)
+[网页版本](https://www.leochai.com/zh/notes/boxvisualizer-clearance/)
 
 2026-04-08
 

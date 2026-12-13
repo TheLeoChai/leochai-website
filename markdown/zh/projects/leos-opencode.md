@@ -2,7 +2,7 @@
 
 我给 OpenCode 加了提前压缩上下文的功能，也恢复了 DiveIn，让追问有独立的对话记录。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/projects/leos-opencode/)
+[网页版本](https://www.leochai.com/zh/projects/leos-opencode/)
 
 代码还没改完，长对话就可能先碰到模型的上下文上限。我给 OpenCode 加了一条处理路径，在触及上限前就压缩对话。公开分支里有针对这项功能的测试。
 

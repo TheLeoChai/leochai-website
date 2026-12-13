@@ -1,723 +1,713 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://theleochai.github.io/leochai-website/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/" />
+    <loc>https://www.leochai.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/" />
+    <loc>https://www.leochai.com/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/" />
+    <loc>https://www.leochai.com/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/" />
+    <loc>https://www.leochai.com/zh/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/blog/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/blog/" />
+    <loc>https://www.leochai.com/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/blog/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/blog/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/blog/" />
+    <loc>https://www.leochai.com/zh/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/blog/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/recipes/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/recipes/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/recipes/" />
+    <loc>https://www.leochai.com/ask/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/ask/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/ask/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/recipes/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/recipes/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/recipes/" />
+    <loc>https://www.leochai.com/zh/ask/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/ask/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/ask/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/ask/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/ask/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/ask/" />
+    <loc>https://www.leochai.com/little-world/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/little-world/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/little-world/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/ask/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/ask/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/ask/" />
+    <loc>https://www.leochai.com/zh/little-world/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/little-world/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/little-world/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/little-world/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/little-world/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/little-world/" />
+    <loc>https://www.leochai.com/projects/ai-society/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/ai-society/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/ai-society/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/little-world/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/little-world/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/little-world/" />
+    <loc>https://www.leochai.com/zh/projects/ai-society/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/ai-society/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/ai-society/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/ai-society/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/ai-society/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/ai-society/" />
+    <loc>https://www.leochai.com/notes/ai-society-negation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/ai-society-negation/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/ai-society-negation/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/ai-society/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/ai-society/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/ai-society/" />
+    <loc>https://www.leochai.com/zh/notes/ai-society-negation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/ai-society-negation/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/ai-society-negation/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/ai-society-negation/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/ai-society-negation/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/ai-society-negation/" />
+    <loc>https://www.leochai.com/notes/ai-society-recall/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/ai-society-recall/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/ai-society-recall/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/ai-society-negation/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/ai-society-negation/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/ai-society-negation/" />
+    <loc>https://www.leochai.com/zh/notes/ai-society-recall/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/ai-society-recall/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/ai-society-recall/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/ai-society-recall/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/ai-society-recall/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/ai-society-recall/" />
+    <loc>https://www.leochai.com/notes/ai-society-replay/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/ai-society-replay/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/ai-society-replay/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/ai-society-recall/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/ai-society-recall/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/ai-society-recall/" />
+    <loc>https://www.leochai.com/zh/notes/ai-society-replay/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/ai-society-replay/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/ai-society-replay/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/ai-society-replay/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/ai-society-replay/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/ai-society-replay/" />
+    <loc>https://www.leochai.com/notes/ai-society-veto/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/ai-society-veto/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/ai-society-veto/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/ai-society-replay/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/ai-society-replay/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/ai-society-replay/" />
+    <loc>https://www.leochai.com/zh/notes/ai-society-veto/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/ai-society-veto/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/ai-society-veto/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/ai-society-veto/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/ai-society-veto/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/ai-society-veto/" />
+    <loc>https://www.leochai.com/projects/arduino/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/arduino/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/arduino/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/ai-society-veto/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/ai-society-veto/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/ai-society-veto/" />
+    <loc>https://www.leochai.com/zh/projects/arduino/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/arduino/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/arduino/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/arduino/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/arduino/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/arduino/" />
+    <loc>https://www.leochai.com/notes/arduino-sketches/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/arduino-sketches/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/arduino-sketches/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/arduino/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/arduino/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/arduino/" />
+    <loc>https://www.leochai.com/zh/notes/arduino-sketches/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/arduino-sketches/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/arduino-sketches/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/arduino-sketches/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/arduino-sketches/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/arduino-sketches/" />
+    <loc>https://www.leochai.com/projects/auto-tiktok-repost/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/auto-tiktok-repost/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/auto-tiktok-repost/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/arduino-sketches/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/arduino-sketches/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/arduino-sketches/" />
+    <loc>https://www.leochai.com/zh/projects/auto-tiktok-repost/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/auto-tiktok-repost/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/auto-tiktok-repost/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/auto-tiktok-repost/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/auto-tiktok-repost/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/auto-tiktok-repost/" />
+    <loc>https://www.leochai.com/notes/auto-tiktok-repost-notebooks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/auto-tiktok-repost-notebooks/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/auto-tiktok-repost-notebooks/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/auto-tiktok-repost/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/auto-tiktok-repost/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/auto-tiktok-repost/" />
+    <loc>https://www.leochai.com/zh/notes/auto-tiktok-repost-notebooks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/auto-tiktok-repost-notebooks/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/auto-tiktok-repost-notebooks/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/auto-tiktok-repost-notebooks/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/auto-tiktok-repost-notebooks/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/auto-tiktok-repost-notebooks/" />
+    <loc>https://www.leochai.com/projects/boxvisualizer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/boxvisualizer/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/boxvisualizer/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/auto-tiktok-repost-notebooks/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/auto-tiktok-repost-notebooks/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/auto-tiktok-repost-notebooks/" />
+    <loc>https://www.leochai.com/zh/projects/boxvisualizer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/boxvisualizer/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/boxvisualizer/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/boxvisualizer/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/boxvisualizer/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/boxvisualizer/" />
+    <loc>https://www.leochai.com/notes/boxvisualizer-clearance/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/boxvisualizer-clearance/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/boxvisualizer-clearance/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/boxvisualizer/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/boxvisualizer/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/boxvisualizer/" />
+    <loc>https://www.leochai.com/zh/notes/boxvisualizer-clearance/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/boxvisualizer-clearance/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/boxvisualizer-clearance/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/boxvisualizer-clearance/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/boxvisualizer-clearance/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/boxvisualizer-clearance/" />
+    <loc>https://www.leochai.com/projects/chessengine/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/chessengine/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/chessengine/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/boxvisualizer-clearance/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/boxvisualizer-clearance/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/boxvisualizer-clearance/" />
+    <loc>https://www.leochai.com/zh/projects/chessengine/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/chessengine/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/chessengine/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/chessengine/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/chessengine/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/chessengine/" />
+    <loc>https://www.leochai.com/notes/chessengine-moves/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/chessengine-moves/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/chessengine-moves/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/chessengine/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/chessengine/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/chessengine/" />
+    <loc>https://www.leochai.com/zh/notes/chessengine-moves/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/chessengine-moves/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/chessengine-moves/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/chessengine-moves/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/chessengine-moves/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/chessengine-moves/" />
+    <loc>https://www.leochai.com/projects/circuit-expression-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/circuit-expression-calculator/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/circuit-expression-calculator/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/chessengine-moves/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/chessengine-moves/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/chessengine-moves/" />
+    <loc>https://www.leochai.com/zh/projects/circuit-expression-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/circuit-expression-calculator/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/circuit-expression-calculator/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/circuit-expression-calculator/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/circuit-expression-calculator/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/circuit-expression-calculator/" />
+    <loc>https://www.leochai.com/notes/circuit-expression-calculator-gates/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/circuit-expression-calculator-gates/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/circuit-expression-calculator-gates/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/circuit-expression-calculator/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/circuit-expression-calculator/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/circuit-expression-calculator/" />
+    <loc>https://www.leochai.com/zh/notes/circuit-expression-calculator-gates/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/circuit-expression-calculator-gates/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/circuit-expression-calculator-gates/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/circuit-expression-calculator-gates/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/circuit-expression-calculator-gates/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/circuit-expression-calculator-gates/" />
+    <loc>https://www.leochai.com/projects/co-co/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/co-co/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/co-co/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/circuit-expression-calculator-gates/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/circuit-expression-calculator-gates/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/circuit-expression-calculator-gates/" />
+    <loc>https://www.leochai.com/zh/projects/co-co/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/co-co/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/co-co/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/co-co/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/co-co/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/co-co/" />
+    <loc>https://www.leochai.com/notes/co-co-structure/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/co-co-structure/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/co-co-structure/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/co-co/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/co-co/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/co-co/" />
+    <loc>https://www.leochai.com/zh/notes/co-co-structure/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/co-co-structure/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/co-co-structure/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/co-co-structure/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/co-co-structure/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/co-co-structure/" />
+    <loc>https://www.leochai.com/projects/compsci/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/compsci/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/compsci/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/co-co-structure/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/co-co-structure/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/co-co-structure/" />
+    <loc>https://www.leochai.com/zh/projects/compsci/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/compsci/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/compsci/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/compsci/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/compsci/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/compsci/" />
+    <loc>https://www.leochai.com/notes/compsci-pages/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/compsci-pages/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/compsci-pages/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/compsci/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/compsci/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/compsci/" />
+    <loc>https://www.leochai.com/zh/notes/compsci-pages/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/compsci-pages/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/compsci-pages/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/compsci-pages/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/compsci-pages/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/compsci-pages/" />
+    <loc>https://www.leochai.com/projects/covrai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/covrai/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/covrai/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/compsci-pages/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/compsci-pages/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/compsci-pages/" />
+    <loc>https://www.leochai.com/zh/projects/covrai/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/covrai/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/covrai/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/covrai/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/covrai/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/covrai/" />
+    <loc>https://www.leochai.com/notes/covrai-extraction/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/covrai-extraction/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/covrai-extraction/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/covrai/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/covrai/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/covrai/" />
+    <loc>https://www.leochai.com/zh/notes/covrai-extraction/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/covrai-extraction/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/covrai-extraction/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/covrai-extraction/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/covrai-extraction/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/covrai-extraction/" />
+    <loc>https://www.leochai.com/notes/covrai-verification/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/covrai-verification/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/covrai-verification/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/covrai-extraction/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/covrai-extraction/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/covrai-extraction/" />
+    <loc>https://www.leochai.com/zh/notes/covrai-verification/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/covrai-verification/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/covrai-verification/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/covrai-verification/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/covrai-verification/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/covrai-verification/" />
+    <loc>https://www.leochai.com/projects/f-hacks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/f-hacks/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/f-hacks/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/covrai-verification/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/covrai-verification/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/covrai-verification/" />
+    <loc>https://www.leochai.com/zh/projects/f-hacks/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/f-hacks/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/f-hacks/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/f-hacks/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/f-hacks/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/f-hacks/" />
+    <loc>https://www.leochai.com/notes/f-hacks-archive/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/f-hacks-archive/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/f-hacks-archive/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/f-hacks/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/f-hacks/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/f-hacks/" />
+    <loc>https://www.leochai.com/zh/notes/f-hacks-archive/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/f-hacks-archive/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/f-hacks-archive/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/f-hacks-archive/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/f-hacks-archive/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/f-hacks-archive/" />
+    <loc>https://www.leochai.com/projects/film-club/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/film-club/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/film-club/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/f-hacks-archive/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/f-hacks-archive/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/f-hacks-archive/" />
+    <loc>https://www.leochai.com/zh/projects/film-club/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/film-club/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/film-club/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/film-club/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/film-club/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/film-club/" />
+    <loc>https://www.leochai.com/notes/film-club-navigation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/film-club-navigation/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/film-club-navigation/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/film-club/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/film-club/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/film-club/" />
+    <loc>https://www.leochai.com/zh/notes/film-club-navigation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/film-club-navigation/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/film-club-navigation/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/film-club-navigation/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/film-club-navigation/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/film-club-navigation/" />
+    <loc>https://www.leochai.com/projects/gpu-worker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/gpu-worker/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/gpu-worker/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/film-club-navigation/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/film-club-navigation/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/film-club-navigation/" />
+    <loc>https://www.leochai.com/zh/projects/gpu-worker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/gpu-worker/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/gpu-worker/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/gpu-worker/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/gpu-worker/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/gpu-worker/" />
+    <loc>https://www.leochai.com/notes/gpu-worker-artifacts/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/gpu-worker-artifacts/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/gpu-worker-artifacts/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/gpu-worker/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/gpu-worker/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/gpu-worker/" />
+    <loc>https://www.leochai.com/zh/notes/gpu-worker-artifacts/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/gpu-worker-artifacts/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/gpu-worker-artifacts/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/gpu-worker-artifacts/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/gpu-worker-artifacts/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/gpu-worker-artifacts/" />
+    <loc>https://www.leochai.com/projects/inkbird-control/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/inkbird-control/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/inkbird-control/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/gpu-worker-artifacts/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/gpu-worker-artifacts/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/gpu-worker-artifacts/" />
+    <loc>https://www.leochai.com/zh/projects/inkbird-control/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/inkbird-control/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/inkbird-control/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/inkbird-control/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/inkbird-control/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/inkbird-control/" />
+    <loc>https://www.leochai.com/projects/job-agent/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/job-agent/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/job-agent/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/inkbird-control/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/inkbird-control/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/inkbird-control/" />
+    <loc>https://www.leochai.com/zh/projects/job-agent/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/job-agent/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/job-agent/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/job-agent/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/job-agent/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/job-agent/" />
+    <loc>https://www.leochai.com/notes/job-agent-availability/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/job-agent-availability/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/job-agent-availability/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/job-agent/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/job-agent/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/job-agent/" />
+    <loc>https://www.leochai.com/zh/notes/job-agent-availability/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/job-agent-availability/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/job-agent-availability/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/job-agent-availability/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/job-agent-availability/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/job-agent-availability/" />
+    <loc>https://www.leochai.com/notes/job-agent-queue/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/job-agent-queue/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/job-agent-queue/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/job-agent-availability/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/job-agent-availability/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/job-agent-availability/" />
+    <loc>https://www.leochai.com/zh/notes/job-agent-queue/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/job-agent-queue/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/job-agent-queue/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/job-agent-queue/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/job-agent-queue/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/job-agent-queue/" />
+    <loc>https://www.leochai.com/projects/jobfinding/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/jobfinding/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/jobfinding/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/job-agent-queue/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/job-agent-queue/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/job-agent-queue/" />
+    <loc>https://www.leochai.com/zh/projects/jobfinding/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/jobfinding/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/jobfinding/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/jobfinding/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/jobfinding/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/jobfinding/" />
+    <loc>https://www.leochai.com/notes/jobfinding-portals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/jobfinding-portals/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/jobfinding-portals/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/jobfinding/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/jobfinding/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/jobfinding/" />
+    <loc>https://www.leochai.com/zh/notes/jobfinding-portals/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/jobfinding-portals/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/jobfinding-portals/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/jobfinding-portals/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/jobfinding-portals/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/jobfinding-portals/" />
+    <loc>https://www.leochai.com/projects/leos-opencode/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/leos-opencode/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/leos-opencode/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/jobfinding-portals/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/jobfinding-portals/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/jobfinding-portals/" />
+    <loc>https://www.leochai.com/zh/projects/leos-opencode/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/leos-opencode/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/leos-opencode/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/leos-opencode/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/leos-opencode/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/leos-opencode/" />
+    <loc>https://www.leochai.com/notes/leos-opencode-compaction/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/leos-opencode-compaction/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/leos-opencode-compaction/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/leos-opencode/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/leos-opencode/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/leos-opencode/" />
+    <loc>https://www.leochai.com/zh/notes/leos-opencode-compaction/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/leos-opencode-compaction/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/leos-opencode-compaction/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/leos-opencode-compaction/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/leos-opencode-compaction/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/leos-opencode-compaction/" />
+    <loc>https://www.leochai.com/notes/leos-opencode-revert/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/leos-opencode-revert/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/leos-opencode-revert/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/leos-opencode-compaction/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/leos-opencode-compaction/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/leos-opencode-compaction/" />
+    <loc>https://www.leochai.com/zh/notes/leos-opencode-revert/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/leos-opencode-revert/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/leos-opencode-revert/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/leos-opencode-revert/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/leos-opencode-revert/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/leos-opencode-revert/" />
+    <loc>https://www.leochai.com/projects/mcp-browser/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/mcp-browser/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/mcp-browser/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/leos-opencode-revert/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/leos-opencode-revert/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/leos-opencode-revert/" />
+    <loc>https://www.leochai.com/zh/projects/mcp-browser/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/mcp-browser/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/mcp-browser/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/mcp-browser/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/mcp-browser/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/mcp-browser/" />
+    <loc>https://www.leochai.com/notes/mcp-browser-merge/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/mcp-browser-merge/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/mcp-browser-merge/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/mcp-browser/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/mcp-browser/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/mcp-browser/" />
+    <loc>https://www.leochai.com/zh/notes/mcp-browser-merge/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/mcp-browser-merge/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/mcp-browser-merge/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/mcp-browser-merge/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/mcp-browser-merge/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/mcp-browser-merge/" />
+    <loc>https://www.leochai.com/projects/mikustudio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/mikustudio/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/mikustudio/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/mcp-browser-merge/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/mcp-browser-merge/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/mcp-browser-merge/" />
+    <loc>https://www.leochai.com/zh/projects/mikustudio/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/mikustudio/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/mikustudio/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/mikustudio/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/mikustudio/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/mikustudio/" />
+    <loc>https://www.leochai.com/projects/mips-emulator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/mips-emulator/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/mips-emulator/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/mikustudio/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/mikustudio/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/mikustudio/" />
+    <loc>https://www.leochai.com/zh/projects/mips-emulator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/mips-emulator/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/mips-emulator/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/mips-emulator/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/mips-emulator/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/mips-emulator/" />
+    <loc>https://www.leochai.com/notes/mips-emulator-registers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/mips-emulator-registers/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/mips-emulator-registers/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/mips-emulator/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/mips-emulator/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/mips-emulator/" />
+    <loc>https://www.leochai.com/zh/notes/mips-emulator-registers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/mips-emulator-registers/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/mips-emulator-registers/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/mips-emulator-registers/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/mips-emulator-registers/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/mips-emulator-registers/" />
+    <loc>https://www.leochai.com/projects/openprojects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/openprojects/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/openprojects/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/mips-emulator-registers/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/mips-emulator-registers/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/mips-emulator-registers/" />
+    <loc>https://www.leochai.com/zh/projects/openprojects/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/openprojects/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/openprojects/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/openprojects/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/openprojects/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/openprojects/" />
+    <loc>https://www.leochai.com/notes/openprojects-cleanup/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/openprojects-cleanup/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/openprojects-cleanup/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/openprojects/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/openprojects/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/openprojects/" />
+    <loc>https://www.leochai.com/zh/notes/openprojects-cleanup/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/openprojects-cleanup/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/openprojects-cleanup/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/openprojects-cleanup/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/openprojects-cleanup/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/openprojects-cleanup/" />
+    <loc>https://www.leochai.com/notes/openprojects-discussion/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/openprojects-discussion/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/openprojects-discussion/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/openprojects-cleanup/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/openprojects-cleanup/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/openprojects-cleanup/" />
+    <loc>https://www.leochai.com/zh/notes/openprojects-discussion/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/openprojects-discussion/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/openprojects-discussion/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/openprojects-discussion/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/openprojects-discussion/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/openprojects-discussion/" />
+    <loc>https://www.leochai.com/notes/openprojects-rename/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/openprojects-rename/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/openprojects-rename/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/openprojects-discussion/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/openprojects-discussion/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/openprojects-discussion/" />
+    <loc>https://www.leochai.com/zh/notes/openprojects-rename/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/openprojects-rename/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/openprojects-rename/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/openprojects-rename/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/openprojects-rename/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/openprojects-rename/" />
+    <loc>https://www.leochai.com/projects/operation-health/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/operation-health/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/operation-health/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/openprojects-rename/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/openprojects-rename/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/openprojects-rename/" />
+    <loc>https://www.leochai.com/zh/projects/operation-health/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/operation-health/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/operation-health/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/operation-health/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/operation-health/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/operation-health/" />
+    <loc>https://www.leochai.com/projects/peak/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/peak/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/peak/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/operation-health/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/operation-health/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/operation-health/" />
+    <loc>https://www.leochai.com/zh/projects/peak/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/peak/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/peak/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/peak/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/peak/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/peak/" />
+    <loc>https://www.leochai.com/notes/peak-bench/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/peak-bench/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/peak-bench/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/peak/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/peak/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/peak/" />
+    <loc>https://www.leochai.com/zh/notes/peak-bench/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/peak-bench/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/peak-bench/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/peak-bench/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/peak-bench/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/peak-bench/" />
+    <loc>https://www.leochai.com/notes/peak-queue/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/peak-queue/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/peak-queue/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/peak-bench/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/peak-bench/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/peak-bench/" />
+    <loc>https://www.leochai.com/zh/notes/peak-queue/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/peak-queue/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/peak-queue/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/peak-queue/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/peak-queue/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/peak-queue/" />
+    <loc>https://www.leochai.com/notes/peak-sources/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/peak-sources/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/peak-sources/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/peak-queue/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/peak-queue/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/peak-queue/" />
+    <loc>https://www.leochai.com/zh/notes/peak-sources/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/peak-sources/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/peak-sources/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/peak-sources/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/peak-sources/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/peak-sources/" />
+    <loc>https://www.leochai.com/notes/peak-voice/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/peak-voice/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/peak-voice/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/peak-sources/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/peak-sources/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/peak-sources/" />
+    <loc>https://www.leochai.com/zh/notes/peak-voice/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/peak-voice/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/peak-voice/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/peak-voice/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/peak-voice/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/peak-voice/" />
+    <loc>https://www.leochai.com/projects/photo-bot/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/photo-bot/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/photo-bot/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/peak-voice/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/peak-voice/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/peak-voice/" />
+    <loc>https://www.leochai.com/zh/projects/photo-bot/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/photo-bot/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/photo-bot/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/photo-bot/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/photo-bot/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/photo-bot/" />
+    <loc>https://www.leochai.com/notes/photo-bot-offline/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/photo-bot-offline/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/photo-bot-offline/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/photo-bot/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/photo-bot/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/photo-bot/" />
+    <loc>https://www.leochai.com/zh/notes/photo-bot-offline/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/photo-bot-offline/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/photo-bot-offline/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/photo-bot-offline/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/photo-bot-offline/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/photo-bot-offline/" />
+    <loc>https://www.leochai.com/projects/pr-review-watcher-w90/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/pr-review-watcher-w90/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/pr-review-watcher-w90/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/photo-bot-offline/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/photo-bot-offline/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/photo-bot-offline/" />
+    <loc>https://www.leochai.com/zh/projects/pr-review-watcher-w90/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/pr-review-watcher-w90/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/pr-review-watcher-w90/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/pr-review-watcher-w90/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/pr-review-watcher-w90/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/pr-review-watcher-w90/" />
+    <loc>https://www.leochai.com/notes/pr-review-watcher-w90-revision/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/pr-review-watcher-w90-revision/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/pr-review-watcher-w90-revision/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/pr-review-watcher-w90/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/pr-review-watcher-w90/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/pr-review-watcher-w90/" />
+    <loc>https://www.leochai.com/zh/notes/pr-review-watcher-w90-revision/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/pr-review-watcher-w90-revision/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/pr-review-watcher-w90-revision/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/pr-review-watcher-w90-revision/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/pr-review-watcher-w90-revision/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/pr-review-watcher-w90-revision/" />
+    <loc>https://www.leochai.com/projects/pyfloat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/pyfloat/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/pyfloat/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/pr-review-watcher-w90-revision/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/pr-review-watcher-w90-revision/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/pr-review-watcher-w90-revision/" />
+    <loc>https://www.leochai.com/zh/projects/pyfloat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/pyfloat/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/pyfloat/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/pyfloat/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/pyfloat/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/pyfloat/" />
+    <loc>https://www.leochai.com/notes/pyfloat-normalization/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/pyfloat-normalization/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/pyfloat-normalization/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/pyfloat/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/pyfloat/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/pyfloat/" />
+    <loc>https://www.leochai.com/zh/notes/pyfloat-normalization/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/pyfloat-normalization/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/pyfloat-normalization/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/pyfloat-normalization/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/pyfloat-normalization/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/pyfloat-normalization/" />
+    <loc>https://www.leochai.com/projects/recipe-collaboration-editor-demo-with-velt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/recipe-collaboration-editor-demo-with-velt/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/recipe-collaboration-editor-demo-with-velt/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/pyfloat-normalization/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/pyfloat-normalization/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/pyfloat-normalization/" />
+    <loc>https://www.leochai.com/zh/projects/recipe-collaboration-editor-demo-with-velt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/recipe-collaboration-editor-demo-with-velt/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/recipe-collaboration-editor-demo-with-velt/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/recipe-collaboration-editor-demo-with-velt/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/recipe-collaboration-editor-demo-with-velt/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/recipe-collaboration-editor-demo-with-velt/" />
+    <loc>https://www.leochai.com/notes/recipe-collaboration-editor-demo-with-velt-document/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/recipe-collaboration-editor-demo-with-velt-document/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/recipe-collaboration-editor-demo-with-velt-document/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/recipe-collaboration-editor-demo-with-velt/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/recipe-collaboration-editor-demo-with-velt/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/recipe-collaboration-editor-demo-with-velt/" />
+    <loc>https://www.leochai.com/zh/notes/recipe-collaboration-editor-demo-with-velt-document/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/recipe-collaboration-editor-demo-with-velt-document/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/recipe-collaboration-editor-demo-with-velt-document/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/recipe-collaboration-editor-demo-with-velt-document/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/recipe-collaboration-editor-demo-with-velt-document/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/recipe-collaboration-editor-demo-with-velt-document/" />
+    <loc>https://www.leochai.com/projects/split-alice/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/split-alice/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/split-alice/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/recipe-collaboration-editor-demo-with-velt-document/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/recipe-collaboration-editor-demo-with-velt-document/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/recipe-collaboration-editor-demo-with-velt-document/" />
+    <loc>https://www.leochai.com/zh/projects/split-alice/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/projects/split-alice/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/projects/split-alice/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/projects/split-alice/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/split-alice/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/split-alice/" />
+    <loc>https://www.leochai.com/notes/split-alice-angles/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/split-alice-angles/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/split-alice-angles/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/projects/split-alice/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/projects/split-alice/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/projects/split-alice/" />
+    <loc>https://www.leochai.com/zh/notes/split-alice-angles/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/split-alice-angles/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/split-alice-angles/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/split-alice-angles/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/split-alice-angles/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/split-alice-angles/" />
+    <loc>https://www.leochai.com/notes/split-alice-clearance/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/split-alice-clearance/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/split-alice-clearance/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/split-alice-angles/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/split-alice-angles/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/split-alice-angles/" />
+    <loc>https://www.leochai.com/zh/notes/split-alice-clearance/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/split-alice-clearance/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/split-alice-clearance/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/split-alice-clearance/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/split-alice-clearance/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/split-alice-clearance/" />
+    <loc>https://www.leochai.com/notes/split-alice-frame/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/split-alice-frame/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/split-alice-frame/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/split-alice-clearance/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/split-alice-clearance/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/split-alice-clearance/" />
+    <loc>https://www.leochai.com/zh/notes/split-alice-frame/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/split-alice-frame/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/split-alice-frame/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/split-alice-frame/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/split-alice-frame/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/split-alice-frame/" />
+    <loc>https://www.leochai.com/notes/split-alice-lift/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/split-alice-lift/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/split-alice-lift/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/split-alice-frame/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/split-alice-frame/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/split-alice-frame/" />
+    <loc>https://www.leochai.com/zh/notes/split-alice-lift/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/split-alice-lift/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/split-alice-lift/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/split-alice-lift/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/split-alice-lift/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/split-alice-lift/" />
+    <loc>https://www.leochai.com/notes/split-alice-weight/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/split-alice-weight/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/split-alice-weight/" />
   </url>
   <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/split-alice-lift/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/split-alice-lift/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/split-alice-lift/" />
-  </url>
-  <url>
-    <loc>https://theleochai.github.io/leochai-website/notes/split-alice-weight/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/split-alice-weight/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/split-alice-weight/" />
-  </url>
-  <url>
-    <loc>https://theleochai.github.io/leochai-website/zh/notes/split-alice-weight/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://theleochai.github.io/leochai-website/notes/split-alice-weight/" />
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://theleochai.github.io/leochai-website/zh/notes/split-alice-weight/" />
+    <loc>https://www.leochai.com/zh/notes/split-alice-weight/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.leochai.com/notes/split-alice-weight/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://www.leochai.com/zh/notes/split-alice-weight/" />
   </url>
 </urlset>

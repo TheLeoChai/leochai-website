@@ -2,7 +2,7 @@
 
 保存助手的活动时，我也限定了以后能在哪些范围内检索它。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/peak-sources/)
+[网页版本](https://www.leochai.com/zh/notes/peak-sources/)
 
 2026-12-08
 

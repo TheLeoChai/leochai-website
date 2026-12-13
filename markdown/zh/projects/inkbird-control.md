@@ -2,7 +2,7 @@
 
 用本地命令调整低温慢煮棒的目标水温，也可以交给 Windows 定时执行一次。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/projects/inkbird-control/)
+[网页版本](https://www.leochai.com/zh/projects/inkbird-control/)
 
 我用 Python 写了一条命令，通过 TinyTuya 给已配对的 Inkbird 慢煮棒发送目标温度。要预约一次调温，就用 PowerShell 脚本把同一条命令加入 Windows 任务计划程序。
 

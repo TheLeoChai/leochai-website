@@ -2,7 +2,7 @@
 
 调用方既依赖工具的行为，也依赖工具名。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/mcp-browser-merge/)
+[网页版本](https://www.leochai.com/zh/notes/mcp-browser-merge/)
 
 2026-12-02
 

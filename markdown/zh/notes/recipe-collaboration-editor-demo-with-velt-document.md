@@ -2,7 +2,7 @@
 
 固定的文档让参与讨论的人有了共同的参照。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/recipe-collaboration-editor-demo-with-velt-document/)
+[网页版本](https://www.leochai.com/zh/notes/recipe-collaboration-editor-demo-with-velt-document/)
 
 2025-07-21
 

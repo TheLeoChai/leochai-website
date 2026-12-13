@@ -2,7 +2,7 @@
 
 试试不同的装箱方案，在三维视图里查看和调整每个箱子的位置。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/projects/boxvisualizer/)
+[网页版本](https://www.leochai.com/zh/projects/boxvisualizer/)
 
 装不下所有箱子时，哪些该优先装进去？我做了 BoxVisualizer，用它比较不同的装箱顺序和取舍，看看每种摆法还剩多少空间。常用的箱型和方案都可以保存，方便下次再试。
 

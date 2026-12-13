@@ -2,7 +2,7 @@
 
 一次试验让我看到了自动纠正模型输出的代价。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/ai-society-negation/)
+[网页版本](https://www.leochai.com/zh/notes/ai-society-negation/)
 
 2026-08-23
 

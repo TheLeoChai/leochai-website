@@ -2,7 +2,7 @@
 
 从 Python 入口文件可以看出这份代码做到了哪一步。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/f-hacks-archive/)
+[网页版本](https://www.leochai.com/zh/notes/f-hacks-archive/)
 
 2020-06-20
 

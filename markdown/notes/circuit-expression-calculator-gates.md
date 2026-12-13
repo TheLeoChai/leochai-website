@@ -2,7 +2,7 @@
 
 A second implementation gave me another way to check the behaviour of a gate expression.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/circuit-expression-calculator-gates/)
+[Web version](https://www.leochai.com/notes/circuit-expression-calculator-gates/)
 
 2024-06-11
 

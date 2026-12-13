@@ -2,7 +2,7 @@
 
 A revert needs to account for the history of a side conversation.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/leos-opencode-revert/)
+[Web version](https://www.leochai.com/notes/leos-opencode-revert/)
 
 2026-08-16
 

@@ -2,7 +2,7 @@
 
 The film club pages share their navigation through PHP.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/film-club-navigation/)
+[Web version](https://www.leochai.com/notes/film-club-navigation/)
 
 2019-09-05
 

@@ -2,7 +2,7 @@
 
 Existing configurations still referred to Agent Hub.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/openprojects-rename/)
+[Web version](https://www.leochai.com/notes/openprojects-rename/)
 
 2026-12-10
 

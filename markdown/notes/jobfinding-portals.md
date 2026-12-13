@@ -2,7 +2,7 @@
 
 A keyword search needs a reliable list of places to look.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/jobfinding-portals/)
+[Web version](https://www.leochai.com/notes/jobfinding-portals/)
 
 2025-07-16
 

@@ -2,7 +2,7 @@
 
 要让相框按顺序播放，光把照片存下来还不够。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/photo-bot-offline/)
+[网页版本](https://www.leochai.com/zh/notes/photo-bot-offline/)
 
 2026-12-07
 

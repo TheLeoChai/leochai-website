@@ -2,7 +2,7 @@
 
 Existing callers depended on tool names as well as behavior.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/mcp-browser-merge/)
+[Web version](https://www.leochai.com/notes/mcp-browser-merge/)
 
 2026-12-02
 

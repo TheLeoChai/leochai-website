@@ -2,7 +2,7 @@
 
 The timing of context compaction matters in a long session.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/leos-opencode-compaction/)
+[Web version](https://www.leochai.com/notes/leos-opencode-compaction/)
 
 2026-07-13
 

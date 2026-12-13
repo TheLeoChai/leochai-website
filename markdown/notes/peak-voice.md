@@ -2,7 +2,7 @@
 
 The WeChat bridge worked, with two checks still open on the phone and in live chat.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/peak-voice/)
+[Web version](https://www.leochai.com/notes/peak-voice/)
 
 2026-12-06
 

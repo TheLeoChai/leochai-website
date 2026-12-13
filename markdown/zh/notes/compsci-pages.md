@@ -2,7 +2,7 @@
 
 网站把页面拼装和轮播交互分别交给 PHP 和 JavaScript。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/compsci-pages/)
+[网页版本](https://www.leochai.com/zh/notes/compsci-pages/)
 
 2019-05-21
 

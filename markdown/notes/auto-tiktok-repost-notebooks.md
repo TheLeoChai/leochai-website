@@ -2,7 +2,7 @@
 
 The upload captured experiments with different setup requirements.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/auto-tiktok-repost-notebooks/)
+[Web version](https://www.leochai.com/notes/auto-tiktok-repost-notebooks/)
 
 2025-07-16
 

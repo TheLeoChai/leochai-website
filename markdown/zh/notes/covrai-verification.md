@@ -2,7 +2,7 @@
 
 注册流程改动时，网页和浏览器扩展都得跟着改。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/covrai-verification/)
+[网页版本](https://www.leochai.com/zh/notes/covrai-verification/)
 
 2025-01-14
 

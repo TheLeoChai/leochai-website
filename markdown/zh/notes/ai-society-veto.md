@@ -2,7 +2,7 @@
 
 两条否决记录可能拿到相同的标识符。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/ai-society-veto/)
+[网页版本](https://www.leochai.com/zh/notes/ai-society-veto/)
 
 2026-08-25
 

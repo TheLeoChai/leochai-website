@@ -2,7 +2,7 @@
 
 模型还在读代码时，新的提交就可能让评审意见过时。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/pr-review-watcher-w90-revision/)
+[网页版本](https://www.leochai.com/zh/notes/pr-review-watcher-w90-revision/)
 
 2026-10-15
 

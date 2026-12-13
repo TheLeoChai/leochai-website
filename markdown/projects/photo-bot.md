@@ -2,7 +2,7 @@
 
 A Python service prepares an ordered playlist of photos. An Android frame keeps a copy for offline playback.
 
-[Web version](https://theleochai.github.io/leochai-website/projects/photo-bot/)
+[Web version](https://www.leochai.com/projects/photo-bot/)
 
 A photo frame needs to know which picture comes next, even when it can’t reach the server. I split the work between Photo Bot, which prepares the photos and sets their order, and an Android app I adapted from ImmichFrame.
 

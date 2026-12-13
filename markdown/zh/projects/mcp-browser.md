@@ -2,7 +2,7 @@
 
 我把网页检查和自动化测试合到同一个 Python 服务里，改完代码就能在 Edge 里重跑同一组检查。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/projects/mcp-browser/)
+[网页版本](https://www.leochai.com/zh/projects/mcp-browser/)
 
 原先有两套浏览器工具，一套用来查看网页，另一套用来跑测试。我把它们合进同一个 MCP 服务，智能体查完问题，就能把这次检查留下来反复运行。
 

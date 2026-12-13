@@ -2,7 +2,7 @@
 
 录音器和桌面电脑不一定同时在线。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/peak-queue/)
+[网页版本](https://www.leochai.com/zh/notes/peak-queue/)
 
 2026-10-23
 

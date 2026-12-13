@@ -2,7 +2,7 @@
 
 压缩上下文，时机也很重要。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/leos-opencode-compaction/)
+[网页版本](https://www.leochai.com/zh/notes/leos-opencode-compaction/)
 
 2026-07-13
 

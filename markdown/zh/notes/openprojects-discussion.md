@@ -2,7 +2,7 @@
 
 要追问一条意见，得保留上一轮讨论的上下文。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/openprojects-discussion/)
+[网页版本](https://www.leochai.com/zh/notes/openprojects-discussion/)
 
 2026-08-26
 

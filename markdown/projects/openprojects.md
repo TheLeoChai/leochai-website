@@ -2,7 +2,7 @@
 
 Coding agents from different providers can review a plan together and work from the same project notes.
 
-[Web version](https://theleochai.github.io/leochai-website/projects/openprojects/)
+[Web version](https://www.leochai.com/projects/openprojects/)
 
 A plan is cheapest to fix while it’s still being written. I built Agent Hub so a coding assistant could ask another company’s agent to criticize a draft, then keep questioning it in the same session. Longer tasks could run on their own and wake the assistant when they finished.
 

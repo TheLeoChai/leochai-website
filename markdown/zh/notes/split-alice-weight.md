@@ -2,7 +2,7 @@
 
 V0.14 恢复了完整的上盖。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/split-alice-weight/)
+[网页版本](https://www.leochai.com/zh/notes/split-alice-weight/)
 
 2026-10-21
 

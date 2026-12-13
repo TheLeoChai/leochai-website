@@ -2,7 +2,7 @@
 
 The recorder and the desktop can go offline at different times.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/peak-queue/)
+[Web version](https://www.leochai.com/notes/peak-queue/)
 
 2026-10-23
 

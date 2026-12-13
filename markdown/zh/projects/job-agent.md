@@ -2,7 +2,7 @@
 
 我用它给职位排优先级、准备申请材料，最后由我核对表单并决定是否提交。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/projects/job-agent/)
+[网页版本](https://www.leochai.com/zh/projects/job-agent/)
 
 同一个职位可能同时出现在好几个招聘网站上。我希望只用看一次。Job Agent 把各处收来的职位整理成统一格式，去重后存入 SQLite，连同我上次做的决定一起保存。
 

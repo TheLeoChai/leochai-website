@@ -2,7 +2,7 @@
 
 我们团队做的求职信生成器会结合招聘信息和简历起草求职信，再套用文档模板。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/projects/covrai/)
+[网页版本](https://www.leochai.com/zh/projects/covrai/)
 
 职位描述已经在浏览器里打开了，为什么还要再输一遍？我参与开发的 Chromium 扩展会从网页里提取职位信息，发给团队的 Python 服务。服务端用语言模型结合职位和简历起草求职信，再按模板排版。
 

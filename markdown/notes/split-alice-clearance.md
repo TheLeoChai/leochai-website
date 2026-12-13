@@ -2,7 +2,7 @@
 
 The dock lid clipped an internal part as it swung open in CAD.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/split-alice-clearance/)
+[Web version](https://www.leochai.com/notes/split-alice-clearance/)
 
 2026-12-09
 

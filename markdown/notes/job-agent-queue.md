@@ -2,7 +2,7 @@
 
 One application awaiting attention could hold up the queue.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/job-agent-queue/)
+[Web version](https://www.leochai.com/notes/job-agent-queue/)
 
 2026-09-27
 

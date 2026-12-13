@@ -2,7 +2,7 @@
 
 我把对话智能体的记忆、情绪和行动选择拆开研究，追踪一次回复背后的证据。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/projects/ai-society/)
+[网页版本](https://www.leochai.com/zh/projects/ai-society/)
 
 一句回复听起来像是接上了上次的话题，系统却可能根本没查到那段对话。怎么判断过去的经历究竟有没有影响这次回答？我做 AI Society，就是想一路追踪下去，看看智能体注意到了什么、想起了什么，最后又做了什么。
 

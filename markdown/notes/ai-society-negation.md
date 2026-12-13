@@ -2,7 +2,7 @@
 
 The interpretation pilot exposed a cost to automatically repairing model output.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/ai-society-negation/)
+[Web version](https://www.leochai.com/notes/ai-society-negation/)
 
 2026-08-23
 

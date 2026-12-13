@@ -2,7 +2,7 @@
 
 电影社的各个页面通过 PHP 共用导航。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/film-club-navigation/)
+[网页版本](https://www.leochai.com/zh/notes/film-club-navigation/)
 
 2019-09-05
 

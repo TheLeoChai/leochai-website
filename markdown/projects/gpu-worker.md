@@ -2,7 +2,7 @@
 
 A Windows tray app and MCP server let me queue work on a desktop GPU from another machine.
 
-[Web version](https://theleochai.github.io/leochai-website/projects/gpu-worker/)
+[Web version](https://www.leochai.com/projects/gpu-worker/)
 
 I can send the desktop a job and the Git revision it should run against. GPU Worker gives each job a separate workspace and runs one at a time. From the machine that sent the request, I can follow the logs, cancel the job or collect the files it produced.
 

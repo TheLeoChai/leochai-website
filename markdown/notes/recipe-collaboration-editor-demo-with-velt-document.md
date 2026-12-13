@@ -2,7 +2,7 @@
 
 The viewer gives a conversation a common reference point.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/recipe-collaboration-editor-demo-with-velt-document/)
+[Web version](https://www.leochai.com/notes/recipe-collaboration-editor-demo-with-velt-document/)
 
 2025-07-21
 

@@ -2,7 +2,7 @@
 
 A magnetic switch keyboard that sits together, splits apart or tilts inward, paired with a desktop USB and audio dock.
 
-[Web version](https://theleochai.github.io/leochai-website/projects/split-alice/)
+[Web version](https://www.leochai.com/projects/split-alice/)
 
 Each half can work on its own, with a small display and a knob. The extra column on the left is for macros. The right half gets the navigation keys.
 

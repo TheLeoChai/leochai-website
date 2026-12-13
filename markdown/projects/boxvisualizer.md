@@ -2,7 +2,7 @@
 
 Try different ways to pack a container, then inspect and edit the proposed layout in 3D.
 
-[Web version](https://theleochai.github.io/leochai-website/projects/boxvisualizer/)
+[Web version](https://www.leochai.com/projects/boxvisualizer/)
 
 When there’s room for only some of the boxes, which ones should go in first? I built BoxVisualizer to compare packing priorities and see how much space each arrangement leaves. You can save box shapes and scenarios to try again later.
 

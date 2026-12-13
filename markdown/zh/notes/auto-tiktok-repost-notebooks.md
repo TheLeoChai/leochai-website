@@ -2,7 +2,7 @@
 
 这次上传记录了不同实验对运行环境的要求。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/auto-tiktok-repost-notebooks/)
+[网页版本](https://www.leochai.com/zh/notes/auto-tiktok-repost-notebooks/)
 
 2025-07-16
 

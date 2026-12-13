@@ -2,7 +2,7 @@
 
 A scheduled pull request reviewer that checks whether the code changed while the review was underway.
 
-[Web version](https://theleochai.github.io/leochai-website/projects/pr-review-watcher-w90/)
+[Web version](https://www.leochai.com/projects/pr-review-watcher-w90/)
 
 I adapted a Windows watcher for comment-only reviews on AI Society. PowerShell collects the pull request description, diff and check results through GitHub CLI. Claude Code reviews only that material with its tools disabled.
 

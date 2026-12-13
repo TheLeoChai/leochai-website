@@ -2,7 +2,7 @@
 
 My OpenCode fork compacts long sessions early and gives follow-up questions their own conversation tracks.
 
-[Web version](https://theleochai.github.io/leochai-website/projects/leos-opencode/)
+[Web version](https://www.leochai.com/projects/leos-opencode/)
 
 A coding session can run up against the model’s context limit while the work is still going. I added a way for OpenCode to compact the conversation before it reaches that point. The public fork includes tests for this behavior.
 

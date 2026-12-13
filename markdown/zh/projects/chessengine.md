@@ -2,7 +2,7 @@
 
 团队开发的国际象棋变体引擎。只要有合法的吃子走法，就必须吃子。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/projects/chessengine/)
+[网页版本](https://www.leochai.com/zh/projects/chessengine/)
 
 在这个变体里，只要有一步棋能合法吃子，所有不吃子的走法就都得排除。我们要让引擎在生成走法、搜索对手的应招和自我对弈时都遵守这条规则。
 

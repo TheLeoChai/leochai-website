@@ -2,7 +2,7 @@
 
 不同厂商的编程智能体可以一起审阅方案，分工时也能共用同一份项目资料。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/projects/openprojects/)
+[网页版本](https://www.leochai.com/zh/projects/openprojects/)
 
 方案还没定稿时，改起来最省事。我做 Agent Hub，就是想让编程助手在写方案时请另一家的智能体挑毛病，还能在同一个会话里继续追问。耗时较长的任务可以单独跑，完成后再唤醒发起任务的助手。
 

@@ -2,7 +2,7 @@
 
 在 ESP32-S3 模块上拍到照片，只完成了第一项测试。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/peak-bench/)
+[网页版本](https://www.leochai.com/zh/notes/peak-bench/)
 
 2026-02-15
 

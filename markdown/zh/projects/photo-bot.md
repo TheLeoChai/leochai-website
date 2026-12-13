@@ -2,7 +2,7 @@
 
 Python 服务把照片排好顺序，安卓相框在本地存一份，断网时也能继续播放。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/projects/photo-bot/)
+[网页版本](https://www.leochai.com/zh/projects/photo-bot/)
 
 即使连不上服务器，相框也得知道下一张该放哪张。我把这件事分给两端。Photo Bot 负责处理照片、安排播放顺序，相框上则运行我基于 ImmichFrame 改写的安卓应用。
 

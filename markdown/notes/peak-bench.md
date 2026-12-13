@@ -2,7 +2,7 @@
 
 Getting a picture was only the first test on the ESP32-S3 module.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/peak-bench/)
+[Web version](https://www.leochai.com/notes/peak-bench/)
 
 2026-02-15
 

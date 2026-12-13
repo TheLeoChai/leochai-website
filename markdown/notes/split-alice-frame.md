@@ -2,7 +2,7 @@
 
 Full-height keycaps, sound-damping layers and a removable weight already compete for space.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/split-alice-frame/)
+[Web version](https://www.leochai.com/notes/split-alice-frame/)
 
 2026-11-29
 

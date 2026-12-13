@@ -2,7 +2,7 @@
 
 我用离线模拟研究反复回想怎样放大情绪反应。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/ai-society-replay/)
+[网页版本](https://www.leochai.com/zh/notes/ai-society-replay/)
 
 2026-11-15
 

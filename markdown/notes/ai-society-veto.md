@@ -2,7 +2,7 @@
 
 Two veto records could end up with the same identifier.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/ai-society-veto/)
+[Web version](https://www.leochai.com/notes/ai-society-veto/)
 
 2026-08-25
 

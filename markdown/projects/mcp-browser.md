@@ -2,7 +2,7 @@
 
 One Python server for inspecting a page in Edge and repeating the same browser checks after a change.
 
-[Web version](https://theleochai.github.io/leochai-website/projects/mcp-browser/)
+[Web version](https://www.leochai.com/projects/mcp-browser/)
 
 I had two overlapping versions of one browser tool. One was for exploring a page, the other for testing it. I merged them so an agent can look into a problem and then turn what it found into a check it can run again.
 

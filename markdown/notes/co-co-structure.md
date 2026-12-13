@@ -2,7 +2,7 @@
 
 The two commits give a small example of how a mod project fits together.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/co-co-structure/)
+[Web version](https://www.leochai.com/notes/co-co-structure/)
 
 2020-04-10
 

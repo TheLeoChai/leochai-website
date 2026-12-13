@@ -2,7 +2,7 @@
 
 我可以从另一台电脑给台式机的 GPU 排任务，在 Windows 托盘里查看队列和运行状态。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/projects/gpu-worker/)
+[网页版本](https://www.leochai.com/zh/projects/gpu-worker/)
 
 发任务时，我把要运行的 Git 版本一起交给台式机。GPU Worker 给每个任务分配独立的工作目录，按队列逐个执行。在发出请求的电脑上，我就能看日志、取消任务，或取回任务生成的文件。
 

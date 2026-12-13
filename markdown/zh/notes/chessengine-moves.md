@@ -2,7 +2,7 @@
 
 一条涉及吃王的走法暴露了引擎处理走法时的一个假设。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/chessengine-moves/)
+[网页版本](https://www.leochai.com/zh/notes/chessengine-moves/)
 
 2025-12-14
 

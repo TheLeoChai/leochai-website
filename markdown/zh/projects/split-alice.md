@@ -2,7 +2,7 @@
 
 一把可以合拢、分开或抬高内侧的磁轴键盘，配有集 USB 扩展和音频接口于一体的桌面扩展坞。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/projects/split-alice/)
+[网页版本](https://www.leochai.com/zh/projects/split-alice/)
 
 左右两半都能独立使用，各有一块小屏幕和一个旋钮。左侧多了一列宏键，右侧则留给导航键。
 

@@ -2,7 +2,7 @@
 
 这组渲染图展示了键盘合拢和分开的样子。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/split-alice-angles/)
+[网页版本](https://www.leochai.com/zh/notes/split-alice-angles/)
 
 2026-12-04
 

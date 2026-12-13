@@ -2,7 +2,7 @@
 
 A team-built cover letter generator that combines a job posting with résumé details and a document template.
 
-[Web version](https://theleochai.github.io/leochai-website/projects/covrai/)
+[Web version](https://www.leochai.com/projects/covrai/)
 
 The job description is already open in the browser. Why type it in again? I worked on the Chromium extension that reads the posting and sends its details to our Python server. The server uses a language model to draft the letter from the job and résumé information, then applies a document template.
 

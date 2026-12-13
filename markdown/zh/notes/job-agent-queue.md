@@ -2,7 +2,7 @@
 
 一张卡住的表单可能拖住整条队列。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/job-agent-queue/)
+[网页版本](https://www.leochai.com/zh/notes/job-agent-queue/)
 
 2026-09-27
 

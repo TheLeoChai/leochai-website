@@ -2,7 +2,7 @@
 
 同一组输入可以用来对照两个版本的计算结果。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/circuit-expression-calculator-gates/)
+[网页版本](https://www.leochai.com/zh/notes/circuit-expression-calculator-gates/)
 
 2024-06-11
 

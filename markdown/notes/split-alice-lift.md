@@ -2,7 +2,7 @@
 
 The first lift used articulated feet and a pin to lock the angle.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/split-alice-lift/)
+[Web version](https://www.leochai.com/notes/split-alice-lift/)
 
 2026-10-19
 

@@ -2,7 +2,7 @@
 
 旧配置里还写着 Agent Hub。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/openprojects-rename/)
+[网页版本](https://www.leochai.com/zh/notes/openprojects-rename/)
 
 2026-12-10
 

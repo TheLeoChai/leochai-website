@@ -2,7 +2,7 @@
 
 检验记忆检索时，也要看那些本来就没有相关记录的问题。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/ai-society-recall/)
+[网页版本](https://www.leochai.com/zh/notes/ai-society-recall/)
 
 2026-11-28
 

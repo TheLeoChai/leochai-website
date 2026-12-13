@@ -2,7 +2,7 @@
 
 An ordered slideshow needs more than a folder full of photos.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/photo-bot-offline/)
+[Web version](https://www.leochai.com/notes/photo-bot-offline/)
 
 2026-12-07
 

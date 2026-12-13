@@ -2,7 +2,7 @@
 
 笔记本用自定义类型模拟 32 位寄存器。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/mips-emulator-registers/)
+[网页版本](https://www.leochai.com/zh/notes/mips-emulator-registers/)
 
 2025-07-16
 

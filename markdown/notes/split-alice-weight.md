@@ -2,7 +2,7 @@
 
 The full top cover came back in V0.14.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/split-alice-weight/)
+[Web version](https://www.leochai.com/notes/split-alice-weight/)
 
 2026-10-21
 

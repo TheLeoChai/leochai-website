@@ -2,7 +2,7 @@
 
 The archive separates individual sensor and motor experiments from the code that combines them.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/arduino-sketches/)
+[Web version](https://www.leochai.com/notes/arduino-sketches/)
 
 2018-11-07
 

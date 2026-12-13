@@ -2,7 +2,7 @@
 
 I added a record of assistant activity with limits on where it can be recalled.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/peak-sources/)
+[Web version](https://www.leochai.com/notes/peak-sources/)
 
 2026-12-08
 

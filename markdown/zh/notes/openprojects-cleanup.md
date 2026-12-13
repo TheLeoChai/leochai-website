@@ -2,7 +2,7 @@
 
 会话中断时，子进程可能还在运行。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/openprojects-cleanup/)
+[网页版本](https://www.leochai.com/zh/notes/openprojects-cleanup/)
 
 2026-10-18
 

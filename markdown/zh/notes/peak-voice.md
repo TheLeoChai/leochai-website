@@ -2,7 +2,7 @@
 
 微信语音桥接已验证，手机播放和对话中切换模式还要分开测。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/peak-voice/)
+[网页版本](https://www.leochai.com/zh/notes/peak-voice/)
 
 2026-12-06
 

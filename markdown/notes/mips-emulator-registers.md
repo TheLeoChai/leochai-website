@@ -2,7 +2,7 @@
 
 The notebook uses a custom type to model a 32-bit register.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/mips-emulator-registers/)
+[Web version](https://www.leochai.com/notes/mips-emulator-registers/)
 
 2025-07-16
 

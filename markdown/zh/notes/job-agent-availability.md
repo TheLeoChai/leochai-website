@@ -2,7 +2,7 @@
 
 网页查不到，职位也可能仍然开放。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/job-agent-availability/)
+[网页版本](https://www.leochai.com/zh/notes/job-agent-availability/)
 
 2026-11-01
 

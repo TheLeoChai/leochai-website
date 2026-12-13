@@ -2,7 +2,7 @@
 
 Normalization has to follow the same parameters as the operands.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/pyfloat-normalization/)
+[Web version](https://www.leochai.com/notes/pyfloat-normalization/)
 
 2024-05-28
 

@@ -2,7 +2,7 @@
 
 An offline simulation let me examine how repeated recall could amplify a reaction.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/ai-society-replay/)
+[Web version](https://www.leochai.com/notes/ai-society-replay/)
 
 2026-11-15
 

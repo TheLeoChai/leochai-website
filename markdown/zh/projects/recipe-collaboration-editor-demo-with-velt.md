@@ -2,7 +2,7 @@
 
 围绕同一份食谱 PDF，用 Velt 提供评论、通知和聊天功能。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/projects/recipe-collaboration-editor-demo-with-velt/)
+[网页版本](https://www.leochai.com/zh/projects/recipe-collaboration-editor-demo-with-velt/)
 
 我用 React 做了一个 PDF 阅读器，让大家讨论做法时能对照同一份食谱。会话、评论和聊天由 Velt 处理，实时协作需要先配置 Velt。
 

@@ -2,7 +2,7 @@
 
 主会话回退时，还得顾及旁支的历史记录。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/leos-opencode-revert/)
+[网页版本](https://www.leochai.com/zh/notes/leos-opencode-revert/)
 
 2026-08-16
 

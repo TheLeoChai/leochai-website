@@ -2,7 +2,7 @@
 
 按关键词查职位，得先知道去哪儿查。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/jobfinding-portals/)
+[网页版本](https://www.leochai.com/zh/notes/jobfinding-portals/)
 
 2025-07-16
 

@@ -2,7 +2,7 @@
 
 在 CAD 里，扩展坞上盖直接翻开时仍会碰到内部零件。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/split-alice-clearance/)
+[网页版本](https://www.leochai.com/zh/notes/split-alice-clearance/)
 
 2026-12-09
 

@@ -2,7 +2,7 @@
 
 OCR experiments to locate subtitles and other text embedded in video frames.
 
-[Web version](https://theleochai.github.io/leochai-website/projects/auto-tiktok-repost/)
+[Web version](https://www.leochai.com/projects/auto-tiktok-repost/)
 
 To put translated captions over a video, I first needed to find the text already in the picture. I tried EAST, EasyOCR, PaddleOCR and MMOCR on still images and video frames.
 

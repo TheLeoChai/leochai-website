@@ -2,7 +2,7 @@
 
 从单独的传感器和电机实验，可以一路读到组合多项功能的代码。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/arduino-sketches/)
+[网页版本](https://www.leochai.com/zh/notes/arduino-sketches/)
 
 2018-11-07
 

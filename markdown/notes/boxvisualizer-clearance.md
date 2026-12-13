@@ -2,7 +2,7 @@
 
 Adding a manual editor exposed a distinction between avoiding overlap and leaving enough room.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/boxvisualizer-clearance/)
+[Web version](https://www.leochai.com/notes/boxvisualizer-clearance/)
 
 2026-04-08
 

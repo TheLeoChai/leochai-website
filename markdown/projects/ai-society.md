@@ -2,7 +2,7 @@
 
 I study how a conversational agent recalls an experience, changes its stance and decides whether to respond.
 
-[Web version](https://theleochai.github.io/leochai-website/projects/ai-society/)
+[Web version](https://www.leochai.com/projects/ai-society/)
 
 A reply can sound familiar even when the agent retrieved nothing. How would I know whether an earlier conversation actually mattered? I built AI Society to trace what the agent noticed, what it recalled and which decisions reached the outside world.
 

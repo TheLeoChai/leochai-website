@@ -2,7 +2,7 @@
 
 A failed availability check leaves the posting’s status unknown.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/job-agent-availability/)
+[Web version](https://www.leochai.com/notes/job-agent-availability/)
 
 2026-11-01
 

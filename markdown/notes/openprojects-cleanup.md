@@ -2,7 +2,7 @@
 
 A failed session can leave child processes running.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/openprojects-cleanup/)
+[Web version](https://www.leochai.com/notes/openprojects-cleanup/)
 
 2026-10-18
 

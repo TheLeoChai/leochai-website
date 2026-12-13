@@ -2,7 +2,7 @@
 
 A king capture exposed an assumption in the team’s move handling.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/chessengine-moves/)
+[Web version](https://www.leochai.com/notes/chessengine-moves/)
 
 2025-12-14
 

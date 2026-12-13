@@ -2,7 +2,7 @@
 
 The club site splits page assembly and interaction between PHP and JavaScript.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/compsci-pages/)
+[Web version](https://www.leochai.com/notes/compsci-pages/)
 
 2019-05-21
 

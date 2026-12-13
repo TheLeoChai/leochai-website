@@ -2,7 +2,7 @@
 
 两次提交留下了一个小例子，可以用来看模组项目的结构。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/co-co-structure/)
+[网页版本](https://www.leochai.com/zh/notes/co-co-structure/)
 
 2020-04-10
 

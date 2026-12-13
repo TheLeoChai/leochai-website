@@ -2,7 +2,7 @@
 
 全高键帽、消音层和可拆配重已经占去了不少空间。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/notes/split-alice-frame/)
+[网页版本](https://www.leochai.com/zh/notes/split-alice-frame/)
 
 2026-11-29
 

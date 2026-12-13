@@ -2,7 +2,7 @@
 
 A new push can make a review stale before it reaches GitHub.
 
-[Web version](https://theleochai.github.io/leochai-website/notes/pr-review-watcher-w90-revision/)
+[Web version](https://www.leochai.com/notes/pr-review-watcher-w90-revision/)
 
 2026-10-15
 

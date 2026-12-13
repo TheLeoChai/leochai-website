@@ -2,7 +2,7 @@
 
 我做了一套可穿戴录音系统，可以按时间、原话或大意查找录音，也可以直接在微信或 Discord 里提问。
 
-[网页版本](https://theleochai.github.io/leochai-website/zh/projects/peak/)
+[网页版本](https://www.leochai.com/zh/projects/peak/)
 
 有时我记得一句原话，有时只记得那天大概聊了什么。为了能从这两种线索找回同一段录音，我把随身录音器、网络存储设备和桌面电脑接到了一起。
 
