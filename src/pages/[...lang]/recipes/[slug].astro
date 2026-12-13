@@ -1,0 +1,6 @@
+---
+import Entry from '../../../features/reading/Entry.astro'
+import { paths } from '../../../features/reading/entries'
+export const getStaticPaths = () => paths('recipes')
+---
+<Entry {...Astro.props} />

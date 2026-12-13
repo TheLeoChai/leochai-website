@@ -1,0 +1,9 @@
+---
+// The curved brackets from the LC logo, drawn around a piece of text.
+---
+<span class="bracket"><svg viewBox="-39 10 30 80" aria-hidden="true"><path d="M-15 19Q-22.35 34.5 -32.5 50Q-22.35 65.5 -15 81"/></svg><slot /><svg viewBox="141 10 30 80" aria-hidden="true"><path d="M146.5 19Q153.85 34.5 164 50Q153.85 65.5 146.5 81"/></svg></span>
+<style>
+  .bracket { font-weight: 700 }
+  svg { display: inline-block; height: 1.5em; width: .56em; margin-inline: .18em; vertical-align: -.42em; overflow: visible }
+  path { fill: none; stroke: var(--mint); stroke-width: 11; stroke-linecap: round; stroke-linejoin: round }
+</style>

@@ -1,0 +1,9 @@
+name: "Leo's site: open Projects from Home"
+steps:
+  - navigate: "https://www.leochai.com/leochai-website/"
+  - expect_text_visible: "Leo Chai"
+  - click: "Projects"
+  - expect_url_matches: "/projects/"
+  - expect_text_visible: "OpenProjects"
+  - expect_no_console_errors: {}
+  - expect_no_network_errors: {}

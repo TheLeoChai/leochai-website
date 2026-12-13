@@ -1,0 +1,101 @@
+---
+import { getCollection } from 'astro:content'
+import Shell from '../../../layouts/Shell.astro'
+import { asset, href, locales, type Lang } from '../../../lib/routes'
+import { arrange, tracks, labels, major, milestone, period, slug, types } from '../../../features/projects/catalog'
+import '../../../features/projects/sequence.css'
+
+export const getStaticPaths = locales
+const lang: Lang = Astro.props.lang
+const zh = lang === 'zh'
+const rank = (id:string) => major.indexOf(slug(id)) + 1 || Infinity
+const entries = await getCollection('projects', p => p.data.lang === lang)
+const { years, rows } = arrange(entries)
+const pictures: Record<string,string> = { 'split-alice':'ask/kb-hero-800.webp' }
+const projects = entries
+  .sort((a,b) => milestone(b.data).localeCompare(milestone(a.data)) ||
+    rank(a.id) - rank(b.id) || (b.data.start || '').localeCompare(a.data.start || '') || a.id.localeCompare(b.id))
+  .map(({id,data}) => ({
+    ...data, id:slug(id), url:href('projects/' + slug(id), lang), date:period(data),
+    year: milestone(data) === 'ongoing' ? (zh ? '进行中' : 'Now') : milestone(data).split('-')[0] || (zh ? '日期未知' : 'Undated'),
+    picture: pictures[slug(id)],
+  }))
+const description = zh ? '按年份和类型浏览 Leo Chai 的人工智能、硬件、软件和网站项目。' : 'Explore Leo Chai’s AI, hardware, software and web projects by year and follow the build logs.'
+const tall = rows.map(r => r.lanes * 30 + 12 + 'px').join(' ')
+const link = (id:string) => href('projects/' + slug(id), lang)
+---
+<Shell lang={lang} page="projects" image="mark.svg" description={description}>
+  <div class="wrap projects">
+    <header>
+      <h1>{zh ? '项目' : 'Projects'}</h1>
+      <p>
+        <span class="wide" hidden>{zh ? '每个音符是一个项目。横向看时间，纵向看类型。' : 'Each note is a project. Read across for when, down for what kind.'}</span>
+        <span class="narrow">{zh ? '每一行是一个项目，左侧色块表示类型。' : 'Each row is a project. The coloured notes show what kind.'}</span>
+      </p>
+    </header>
+    <div class="sequence" hidden>
+      <a class="jump" href="#project-list">{zh ? '跳到项目列表' : 'Skip to project list'}</a>
+      <div class="tracks" role="group" aria-label={zh ? '按类型筛选' : 'Filter by type'} style={{'--rows':tall}}>
+        <button class="key" data-filter="" aria-pressed="true">{zh ? '全部' : 'All'}</button>
+        {tracks.map(type => <button class="key" data-filter={type} aria-pressed="false"><i class={type}></i>{labels[lang][type]}</button>)}
+      </div>
+      <div class="score" style={{'--rows':tall}}>
+        <div class="years" style={{gridTemplateColumns:years.map(y => y.weight.toFixed(3) + 'fr').join(' ')}}>
+          {years.map(({year}) => <span><b>{String(year).slice(0,2)}</b>{String(year).slice(2)}</span>)}
+        </div>
+        {rows.map(({type,clips}) => <div class:list={['beats',type]}>
+          {clips.map(({id,data,name,left,width,side,lane,open}) =>
+            <a href={link(id)} class:list={['clip',side,{open}]} aria-label={data.title + ', ' + period(data)}
+              style={{left:left * 100 + '%', width:width * 100 + '%', top:lane * 30 + 9 + 'px'}}
+              data-types={data.types.join(' ')} data-id={slug(id)} data-stack={data.stack.slice(0,4).join(' · ')}
+              data-title={data.title} data-date={period(data)} data-summary={data.summary} data-start={left}>
+              <span>{name}</span>
+            </a>)}
+        </div>)}
+        <div class="needle" aria-hidden="true">{tracks.map(type => <i class={type} data-node={type}></i>)}</div>
+      </div>
+      <div class="transport">
+        <div class="deck">
+          <button class="key" data-step="-1" aria-label={zh ? '上一个项目' : 'Previous project'}>
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M17 4L7 10 17 16Z M6 4H3V16H6Z"/></svg>
+          </button>
+          <button class="key" data-play data-stop={zh ? '停止' : 'Stop'}>
+            <svg width="18" height="20" viewBox="0 0 18 20" aria-hidden="true"><path fill="currentColor" d="M3 3L16 10 3 17Z"/><path fill="currentColor" d="M3 4H15V16H3Z"/></svg>
+            <span>{zh ? '播放' : 'Play'}</span>
+          </button>
+          <button class="key" data-step="1" aria-label={zh ? '下一个项目' : 'Next project'}>
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M3 4L13 10 3 16Z M14 4H17V16H14Z"/></svg>
+          </button>
+        </div>
+        <div class="now" aria-live="polite">
+          <a class="selection"></a>
+          <p></p>
+        </div>
+        <div class="facts"><strong></strong><span></span></div>
+      </div>
+    </div>
+    <div class="order" id="project-list" tabindex="-1" hidden>
+      <output></output>
+      <select aria-label={zh ? '日期排序' : 'Sort by date'}>
+        <option value="new">{zh ? '从新到旧' : 'Newest first'}</option>
+        <option value="old">{zh ? '从旧到新' : 'Oldest first'}</option>
+      </select>
+    </div>
+    <ul class="catalog">
+      {projects.map((p,i) => <li class:list={{major:major.includes(p.id), pictured:p.picture}} data-types={p.types.join(' ')} data-id={p.id}
+        data-dated={p.start || p.end ? 'yes' : 'no'} data-year={p.year} data-lead={p.year !== projects[i-1]?.year ? '' : undefined}>
+        <span class="year" aria-hidden="true">{p.year}</span>
+        <span class="lanes" aria-hidden="true">{tracks.map(type => <i class:list={[type,{on:p.types.includes(type)}]}></i>)}</span>
+        <a href={p.url}>
+          <h2>{p.title}</h2>
+          <p>{p.summary}</p>
+          <small>{p.date}<span>{types(p)}</span></small>
+        </a>
+        {p.picture && <img src={asset(p.picture)} width="800" height="450" alt="" loading="lazy" />}
+      </li>)}
+    </ul>
+  </div>
+</Shell>
+<script>
+  import '../../../features/projects/sequence'
+</script>

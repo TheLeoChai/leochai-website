@@ -1,25 +1,28 @@
 #!/usr/bin/env bash
-# Publish site/ to the gh-pages branch.
-# GitHub Pages builds the gh-pages branch directly (legacy build) — no Actions required.
+# Test, build and publish the public site to gh-pages, served at https://www.leochai.com/.
 set -euo pipefail
 
 ROOT="$(git rev-parse --show-toplevel)"
 WT="$ROOT/.gh-pages-tmp"
+cd "$ROOT"
 
-git -C "$ROOT" worktree remove --force "$WT" 2>/dev/null || true
-git -C "$ROOT" fetch -q origin gh-pages 2>/dev/null || true
-if git -C "$ROOT" rev-parse --verify -q origin/gh-pages >/dev/null; then
-  git -C "$ROOT" worktree add "$WT" -B gh-pages origin/gh-pages >/dev/null
-else
-  git -C "$ROOT" worktree add --detach "$WT" main >/dev/null
-  git -C "$WT" checkout --orphan gh-pages
-fi
+npm test
+PUBLIC_INDEXING=true npm run build
+grep -q 'noindex' site/index.html && { echo "Home is marked noindex" >&2; exit 1; }
+
+# Old draft links lead to the live site.
+mkdir -p site/leochai-website
+cat > site/leochai-website/index.html <<'HTML'
+<!doctype html><html lang="en"><title>Leo Chai</title><meta name="robots" content="noindex"><link rel="canonical" href="https://www.leochai.com/"><meta http-equiv="refresh" content="0;url=/"><a href="/">Leo Chai</a></html>
+HTML
+
+git fetch -q origin gh-pages
+git worktree add -q --detach "$WT" origin/gh-pages
 trap 'git -C "$ROOT" worktree remove --force "$WT"' EXIT
-
 git -C "$WT" rm -rfq .
-cp -r "$ROOT/site/." "$WT/"
+cp -r site/. "$WT/"
 git -C "$WT" add -A
-git -C "$WT" commit -qm "Publish site $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-git -C "$WT" push origin gh-pages
-
-echo "Published. Preview: https://theleochai.github.io/leochai-website/"
+if git -C "$WT" diff --cached --quiet; then echo "Nothing to publish."; exit 0; fi
+git -C "$WT" commit -qm "Publish site"
+git -C "$WT" push -q origin HEAD:gh-pages
+echo "Published: https://www.leochai.com/"

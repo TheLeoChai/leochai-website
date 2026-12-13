@@ -1,0 +1,96 @@
+---
+import '@fontsource-variable/bricolage-grotesque'
+import '@fontsource-variable/manrope'
+import '../styles/base.css'
+import { profiles } from '../lib/profile'
+import { getCollection } from 'astro:content'
+import { bio, listed } from '../features/reading/entries'
+import { asset, href, pages, type Page, type Lang } from '../lib/routes'
+
+interface Props {
+  lang: Lang
+  page: Page
+  title?: string
+  description: string
+  image?: string
+  alternate?: string
+  schema?: 'BlogPosting' | 'Recipe' | 'SoftwareSourceCode' | 'CreativeWork'
+  details?: Record<string, unknown>
+  draft?: boolean
+}
+const { lang, page, title, description, image = 'openprojects.png', schema, details, draft } = Astro.props
+const zh = lang === 'zh'
+const tabs = listed(await getCollection('recipes'))
+const label = pages[page][zh ? 1 : 0]
+const heading = title || label
+const fullTitle = page ? heading + ' · Leo Chai' : 'Leo Chai'
+const origin = 'https://www.leochai.com/'
+const canonical = new URL(Astro.url.pathname.replace(/^\/leochai-website\//, '/'), origin).href
+const counterpart = Astro.props.alternate ?? (title && title !== label ? undefined : href(page, zh ? 'en' : 'zh'))
+const translated = counterpart && new URL(counterpart.replace(/^\/leochai-website\//, '/'), origin).href
+const alternates = translated && { en: zh ? translated : canonical, zh: zh ? canonical : translated }
+const social = new URL(image,origin).href
+const indexable = import.meta.env.PROD && import.meta.env.BASE_URL === '/' && import.meta.env.PUBLIC_INDEXING === 'true' && !draft
+const person = { '@type': 'Person', '@id': origin + '#leo', name: 'Leo Chai', url: origin, jobTitle: zh ? '软件工程师' : 'Software engineer', description: bio[lang], sameAs: Object.values(profiles) }
+const website = { '@type': 'WebSite', '@id': origin + '#site', name: 'Leo Chai', url: origin }
+const crumbs = [
+  [pages[''][zh ? 1 : 0], zh ? origin + 'zh/' : origin],
+  [label, origin + (zh ? 'zh/' : '') + page + '/'],
+  ...(title && title !== label ? [[title, canonical]] : []),
+]
+const graph = [
+  website,
+  {
+    '@type': schema || (page ? 'WebPage' : 'ProfilePage'),
+    url: canonical, name: page ? heading : 'Leo Chai', description, image: social, inLanguage: zh ? 'zh-Hans' : 'en',
+    isPartOf: { '@id': website['@id'] },
+    ...(!page ? { mainEntity: person } : {}),
+    ...(schema ? { headline: heading, author: person, ...details } : {}),
+  },
+  ...(page ? [{ '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name,item],i) =>
+    ({ '@type': 'ListItem', position: i + 1, name, item })) }] : []),
+]
+---
+<!doctype html>
+<html lang={zh ? 'zh-Hans' : 'en'} id="top">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {!indexable && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={canonical} />
+    {alternates && <>
+      <link rel="alternate" hreflang="en" href={alternates.en} />
+      <link rel="alternate" hreflang="zh-Hans" href={alternates.zh} />
+      <link rel="alternate" hreflang="x-default" href={alternates.en} />
+    </>}
+    <link rel="icon" type="image/svg+xml" href={asset('mark.svg')} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:type" content={schema === 'BlogPosting' ? 'article' : 'website'} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={social} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')} />
+  </head>
+  <body>
+    <a class="skip" href="#main">{zh ? '跳到正文' : 'Skip to content'}</a>
+    <header class="wrap mast">
+      <a class="brand" href={href('',lang)}>
+        <img width="60" height="30" alt="" src={asset('logo.svg')} />Leo Chai
+      </a>
+      <nav aria-label={zh ? '主导航' : 'Main'}>
+        {tabs.map(id =>
+          <a class="key" href={href(id,lang)} aria-current={id === page ? 'page' : undefined}>{pages[id][zh ? 1 : 0]}</a>
+        )}
+      </nav>
+      <a class="language" lang={zh ? 'en' : 'zh-Hans'} href={Astro.props.alternate ?? href(page,zh ? 'en' : 'zh')}>
+        <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+        {zh ? 'English' : '中文'}
+      </a>
+    </header>
+    <main id="main" tabindex="-1"><slot /></main>
+    <footer class="wrap"><span>© Leo Chai</span><a href="#top">{zh ? '回到顶部' : 'Back to top'}</a></footer>
+  </body>
+</html>

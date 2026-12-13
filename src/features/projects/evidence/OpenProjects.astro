@@ -1,0 +1,70 @@
+---
+import { Code } from 'astro:components'
+import type { ShikiTransformer } from 'shiki'
+import type { Lang } from '../../../lib/routes'
+interface Props { lang:Lang }
+const zh = Astro.props.lang === 'zh'
+const source = 'https://github.com/TheLeoChai/openprojects/blob/b7dc9aba0cd89beeed2339e7857c9d65eba273bc/src/project-context.ts#L30-L46'
+const root = `export function findProjectRoot(cwd: string): { root: string; file: string } | null {
+  let dir = path.resolve(cwd);
+  for (let i = 0; i < 40; i++) {
+    for (const f of INSTRUCTION_FILES) {
+      try {
+        if (fs.statSync(path.join(dir, f)).isFile()) return { root: dir, file: f };
+      } catch {
+        /* not here */
+      }
+    }
+    if (fs.existsSync(path.join(dir, ".git"))) return null;
+    const up = path.dirname(dir);
+    if (up === dir) return null;
+    dir = up;
+  }
+  return null;
+}`
+const files = [['AGENTS.md',false],['knowledge/',false],['decisions/2026-03-launch.md',true],['glossary.md',true]] as const
+const mark: ShikiTransformer = { line(node, line) { if (line === 11) this.addClassToHast(node,'mark') } }
+---
+<figure class="exhibit handoff">
+  <figcaption>
+    <strong>{zh ? '项目文件夹怎样变成智能体的开场资料' : 'How a project folder becomes an agent’s first page'}</strong>
+    {zh ? '示例项目来自公开文档，内容有删节。' : 'The example project is from the public docs, shortened here.'}
+  </figcaption>
+  <div class="tree">
+    <b>my-project/</b>
+    {files.map(([name,deep]) => <span class:list={{deep}}>{name}</span>)}
+  </div>
+  <div class="page">
+    <p><b>## Project context</b></p>
+    <p>Project root: my-project<br/>Instructions file: AGENTS.md</p>
+    <p><b>### Project instructions</b><br/>Answer in plain English. Ask before changing the schema.</p>
+    <p><b>### Knowledge index</b><br/>- decisions/2026-03-launch.md<br/>- glossary.md</p>
+  </div>
+  <ul class="to" aria-label={zh ? '收到同样内容的智能体' : 'Agents that receive it'}><li>Claude Code</li><li>Codex</li><li>Antigravity</li></ul>
+</figure>
+<figure class="exhibit code">
+  <figcaption>
+    <strong>{zh ? '往上找项目说明，遇到 Git 根目录就停' : 'Look upward for the rules, and stop at a Git root'}</strong>
+    <p>{zh ? '无论从项目的哪个子目录启动，智能体都能找到同一份说明。标亮的这行防止嵌套仓库误用外层项目的规则。' : 'An agent can start in any subfolder and still find the same instructions. The marked line keeps a nested repository from picking up the outer project’s rules.'}</p>
+    <a href={source}>src/project-context.ts</a>
+  </figcaption>
+  <Code code={root} lang="ts" theme="css-variables" transformers={[mark]} />
+</figure>
+<style>
+  .handoff { display:grid; grid-template-columns:minmax(230px,1fr) minmax(0,2fr) auto; gap:24px 32px; align-items:center }
+  .handoff figcaption { grid-column:1/-1; margin:0 }
+  .tree, .page { font:500 .9375rem/1.7 var(--mono); overflow-wrap:anywhere }
+  .tree span { display:block; padding-left:1.5em }
+  .tree .deep { padding-left:3em }
+  .page { background:var(--ice); border-radius:6px; padding:20px 24px; line-height:1.6 }
+  .page p + p { margin-top:12px }
+  .to { list-style:none; margin:0; padding:0; display:grid; gap:8px; font-weight:750 }
+  .to li { padding:8px 16px; background:#d8f3f0; border-radius:6px }
+  @media(max-width:860px) {
+    .handoff { grid-template-columns:minmax(0,1fr); gap:20px }
+    .to { display:flex; flex-wrap:wrap }
+    .to li { padding:6px 12px; font-size:.9375rem }
+    .page { padding:16px }
+    .tree, .page { font-size:.8125rem }
+  }
+</style>

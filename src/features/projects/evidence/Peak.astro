@@ -1,0 +1,55 @@
+---
+import { asset, type Lang } from '../../../lib/routes'
+interface Props { lang:Lang; media:{src:string;alt:string;caption?:string}[] }
+const { lang, media } = Astro.props
+const zh = lang === 'zh'
+const t = (en:string,cn:string) => zh ? cn : en
+const places = [t('Recorder','录音器'),t('Network storage','网络存储'),t('Desktop GPU','桌面显卡'),t('Chat','聊天')]
+const stops: [number,string,string][] = [
+  [0,t('Record','录音'),t('Audio goes to the card in segments.','音频分段写入存储卡。')],
+  [1,t('Queue','排队'),t('Recordings wait here while the desktop is off.','桌面电脑没开机，录音就在这里等。')],
+  [2,t('Transcribe','转写'),t('Find speech, separate speakers, align each word.','检测语音，区分说话人，逐词对齐。')],
+  [1,t('Index','建立索引'),t('Group segments into episodes I can search.','把片段归成事件，方便检索。')],
+  [3,t('Answer','回答'),t('Reply with the segments it came from.','附上答案出自哪几段录音。')],
+]
+---
+<div class="opening">
+  {media.map(item => <figure>
+    <img src={asset(item.src)} alt={item.alt} />
+    <figcaption>{item.caption}</figcaption>
+  </figure>)}
+</div>
+<figure class="exhibit">
+  <figcaption>
+    <strong>{t('One conversation, from microphone to answer','一段对话，从麦克风到回答')}</strong>
+    {t('Illustration of where each step runs.','示意图，展示每一步在哪里运行。')}
+  </figcaption>
+  <div class="grid">
+    {places.map((place,row) => <b style={{gridRow:row + 1}}>{place}</b>)}
+    <ol>{stops.map(([row,name,detail],i) => <li style={{gridRow:row + 1,gridColumn:i + 1}}>
+      <strong>{name}</strong><span>{detail}</span><em>{places[row]}</em>
+    </li>)}</ol>
+  </div>
+</figure>
+<style>
+  /* Both images end up the same height. */
+  .opening { display:grid; grid-template-columns:minmax(0,920fr) minmax(0,722fr); gap:8px; margin-bottom:24px }
+  .opening figure { margin:0 }
+  .opening img { display:block; width:100%; height:auto; border-radius:6px; background:var(--paper) }
+  .opening figcaption { padding:8px 4px; max-width:56ch; font-size:.9375rem; color:var(--muted) }
+  .grid { display:grid; row-gap:4px; grid-template-columns:120px minmax(0,1fr); grid-template-rows:repeat(4,104px) }
+  .grid > b { grid-column:1/-1; display:flex; align-items:center; font-size:.9375rem; border-radius:6px; padding-left:14px }
+  .grid > b { background:var(--ice) }
+  ol { grid-column:2; grid-row:1/-1; width:100%; height:100%; min-height:0 }
+  ol { list-style:none; margin:0; padding:0; display:grid; row-gap:4px; grid-template-columns:repeat(5,minmax(0,1fr)); grid-template-rows:repeat(4,104px) }
+  li { background:#bfeee8; border-radius:6px; padding:12px 14px; font-size:.875rem; line-height:1.35 }
+  li strong { display:block; font:760 1.0625rem/1.3 var(--display) }
+  li em { display:none }
+  @media(max-width:960px) {
+    .grid, ol { display:block; height:auto }
+    .grid > b { display:none }
+    li { margin-bottom:6px; font-size:.9375rem; padding:12px 14px }
+    li em { display:block; font-style:normal; font-weight:750; font-size:.875rem; color:var(--teal); margin-top:4px }
+  }
+  @media(max-width:640px) { .opening { grid-template-columns:minmax(0,1fr) } }
+</style>

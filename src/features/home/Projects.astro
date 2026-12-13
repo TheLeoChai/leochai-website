@@ -1,0 +1,139 @@
+---
+import { Code } from 'astro:components'
+import { asset, href, type Lang } from '../../lib/routes'
+import Modules from './Modules.astro'
+import policy from './evidence/policy.json'
+import excerpt from './evidence/shell-parse.excerpt.txt?raw'
+import check from './evidence/check.yaml?raw'
+import report from './evidence/check.json'
+interface Props { lang: Lang }
+const { lang } = Astro.props
+const zh = lang === 'zh'
+const t = (en: string, cn: string) => zh ? cn : en
+const page = (slug: string) => href('projects/' + slug, lang)
+const { status, summary } = report
+const result = JSON.stringify({ status, summary }, null, 2)
+const ran = new Intl.DateTimeFormat(zh ? 'zh-CN' : 'en-CA', { dateStyle: 'long', timeZone: 'America/Toronto' }).format(report.started_at * 1000)
+// The example word in the comment beside the `words` column of Peak's database schema.
+const word = [
+  ['"w":"你好"', t('what was said', '说了什么')],
+  ['"s":1230', t('when it starts, in milliseconds', '开始时间，毫秒')],
+  ['"e":1610', t('when it ends', '结束时间')],
+  ['"p":0.93', t('how sure the model is', '模型的把握')],
+]
+---
+<section class="wrap openprojects" aria-labelledby="openprojects">
+  <div class="say">
+    <h2 id="openprojects"><a href={page('openprojects')} lang="en">OpenProjects</a></h2>
+    <p class="lead">{t('That check is one layer of my open-source tool for running coding agents from different companies together.', '上面的检查是 OpenProjects 的一层。这个开源工具让不同公司的编程智能体协同工作。')}</p>
+    <p>{t('From one assistant I can hand work to Claude Code, Codex or Antigravity and get the result back. Each agent uses its own login, and all of them start from the same project instructions. Parallel jobs can each get their own Git worktree, so they don’t overwrite each other.', '我可以在一个助手里把任务交给 Claude Code、Codex 或 Antigravity，再收回结果。每个智能体使用自己的账号，读取同一份项目说明。并行任务可以各用一个独立的 Git 工作树，避免互相覆盖。')}</p>
+    <p class="links"><a href="https://github.com/TheLeoChai/openprojects">{t('Source on GitHub','GitHub 源码')}</a> <a href="https://www.npmjs.com/package/openprojects">npm</a></p>
+  </div>
+  <figure>
+    <Code code={excerpt.trim()} lang="ts" theme="css-variables" />
+    <figcaption>
+      <p>{t('A command can hide another command, so the reader calls itself on every script it finds. If it loses track, through an unclosed quote or too many layers, it doesn’t guess. The agent has to ask.', '一条命令里可能藏着另一条命令，所以每找到一段脚本，这个函数就再调用自己检查一遍。如果引号没有闭合，或者嵌套太深，它不会猜测，而是让智能体先请示。')}</p>
+      <a href={`https://github.com/TheLeoChai/openprojects/blob/${policy.commit}/src/policy/shell-parse.ts`}>shell-parse.ts</a>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="society" aria-labelledby="ai-society">
+  <div class="wrap">
+    <div class="say">
+      <h2 id="ai-society"><a href={page('ai-society')} lang="en">AI Society</a></h2>
+      <p class="lead">{t('How can you tell whether a memory changed an answer?', '怎样判断一段记忆是否改变了回答？')}</p>
+      <p>{t('This is my research project on conversational agents with lasting memory. Noticing, remembering and replying live in separate Python modules, so I can trace where a reply came from.', '我用这个项目研究拥有长期记忆的对话智能体。注意、记忆和回复分别放在独立的 Python 模块里，方便追溯一个回答从何而来。')}</p>
+      <p>{t('The map is counted from the import statements in the code. The module that picks an action stands alone. It is a pure function, so the same inputs and settings give the same decision. So far only its tests call it, and the live agent runs without it.', '这张图根据代码中的 import 语句统计。选择行动的模块自成一体。它是纯函数，输入和设置相同，决定就相同。目前只有测试会调用它，实际运行的智能体还没有用到。')}</p>
+    </div>
+    <Modules {lang} />
+  </div>
+</section>
+
+<section class="wrap peak" aria-labelledby="peak">
+  <div class="say">
+    <h2 id="peak"><a href={page('peak')} lang="en">Peak</a></h2>
+    <p class="lead">{t('A wearable recorder, and a search engine for what it hears.', '随身佩戴的录音设备，也是录音的搜索引擎。')}</p>
+    <p>{t('I often remember the idea but not the words. Peak transcribes recordings on my own computer, works out who was speaking and lets me search by meaning, wording or time. Every match leads back to the original audio.', '我常常只记得大意，忘了原话。Peak 在我自己的电脑上转写录音、区分说话人，让我按语义、措辞或时间搜索。每条结果都能回到原始录音。')}</p>
+  </div>
+  <figure class="recorder">
+    <img src={asset('home/peak-recorder.webp')} width="836" height="632" loading="lazy" alt={t('Back of the closed recorder case, with two round buttons, a switch and a USB-C port', '录音设备外壳背面，侧面有两个圆形按钮和一个开关，端面是 USB-C 接口')} />
+    <figcaption>{t('CAD render of the recorder case, built around a XIAO ESP32S3.', '录音设备外壳的 CAD 渲染图，内部使用 XIAO ESP32S3。')}</figcaption>
+  </figure>
+  <figure class="word">
+    <dl>{word.map(([code, meaning]) => <div><dt><code>{code}</code></dt><dd>{meaning}</dd></div>)}</dl>
+    <figcaption>{t('Every word is stored with its own timing. This example is from a comment in the database schema.', '每个词都带着自己的时间戳保存。这个例子来自数据库结构里的注释。')}</figcaption>
+  </figure>
+</section>
+
+<section class="wrap browser" aria-labelledby="mcp-browser">
+  <div class="say">
+    <h2 id="mcp-browser"><a href={page('mcp-browser')} lang="en">MCP Browser</a></h2>
+    <p>{t('A Python server that lets an agent look around a web page, then repeat the same checks after a change. I merged two versions of it into one and kept the extra test features optional, so existing callers could keep working.', '一个 Python 服务器，让智能体检查网页，并在改动后重复同样的测试。我把它的两个版本合并成一个，额外的测试功能按需开启，以兼容原有调用方式。')}</p>
+  </div>
+  <figure>
+    <div class="pair">
+      <Code code={check.trim()} lang="yaml" theme="css-variables" />
+      <Code code={result} lang="json" theme="css-variables" />
+    </div>
+    <figcaption>{t(`The steps it was given, and part of the report it returned, when it tested a draft of this website on ${ran}.`, `${ran}，它测试了本网站的草稿。这里是测试步骤和报告节选。`)}</figcaption>
+  </figure>
+</section>
+<style>
+  section { scroll-margin-top: 24px }
+  h2 { font-size: clamp(2.25rem,4.4vw,4rem); line-height: 1; letter-spacing: -.035em }
+  .openprojects h2 { font-size: clamp(2.25rem,3.6vw,3.25rem) }
+  h2 a { color: inherit; text-decoration-color: var(--mint); text-decoration-thickness: .05em; text-underline-offset: .14em }
+  h2 a:hover { color: var(--teal) }
+  .say p { max-width: 56ch; margin-top: 16px; font-size: 1.0625rem; color: var(--muted) }
+  .say .lead { margin-top: 24px; font: 650 clamp(1.25rem,1.7vw,1.5rem)/1.3 var(--display); letter-spacing: -.015em; color: var(--ink); text-wrap: balance }
+  .links { display: flex; gap: 24px }
+  .links a, figcaption a { color: var(--ink); font-weight: 700; display: inline-flex; align-items: center; min-height: 44px }
+  figure { min-width: 0 }
+  figcaption { color: var(--muted); font-size: .9375rem; text-wrap: pretty }
+  figure :global(pre) {
+    margin: 0; padding: 24px; border-radius: 6px; font: 400 .8rem/1.75 var(--mono);
+    --astro-code-background: var(--paper); --astro-code-foreground: var(--ink);
+    --astro-code-token-constant: var(--ink); --astro-code-token-string: var(--teal); --astro-code-token-string-expression: var(--teal);
+    --astro-code-token-keyword: var(--muted); --astro-code-token-comment: var(--muted);
+    --astro-code-token-parameter: var(--ink); --astro-code-token-function: var(--ink); --astro-code-token-punctuation: var(--ink); --astro-code-token-link: var(--teal);
+  }
+  figure :global(pre code) { font: inherit; font-variant-ligatures: none }
+  .openprojects { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,2.4fr); gap: clamp(32px,4vw,56px); padding-block: clamp(64px,8vw,120px) }
+  .openprojects figcaption { display: grid; grid-template-columns: 1fr auto; gap: 4px 32px; align-items: baseline; margin-top: 16px }
+  .openprojects figcaption p { max-width: 58ch }
+  .society { background: var(--paper); padding-block: clamp(56px,7vw,104px) }
+  .society > div { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: clamp(32px,5vw,72px); align-items: center }
+  .peak { display: grid; grid-template-columns: minmax(0,7fr) minmax(0,5fr); gap: 0 clamp(32px,5vw,72px); align-items: center; padding-block: clamp(64px,8vw,120px) clamp(56px,6vw,88px) }
+  .peak .say { grid-area: 1/2 }
+  .recorder { grid-area: 1/1; margin-left: calc(var(--gutter) * -.5) }
+  .recorder img { width: 100% }
+  .recorder figcaption { margin: 8px 0 0 calc(var(--gutter) * .5) }
+  .word { grid-column: 1/-1; margin-top: clamp(40px,5vw,72px) }
+  .word dl { display: flex; flex-wrap: wrap; gap: 16px clamp(20px,3.6vw,56px); margin: 0 0 20px }
+  .word dt { font: 600 clamp(1.25rem,3vw,2.625rem)/1.2 var(--mono); letter-spacing: -.03em }
+  .word code { font: inherit; font-variant-ligatures: none }
+  .word dd { margin: 6px 0 0; color: var(--muted); font-size: .9375rem }
+  .browser { display: grid; grid-template-columns: minmax(0,4fr) minmax(0,8fr); gap: clamp(28px,4vw,56px); padding-bottom: clamp(64px,8vw,120px) }
+  .browser h2 { font-size: clamp(1.75rem,2.6vw,2.375rem); line-height: 1.1 }
+  .pair { display: grid; grid-template-columns: minmax(0,1.32fr) minmax(0,1fr); gap: 4px }
+  .browser :global(pre) { font-size: .78125rem; line-height: 1.65; padding: 20px }
+  .browser figcaption { margin-top: 14px }
+  @media(max-width: 1100px) {
+    .openprojects, .society > div, .browser { grid-template-columns: minmax(0,1fr) }
+  }
+  @media(max-width: 760px) {
+    .peak { grid-template-columns: minmax(0,1fr) }
+    .peak .say, .recorder { grid-area: auto }
+    .recorder { margin: 28px 0 0 }
+    .recorder figcaption { margin-left: 0 }
+    .word dl { display: grid; grid-template-columns: max-content 1fr; gap: 10px 18px }
+    .word dl div { display: grid; grid-template-columns: subgrid; grid-column: 1/-1; align-items: baseline }
+    .word dd { margin: 0 }
+    .pair { grid-template-columns: minmax(0,1fr) }
+  }
+  @media(max-width: 680px) {
+    figure :global(pre) { padding: 18px var(--gutter); margin-inline: calc(var(--gutter) * -1); border-radius: 0; font-size: .8125rem }
+    .openprojects figcaption { grid-template-columns: 1fr }
+  }
+</style>

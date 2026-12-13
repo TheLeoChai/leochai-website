@@ -7,3 +7,7 @@ dist/
 *.log
 .gh-pages-tmp/
 .build/
+
+.review/
+.astro/
+site/

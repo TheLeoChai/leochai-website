@@ -1,0 +1,10 @@
+let unsure = unterminatedQuote(line) ? "it has a quote that never closes" : undefined;
+if (depth > 0) {
+  for (const script of nested) {
+    if (!script.trim()) continue;
+    const inner = analyzeShell(script, dir, depth - 1);
+    commands.push(...inner.commands);
+    paths.push(...inner.paths);
+    unsure ??= inner.unsure;
+  }
+} else if (nested.some((x) => x.trim())) unsure ??= "it nests scripts deeper than the reader follows";

@@ -1,0 +1,15 @@
+---
+import Background from '../../features/home/Background.astro'
+import Opening from '../../features/home/Opening.astro'
+import Projects from '../../features/home/Projects.astro'
+import Shell from '../../layouts/Shell.astro'
+import { locales } from '../../lib/routes'
+export const getStaticPaths = locales
+const { lang } = Astro.props
+const description = lang === 'zh' ? 'Leo Chai 开发软件和 AI 系统，也用智能体自动完成编程任务。' : 'Leo Chai builds software and AI systems and uses agents to automate coding tasks.'
+---
+<Shell page="" {lang} {description}>
+  <Opening {lang} />
+  <Projects {lang} />
+  <Background {lang} />
+</Shell>

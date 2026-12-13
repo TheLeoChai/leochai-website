@@ -1,0 +1,32 @@
+---
+import { getCollection } from 'astro:content'
+import { href, type Lang } from '../../lib/routes'
+interface Props { slug:string; lang:Lang; order?:string[]; except?:string }
+const { slug, lang, order = [], except } = Astro.props
+const zh = lang === 'zh'
+const local = (id:string) => id.replace(/^zh\//,'')
+const ranks = new Map(order.map((id,i) => [local(id),i]))
+const notes = (await getCollection('notes', ({data,id}) =>
+  id !== except && data.lang === lang && local(data.project) === slug))
+  .sort((a,b) => (ranks.get(local(a.id)) ?? Infinity) - (ranks.get(local(b.id)) ?? Infinity)
+    || b.data.date.getTime() - a.data.date.getTime())
+const date = new Intl.DateTimeFormat(zh ? 'zh-CN' : 'en',{dateStyle:'medium', timeZone:'UTC'})
+---
+{notes.length > 0 && <section class="log" id="build-log">
+  <h2>{except ? (zh ? '日志里的其他记录' : 'More from this build log') : zh ? '开发日志' : 'Build log'}</h2>
+  <div>{notes.map(({data,id}) => <article>
+    <time datetime={data.date.toISOString().slice(0,10)}>{date.format(data.date)}</time>
+    <h3><a href={href('notes/' + local(id),lang)}>{data.title}</a></h3>
+    <p>{data.summary}</p>
+  </article>)}</div>
+</section>}
+<style>
+  h2 { font-size:1.75rem; margin-bottom:20px }
+    article + article { margin-top:28px }
+  time::before { content:''; display:inline-block; width:22px; height:10px; border-radius:3px; margin-right:9px; background:var(--c,var(--mint)) }
+  time { color:var(--muted); font-size:.875rem; font-weight:700 }
+  h3 { font-size:1.25rem; line-height:1.2; letter-spacing:-.02em; margin:4px 0 6px }
+  p { font-size:.9375rem; line-height:1.5; color:var(--muted) }
+  a { text-decoration-thickness:1px; color:var(--ink) }
+  a:hover { color:var(--teal) }
+</style>

@@ -1,0 +1,104 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content'
+import Shell from '../../../layouts/Shell.astro'
+import { asset, href } from '../../../lib/routes'
+import BuildLog from '../../../features/projects/BuildLog.astro'
+import Browser from '../../../features/projects/evidence/Browser.astro'
+import JobAgent from '../../../features/projects/evidence/JobAgent.astro'
+import OpenProjects from '../../../features/projects/evidence/OpenProjects.astro'
+import Peak from '../../../features/projects/evidence/Peak.astro'
+import Society from '../../../features/projects/evidence/Society.astro'
+import { labels, period, slug as bare } from '../../../features/projects/catalog'
+import { modules } from '../../../features/projects/society'
+import '../../../features/projects/project.css'
+
+export async function getStaticPaths() {
+  const entries = await getCollection('projects')
+  return entries.flatMap(entry => {
+    const slug = bare(entry.id)
+    if (slug === 'split-alice') return []
+    const lang = entry.data.lang === 'zh' ? 'zh' : undefined
+    const translated = entries.some(e => e.id === (lang ? '' : 'zh/') + slug)
+    return [{ params:{lang,slug}, props:{entry,translated} }]
+  })
+}
+interface Props { entry:CollectionEntry<'projects'>; translated:boolean }
+const { entry, translated } = Astro.props
+const slug = Astro.params.slug!
+const { data } = entry
+const { title, lang, summary, stack, demo, media } = data
+const zh = lang === 'zh'
+const { headings } = await render(entry)
+const sections = headings.filter(h => h.depth === 2)
+const anchors = sections.map(h => h.slug)
+// The text before the first heading opens the page. The evidence follows it.
+const html = entry.rendered?.html ?? ''
+const cut = html.indexOf('<h2')
+const opener = cut < 0 ? '' : html.slice(0,cut)
+const body = cut < 0 ? html : html.slice(cut)
+const indexed = sections.length >= 5
+const index = slug === 'ai-society'
+  ? modules(lang,anchors).flatMap(g => g.modules)
+  : sections.map(h => ({ name:h.text, anchor:h.slug }))
+const poster = media.find(item => item.kind === 'image')
+const log = { lang, slug, order:data.buildLog }
+---
+<Shell page="projects" lang={lang} title={title} description={summary}
+  alternate={translated ? href('projects/' + slug, zh ? 'en' : 'zh') : undefined}
+  schema="CreativeWork" image={poster?.src || 'mark.svg'} details={{keywords:stack}}>
+  <article class:list={['wrap project','type-' + data.types[0]]}>
+    <a class="back" href={href('projects',lang)}>{zh ? '所有项目' : 'All projects'}</a>
+    <header>
+      <div>
+        <h1 class:list={{long:title.length > 18}}>{title}</h1>
+        <p class="lede">{summary}</p>
+      </div>
+      <div class="sheet">
+        <strong>{period(data)}</strong>
+        <ul>{data.types.map(t => <li class={'type-' + t}>{labels[lang][t]}</li>)}</ul>
+        {stack.length > 0 && <p>{stack.join(zh ? '、' : ', ')}</p>}
+        {demo && <a class="key" href={demo.href}>{demo.label}</a>}
+      </div>
+    </header>
+    {opener && <div class="opener" set:html={opener} />}
+    {slug === 'openprojects' && <OpenProjects lang={lang} />}
+    {slug === 'ai-society' && <Society lang={lang} anchors={anchors} />}
+    {slug === 'peak' && <Peak lang={lang} media={media} />}
+    {slug === 'mcp-browser' && <Browser lang={lang} />}
+    {slug === 'job-agent' && <JobAgent lang={lang} />}
+    {slug !== 'peak' && media.map(item => <figure>
+      {item.kind === 'image' && <img src={asset(item.src)} alt={item.alt} />}
+      {item.kind === 'video' && <video controls preload="none" aria-label={item.alt} src={asset(item.src)} poster={item.poster && asset(item.poster)}></video>}
+      {item.caption && <figcaption>{item.caption}</figcaption>}
+    </figure>)}
+    <div class:list={['story',{indexed}]}>
+      {indexed && <nav class="index" aria-label={zh ? '本页目录' : 'On this page'}>
+        {index.map(m => <a href={'#' + m.anchor}>{m.name}</a>)}
+      </nav>}
+      <div class="reading">
+        <Fragment set:html={body} />
+        {indexed && <BuildLog {...log} />}
+      </div>
+      {!indexed && <BuildLog {...log} />}
+    </div>
+  </article>
+</Shell>
+<script>
+  // Mark the section being read in the side index.
+  const links = new Map(Array.from(document.querySelectorAll<HTMLAnchorElement>('.index a'),
+    a => [decodeURIComponent(a.hash.slice(1)), a]))
+  if (links.size) {
+    const headings = [...document.querySelectorAll<HTMLElement>('.reading h2')].filter(h => links.has(h.id))
+    let active: HTMLAnchorElement | undefined
+    function update() {
+      const last = headings.findLast(h => h.getBoundingClientRect().top < innerHeight * .35)
+      const next = last && links.get(last.id)
+      if (next === active) return
+      active?.removeAttribute('aria-current')
+      next?.setAttribute('aria-current','true')
+      active = next
+    }
+    addEventListener('scroll',update,{passive:true})
+    update()
+  }
+</script>

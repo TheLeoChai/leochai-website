@@ -1,0 +1,91 @@
+.project { padding-block:8px var(--section) }
+.project .back { display:inline-flex; align-items:center; min-height:44px; font-weight:750 }
+.project > header { display:grid; grid-template-columns:minmax(0,1fr) minmax(220px,27%); gap:24px 6%; align-items:end; margin:20px 0 40px }
+.project > header h1 { font-size:clamp(2.75rem,7vw,5.75rem) }
+.project > header h1.long { font-size:clamp(2.25rem,4.8vw,4rem) }
+.project .lede { margin-top:18px; max-width:44ch; font-size:clamp(1.25rem,2vw,1.625rem); line-height:1.4; text-wrap:balance }
+.sheet { font-size:.9375rem; line-height:1.5; color:var(--muted) }
+.sheet strong { display:block; color:var(--ink); font-size:1.0625rem; font-variant-numeric:tabular-nums }
+.sheet ul { list-style:none; display:flex; flex-wrap:wrap; gap:4px 14px; margin:8px 0; padding:0; font-weight:750; color:var(--ink) }
+.sheet li { display:flex; align-items:center; gap:7px }
+.sheet li::before { content:''; width:12px; height:12px; border-radius:3px; background:var(--c) }
+.type-ai { --c:var(--mint) }
+.type-software { --c:var(--ink) }
+.type-hardware { --c:var(--coral) }
+.type-web { --c:#86b1dc }
+.sheet .key { margin-top:16px; background:var(--ink); color:var(--paper); border-radius:6px; box-shadow:none; transform:none }
+.sheet .key:hover { background:var(--teal) }
+
+.exhibit { background:var(--paper); border-radius:6px; padding:clamp(20px,2.6vw,36px); margin:0 0 8px }
+.exhibit > figcaption { font-size:.9375rem; color:var(--muted); margin-bottom:24px }
+.exhibit > figcaption > strong { display:block; max-width:30ch; margin-bottom:6px; font:780 clamp(1.375rem,2.1vw,1.875rem)/1.15 var(--display); letter-spacing:-.03em; color:var(--ink); text-wrap:balance }
+:lang(zh) .exhibit > figcaption > strong { letter-spacing:0; line-height:1.3 }
+.exhibit.code { display:grid; grid-template-columns:minmax(0,3fr) minmax(0,7fr); gap:16px 36px; align-items:center }
+.exhibit.code figcaption { margin:0 }
+.exhibit.code figcaption p { margin:10px 0; line-height:1.6 }
+.exhibit.code figcaption a { font:700 .875rem var(--mono) }
+.exhibit .astro-code {
+  --astro-code-background:transparent; --astro-code-foreground:var(--ink);
+  --astro-code-token-constant:var(--ink); --astro-code-token-string:var(--teal); --astro-code-token-string-expression:var(--teal);
+  --astro-code-token-keyword:var(--muted); --astro-code-token-comment:var(--muted); --astro-code-token-parameter:var(--ink);
+  --astro-code-token-function:var(--ink); --astro-code-token-punctuation:var(--ink); --astro-code-token-link:var(--teal);
+  margin:0; font:500 .8125rem/1.7 var(--mono); overflow-x:auto }
+.exhibit .astro-code code { font:inherit; display:block; min-width:max-content }
+.exhibit .mark { background:#d8f3f0; display:inline-block; width:100%; border-radius:4px }
+
+.project .opener { font-size:clamp(1.1875rem,1.6vw,1.375rem); line-height:1.6; max-width:60ch; margin:0 0 40px }
+.opener p + p { margin-top:1em }
+.story { display:grid; grid-template-columns:minmax(0,66ch) minmax(240px,1fr); gap:48px 8%; margin-top:clamp(40px,6vw,80px); align-items:start }
+.story.indexed { grid-template-columns:240px minmax(0,72ch); gap:48px 7% }
+.reading { font-size:1.125rem; line-height:1.65; min-width:0; overflow-wrap:anywhere }
+.reading > * + * { margin-top:1.1em }
+.reading > h2 { font-size:clamp(1.75rem,2.8vw,2.375rem); margin-top:1.7em; scroll-margin-top:24px }
+.reading > h2:first-child { margin-top:0 }
+.reading code, .exhibit code { font-family:var(--mono) }
+.reading p code { font-size:.9em }
+.project :is(code,pre,.page) { font-variant-ligatures:none }
+.reading > .log { margin-top:80px }
+.index { position:sticky; top:24px; max-height:calc(100svh - 48px); overflow-y:auto; font-size:.9375rem }
+.index a { display:block; padding:7px 10px; border-radius:6px; color:inherit; text-decoration:none; font-weight:700; line-height:1.3 }
+.index a:hover { background:var(--paper) }
+.index a[aria-current] { background:var(--paper); color:var(--teal) }
+.index a:focus-visible { outline-offset:-3px }
+
+/* Figures written in Markdown: real names from the code, in plain rows. */
+.reading .flow { background:var(--paper); border-radius:6px; padding:20px 22px; margin-top:22px; font-size:1rem; line-height:1.5 }
+.reading .flow figcaption { font:750 1.0625rem/1.35 var(--body); margin-bottom:12px }
+.reading .flow dl { margin:0; display:grid; grid-template-columns:minmax(0,max-content) minmax(0,1fr); gap:9px 22px }
+.reading .flow dt { font:700 .875rem/1.7 var(--mono); color:var(--teal) }
+.reading .flow dt.plain { font:750 1rem/1.5 var(--body); color:var(--ink) }
+.reading .flow dd { margin:0 }
+.reading .flow small { display:block; margin-top:12px; font-size:.875rem; color:var(--muted) }
+.reading .pair { display:grid; grid-template-columns:1fr 1fr; gap:8px }
+.reading .pair figcaption, .reading .pair small { grid-column:1/-1; margin:0 }
+.reading .pair div { border-radius:6px; padding:12px 14px; background:var(--ice) }
+.reading .pair div + div { background:#d8f3f0 }
+.reading .pair b { display:block; margin-bottom:4px }
+.reading .pair code { display:block; font-size:.875rem; line-height:1.75 }
+.reading .plot svg { display:block; width:100%; height:auto; overflow:visible }
+.reading .plot path { fill:none; stroke-width:3; stroke-linejoin:round }
+.reading .plot .loose { stroke:#c43d22 }
+.reading .plot .held { stroke:var(--teal) }
+.reading .plot .axis { stroke:var(--line); stroke-width:1.5 }
+.reading .plot p { display:flex; flex-wrap:wrap; gap:4px 22px; margin-top:12px; font-size:.9375rem; font-weight:700 }
+.plot span::before { content:''; display:inline-block; width:22px; height:4px; border-radius:2px; margin-right:8px; vertical-align:.2em; background:var(--teal) }
+.plot span:first-child::before { background:#c43d22 }
+
+@media(max-width:960px) {
+  .project > header { grid-template-columns:minmax(0,1fr); margin:12px 0 28px }
+  .story, .story.indexed { display:block }
+  .story .log { margin-top:56px }
+  .index { display:none }
+  .exhibit.code { grid-template-columns:minmax(0,1fr) }
+}
+@media(max-width:560px) {
+  .exhibit { margin-inline:calc(var(--gutter) * -.5); padding:20px 16px }
+  .exhibit .astro-code { font-size:.75rem }
+  .reading .flow { padding:16px }
+  .reading .flow dl { grid-template-columns:minmax(0,1fr); gap:0 }
+  .reading .flow dd { margin-bottom:10px }
+  .reading .pair { grid-template-columns:1fr }
+}

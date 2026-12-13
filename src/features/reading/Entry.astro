@@ -1,0 +1,136 @@
+---
+import { render, getCollection } from 'astro:content'
+import Shell from '../../layouts/Shell.astro'
+import { asset, href, pages } from '../../lib/routes'
+import BuildLog from '../projects/BuildLog.astro'
+import { bio, day, displayDate, slug, type Reading } from './entries'
+
+interface Props { entry: Reading, alternate?: string }
+const { entry, alternate } = Astro.props
+const { title, summary, date, lang } = entry.data
+const zh = lang === 'zh'
+const page = entry.collection === 'notes' ? 'projects' : entry.collection
+const recipe = entry.collection === 'recipes' ? entry.data : undefined
+const photos = recipe?.photos.filter(p => p.kind === 'image') ?? []
+const project = entry.collection === 'notes' ? entry.data.project.replace(/^zh\//, '') : undefined
+const parent = project && (await getCollection('projects')).find(p => p.data.lang === lang && slug(p) === project)
+const back = parent ? href('projects/' + project,lang) : href(page,lang)
+const label = parent ? parent.data.title : pages[page][zh ? 1 : 0]
+const details = {
+  datePublished: day(date),
+  author: { '@type': 'Person', '@id': 'https://www.leochai.com/#leo', name: 'Leo Chai', description: bio[lang] },
+  ...(entry.collection === 'blog' && { articleSection: entry.data.category }),
+  ...(recipe && {
+    recipeYield: String(recipe.servings),
+    recipeIngredient: recipe.ingredients,
+    recipeInstructions: recipe.steps.map(text => ({ '@type': 'HowToStep', text })),
+    image: photos.length ? photos.map(photo => new URL(photo.src,'https://www.leochai.com/').href) : undefined,
+  }),
+}
+const { Content } = await render(entry)
+---
+<Shell {lang} {page} {title} description={summary} {alternate} image={photos[0]?.src ?? 'mark.svg'}
+  schema={recipe ? 'Recipe' : project ? 'CreativeWork' : 'BlogPosting'} {details}>
+  <article class:list={['wrap entry',entry.collection,parent && 'type-' + parent.data.types[0]]}>
+    <a class="back" href={back}>{label}</a>
+    <header>
+      <h1 class:list={{long:title.length > 32}}>{title}</h1>
+      <p class="summary">{summary}</p>
+      <p class="meta">
+        <time datetime={day(date)}>{displayDate(date,lang)}</time>
+        {entry.collection === 'blog' && <span>{entry.data.category}</span>}
+      </p>
+    </header>
+    {photos.map((photo,index) => <figure>
+      <img src={asset(photo.src)} alt={photo.alt} loading={index ? 'lazy' : 'eager'} />
+      {photo.caption && <figcaption>{photo.caption}</figcaption>}
+    </figure>)}
+    {recipe && <div class="card">
+      <section>
+        <h2>{zh ? '食材' : 'Ingredients'}</h2>
+        <p class="serves">{zh ? '份量：' : 'Serves '}{recipe.servings}</p>
+        <ul>{recipe.ingredients.map(item => <li>{item}</li>)}</ul>
+        <button hidden data-print>{zh ? '打印食谱' : 'Print recipe'}</button>
+      </section>
+      <section>
+        <h2>{zh ? '做法' : 'Steps'}</h2>
+        <ol>{recipe.steps.map(step => <li>{step}</li>)}</ol>
+      </section>
+    </div>}
+    <div class="body"><Content /></div>
+    {project && <div class="more"><BuildLog slug={project} {lang} except={entry.id} /></div>}
+    <p class="source"><a href={asset('markdown/' + (zh ? 'zh/' : '') + entry.collection + '/' + slug(entry) + '.md')}>{zh ? '查看 Markdown' : 'View Markdown'}</a></p>
+  </article>
+</Shell>
+<script>
+  const printButton = document.querySelector<HTMLButtonElement>('[data-print]')
+  if (printButton) {
+    printButton.hidden = false
+    printButton.addEventListener('click', () => window.print())
+  }
+</script>
+<style>
+  .entry { padding-block:8px var(--section); overflow-wrap:anywhere }
+  .type-ai { --c:var(--mint) }
+  .type-software { --c:var(--ink) }
+  .type-hardware { --c:var(--coral) }
+  .type-web { --c:#86b1dc }
+  .back, .source a { display:inline-flex; align-items:center; min-height:44px; font-weight:750 }
+  header { margin:20px 0 clamp(32px,4vw,56px) }
+  h1 { max-width:18ch; font-size:clamp(2.75rem,6.4vw,5.5rem); line-height:1 }
+  h1:lang(zh) { line-height:1.18 }
+  h1.long { max-width:24ch; font-size:clamp(2.375rem,4.8vw,4rem) }
+  .summary { max-width:44ch; margin-top:20px; font-size:clamp(1.25rem,1.9vw,1.5rem); line-height:1.4 }
+  .meta, figcaption { color:var(--muted); font-size:.9375rem; margin-top:14px }
+  .meta { display:flex; flex-wrap:wrap; gap:4px 16px }
+  .meta time { color:var(--ink); font-weight:700 }
+  figure { margin-bottom:24px }
+  figure img { width:100%; max-height:78svh; object-fit:cover; border-radius:6px }
+  .body { max-width:66ch; font-size:1.125rem; line-height:1.65 }
+  .body > :global(* + *) { margin-top:1.15em }
+  .body > :global(h2) { font-size:clamp(1.75rem,2.8vw,2.25rem); margin-top:1.6em }
+  .body > :global(h3) { font-size:1.375rem; margin-top:1.6em }
+  .body :global(:is(ul,ol)), .card :is(ul,ol) { padding-left:1.4em }
+  .body :global(li) { padding-left:6px; margin-bottom:6px }
+  .entry :global(li::marker) { font-weight:800; color:var(--teal) }
+  .body :global(:is(pre,blockquote)) { margin-inline:0; padding:18px 22px; border-radius:6px; background:var(--paper) }
+  .body :global(pre) {
+    overflow-x:auto; font:500 .875rem/1.7 var(--mono); font-variant-ligatures:none;
+    background:var(--paper) !important; color:var(--ink) !important;
+  }
+  .body :global(pre span) { color:inherit !important }
+  .body :global(pre code) { font:inherit; font-variant-ligatures:none }
+  .body :global(:not(pre) > code) { font:500 .9em var(--mono); font-variant-ligatures:none }
+  .body :global(blockquote) { font-size:1.25rem }
+  .body :global(table) { display:block; overflow-x:auto; border-spacing:0 }
+  .body :global(:is(th,td)) { padding:6px 20px 6px 0; text-align:left; vertical-align:top }
+  .body :global(img) { border-radius:6px }
+  .card { display:grid; grid-template-columns:minmax(0,4fr) minmax(0,7fr); gap:40px 8%; padding:clamp(24px,3.4vw,48px); margin-bottom:40px; border-radius:6px; background:var(--paper); font-size:1.125rem; line-height:1.6 }
+  .card h2 { font-size:clamp(1.625rem,2.4vw,2.125rem) }
+  .serves { margin-top:4px; color:var(--muted); font-size:1rem }
+  .card li { padding-left:6px }
+  .card ul { margin:16px 0 20px }
+  .card ul li { margin-bottom:4px }
+  .card ol { margin:16px 0 0 }
+  .card ol li { margin-bottom:18px; max-width:56ch }
+  button { min-height:44px; padding:8px 20px; border:0; border-radius:6px; background:var(--ink); color:var(--paper); font-weight:750 }
+  button:hover { background:var(--teal) }
+  button[hidden] { display:none }
+  .more { margin-top:clamp(56px,7vw,96px); max-width:66ch }
+  .source { margin-top:40px; font-size:.9375rem }
+  @media(max-width:760px) { .card { grid-template-columns:minmax(0,1fr); gap:32px; margin-inline:calc(var(--gutter) * -.5) } }
+  @media print {
+    :global(html:root) { background:white; color:black }
+    :global(.mast), :global(footer), :global(.skip), .source, .back, .more, button { display:none }
+    .entry { width:100%; max-width:none; padding:0; font-size:11pt; line-height:1.4 }
+    header { margin:0 0 12pt }
+    h1, h1.long { font-size:24pt }
+    .summary { font-size:12pt; margin-top:6pt }
+    .card { font-size:11pt; line-height:1.4; padding:0; gap:24pt; margin:0 }
+    .card h2 { font-size:15pt }
+    .card ol li { margin-bottom:6pt }
+    .entry :global(:is(h1,h2,h3)) { break-after:avoid }
+    .entry :global(li), figure { break-inside:avoid }
+    figure img { max-height:50mm; width:auto }
+  }
+</style>

@@ -1,0 +1,73 @@
+---
+import { getCollection } from 'astro:content'
+import Shell from '../../../layouts/Shell.astro'
+import { email } from '../../../lib/profile'
+import { href, locales } from '../../../lib/routes'
+import Chat from '../../../features/ask/Chat'
+import '../../../features/ask/ask.css'
+
+export const getStaticPaths = locales
+const { lang } = Astro.props
+const zh = lang === 'zh'
+const browserProject = (await getCollection('projects')).some(entry => entry.id === (zh?'zh/mcp-browser':'mcp-browser'))
+const profile = 'https://www.linkedin.com/in/leochai/'
+const connected = Boolean(import.meta.env.PUBLIC_CHAT_ENDPOINT?.trim())
+const description = zh
+  ? '了解 Leo Chai 的编程智能体工具、软件自动化和工作经历，以及联系方式。'
+  : 'Read about Leo Chai’s tools for coding agents, software automation and work experience, and find out how to get in touch.'
+const t = (en: string, cn: string) => zh ? cn : en
+const page = (slug: string, name: string) => `<a href="${href('projects/' + slug,lang)}">${name}</a>`
+const openprojects = '<a href="https://github.com/TheLeoChai/openprojects">OpenProjects</a>'
+const browser = browserProject ? page('mcp-browser','MCP Browser') : 'MCP Browser'
+const linkedin = `<a href="${profile}">LinkedIn</a>`
+// Plain written answers. They stay on the page whether or not chat is connected.
+const answers: { id: string, question: string, text: string[] }[] = [
+  { id:'build', question:t('What do you build?','你开发什么？'), text:[
+    t('I’m Leo Chai, a software developer, and I build tools for AI coding agents. With them, agents delegate programming tasks, share project instructions and run repeatable checks in a browser.','我是 Leo Chai，软件开发者，为 AI 编程智能体开发工具，让它们能分派编程任务、共享项目说明，并在浏览器里自动检查网页。'),
+  ]},
+  { id:'agents', question:t('How do you get AI agents to work together?','你怎样让 AI 智能体协作？'), text:[
+    t(`With ${openprojects}, one coding agent can hand a task to another. The second starts in the project, reads the same instructions and sends its result back. I documented live checks with Claude Code, Codex and Antigravity.`,`在 ${openprojects} 中，一个编程智能体可以把任务交给另一个。接手的智能体在同一个项目中启动，读取同一份说明，再把结果传回。我记录了 Claude Code、Codex 和 Antigravity 之间的协作测试。`),
+  ]},
+  { id:'tools', question:t('Which languages and tools do you use?','你用哪些语言和工具？'), text:[
+    t(`I built OpenProjects with TypeScript and Node.js, using the Model Context Protocol (MCP) to dispatch tasks. In Python, I combined browser control and automated testing in ${browser}. It runs steps written in YAML against Edge and returns a JSON report of the checks.`,`我用 TypeScript 和 Node.js 构建了 OpenProjects，通过模型上下文协议（MCP）分派任务。我还用 Python 整合了 ${browser} 的浏览器控制和自动化测试功能。它按 YAML 中的步骤操作 Edge，逐项检查，再生成 JSON 报告。`),
+  ]},
+  { id:'work', question:t('Where have you worked?','你在哪里工作过？'), text:[
+    t('At Wolf Advanced Technology, I built firmware test harnesses and automated embedded builds in CI. My other co-ops included network orchestration at Ericsson, Python QA pipelines at OpenText and internal web tools at CRA.','我在 Wolf Advanced Technology 开发了固件测试工具，并在持续集成环境中自动构建嵌入式软件。我还在 Ericsson 参与网络编排服务开发，在 OpenText 用 Python 自动执行质量检查，在 CRA 开发内部网页工具。'),
+    t('I also co-founded Covr-AI, a team project that generates cover letters from job descriptions and résumés.','我还联合创办了 Covr-AI，团队开发的工具能根据职位描述和简历生成求职信。'),
+  ]},
+  { id:'study', question:t('What did you study?','你在大学学了什么？'), text:[
+    t('From 2020 to 2025, I studied computer science at the University of Waterloo and business administration at Wilfrid Laurier University through a double degree program.','2020 年至 2025 年，我就读于双学位项目，在滑铁卢大学学习计算机科学，在威尔弗里德·劳里埃大学学习工商管理。'),
+  ]},
+  { id:'outside', question:t('What do you make outside work?','工作之外，你还在做什么？'), text:[
+    t(`I’m designing ${page('split-alice','Split Alice')}, a keyboard that sits together as one piece, splits into two halves or tilts inward. A desktop dock for USB and audio goes with it.`,`我在设计 ${page('split-alice','Split Alice')}。这把键盘可以合成一体，也可以分成左右两半，或者抬高内侧。旁边还有一个连接 USB 设备和音频的桌面扩展坞。`),
+  ]},
+  { id:'contact', question:t('How can I reach you?','怎么联系你？'), text:[
+    t(`Write to <a href="mailto:${email}">${email}</a> or find me on ${linkedin}.`,`发邮件到 <a href="mailto:${email}">${email}</a>，或在 ${linkedin} 上联系我。`),
+  ]},
+]
+---
+<Shell lang={lang} page="ask" image="mark.svg" description={description}>
+  <div class:list={['wrap ask',{connected}]}>
+    <header>
+      <h1>{t('Ask me','问我')}</h1>
+      <p>{connected
+        ? t('You’re chatting with an AI version of Leo. It can get things wrong, and Leo does not reply here in person.','在这里回答的是 AI 版 Leo，可能会出错。Leo 本人不会实时答复。')
+        : t('Answers about my work, my background and how to reach me.','关于我的工作、经历和联系方式。')}</p>
+    </header>
+    {connected && <>
+      <Chat client:only="react" lang={lang}><div slot="fallback" class="ask-chat" aria-hidden="true"></div></Chat>
+      <noscript><p>{t('Chat needs JavaScript. The written answers below work without it.','聊天需要启用 JavaScript。下面的书面回答可以直接阅读。')}</p></noscript>
+      <h2 class="written">{t('Written answers','书面回答')}</h2>
+    </>}
+    <nav aria-label={t('Questions','问题')}>
+      <ul>{answers.map(({id,question}) => <li><a href={'#' + id}>{question}</a></li>)}</ul>
+    </nav>
+    <section class="answers" aria-label={t('Written answers','书面回答')}>
+      {answers.map(({id,question,text}) => <article id={id}>
+        <h2>{question}</h2>
+        {text.map(html => <p set:html={html} />)}
+      </article>)}
+      {!connected && <p class="coming">{t('Chat is coming. An AI version of me will take questions here once it’s connected.','聊天功能即将推出。接通后，AI 版的我会在这里回答问题。')}</p>}
+    </section>
+  </div>
+</Shell>

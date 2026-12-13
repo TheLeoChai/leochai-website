@@ -1,0 +1,70 @@
+---
+import type { Lang } from '../../lib/routes'
+import imports from './evidence/imports.json'
+interface Props { lang: Lang }
+const { lang } = Astro.props
+const zh = lang === 'zh'
+const t = (en: string, cn: string) => zh ? cn : en
+type Module = keyof typeof imports
+// Name, description, and a shorter description for phones.
+const modules: [Module, string, string][] = [
+  ['runtime', t('runs the conversation', '运行对话'), t('runs the chat', '运行对话')],
+  ['perception', t('turns events into model input', '把事件转成模型输入'), t('reads new events', '读取新事件')],
+  ['memory', t('stores and recalls experiences', '保存并回忆经历'), t('stores and recalls', '保存并回忆')],
+  ['mind', t('tracks attention and beliefs', '记录注意力和信念'), t('tracks attention', '记录注意力')],
+  ['state', t('keeps mood, goals, relationships', '保存情绪、目标和关系'), t('keeps mood and goals', '保存情绪和目标')],
+  ['express', t('splits private from public claims', '区分私下和公开的说法'), t('marks what is public', '区分哪些可公开')],
+  ['interp', t('proposes what a message meant', '推测一条消息的含义'), t('guesses the meaning', '推测含义')],
+  ['llm', t('talks to the language model', '连接语言模型'), t('talks to the model', '连接语言模型')],
+  ['world', t('simulates a small test world', '模拟小型测试环境'), t('runs a test world', '模拟测试环境')],
+  ['arbitrate', t('picks an action, or waits', '选择行动，或者等待'), t('picks an action', '选择行动')],
+  ['core', t('shared events, IDs and clocks', '共用的事件、标识和时钟'), t('events, IDs, clocks', '事件、标识和时钟')],
+]
+const count = (from: Module, to: Module) => (imports[from] as Partial<Record<Module, number>>)[to] ?? 0
+---
+<table>
+  <caption>{t('Each dot means the module on the left imports the one above. Bigger dots, more imports.', '圆点表示左侧模块导入了上方模块。圆点越大，导入次数越多。')}</caption>
+  <thead>
+    <tr><td></td>{modules.map(([name]) => <th scope="col"><span>{name}</span></th>)}</tr>
+  </thead>
+  <tbody>
+    {modules.map(([name, job, brief]) =>
+      <tr class:list={{ alone: name === 'arbitrate' }}>
+        <th scope="row"><b>{name}</b><span class="job">{job}</span><span class="brief">{brief}</span></th>
+        {modules.map(([to]) => {
+          const n = count(name, to)
+          return <td class:list={{ self: to === name }}>{n > 0 && <i style={`--d:${(7 + Math.sqrt(n) * 3.6).toFixed(1)}px`}><span>{n}</span></i>}</td>
+        })}
+      </tr>
+    )}
+  </tbody>
+</table>
+<style>
+  table { --cell: clamp(19px,2.6vw,36px); border-collapse: collapse; width: 100%; position: relative }
+  caption { caption-side: bottom; text-align: left; padding-top: 18px; color: var(--muted); font-size: .9375rem }
+  th { font-weight: 500; text-align: left; padding: 0 }
+  thead th { height: 92px; width: var(--cell); vertical-align: bottom; padding-bottom: 10px }
+  thead span { display: block; writing-mode: vertical-rl; rotate: 180deg; margin: auto; font: 500 .8125rem/1 var(--mono); color: var(--muted) }
+  tbody tr { height: var(--cell) }
+  tbody th { white-space: nowrap; padding-right: 16px }
+  b { display: inline-block; width: 12ch; font: 700 .9375rem/1.2 var(--mono) }
+  tbody th span { color: var(--muted); font-size: .9375rem }
+  .brief { display: none }
+  td { padding: 0; width: var(--cell); background: radial-gradient(circle, #cbd6dd 1.25px, transparent 1.75px) center }
+  thead td, .self { background: none }
+  i { display: block; width: min(var(--d), var(--cell) - 1px); aspect-ratio: 1; border-radius: 50%; background: var(--teal); margin: auto }
+  i span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden }
+  tbody tr:hover { background: #e7f5f4 }
+  .alone { background: #dff5f2 }
+  @media(max-width: 680px) {
+    tbody th { padding-block: 4px; padding-right: 8px }
+    tbody th .job { display: none }
+    tbody th .brief { display: block; font-size: .75rem; line-height: 1.25 }
+    b { display: block; width: auto; font-size: .8125rem }
+    thead span { font-size: .75rem }
+    tbody tr { height: 40px }
+  }
+  @media(max-width: 374px) {
+    tbody th { white-space: normal }
+  }
+</style>

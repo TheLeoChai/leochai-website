@@ -1,0 +1,15 @@
+{
+  "flow": "Leo's site: open Projects from Home",
+  "started_at": 1797188519.4374225,
+  "status": "pass",
+  "summary": {
+    "steps_total": 7,
+    "steps_passed": 7,
+    "steps_failed": 0,
+    "expectations_total": 5,
+    "expectations_passed": 5,
+    "expectations_failed": 0,
+    "console_errors_observed": 0,
+    "network_errors_observed": 0
+  }
+}

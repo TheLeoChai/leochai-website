@@ -1,0 +1,91 @@
+---
+import { getCollection, getEntry } from 'astro:content'
+import Shell from '../../layouts/Shell.astro'
+import { asset, pages, type Lang } from '../../lib/routes'
+import { bio, day, displayDate, slug, url } from './entries'
+
+interface Props { page: 'blog' | 'recipes', lang: Lang }
+const { page, lang } = Astro.props
+const zh = lang === 'zh'
+const cooking = page === 'recipes'
+const title = pages[page][zh ? 1 : 0]
+const all = await getCollection(page)
+const translated = new Set(all.filter(e => e.data.lang === 'zh').map(slug))
+const entries = all.filter(e => e.data.lang === lang ||
+  (zh && !translated.has(slug(e)))).sort((a,b) => +b.data.date - +a.data.date)
+const notes = entries.length || cooking ? [] : await Promise.all(
+  (await getCollection('notes', n => n.data.lang === lang)).sort((a,b) => +b.data.date - +a.data.date).slice(0,6)
+    .map(async note => ({ note, project:(await getEntry('projects',(zh ? 'zh/' : '') + note.data.project.replace(/^zh\//,'')))!.data })))
+const description = !entries.length
+  ? (zh ? 'Leo Chai 做项目时的近期记录。' : 'Recent notes from Leo Chai’s projects.')
+  : cooking ? (zh ? 'Leo Chai 的食谱，附食材清单和做法。' : 'Recipes by Leo Chai, with ingredients and step-by-step instructions.')
+  : (zh ? 'Leo Chai 的博客文章。' : 'Blog posts by Leo Chai.')
+---
+<Shell {lang} {page} image="mark.svg" description={bio[lang] + ' ' + description}>
+  <div class="wrap archive">
+    <header>
+      <h1>{title}</h1>
+      <div>
+        {!entries.length && <p>{zh ? '最近做项目时的记录。' : 'Recent notes from my projects.'}</p>}
+        <a class="feed" href={asset('rss.xml')}>{zh ? 'RSS 订阅' : 'RSS feed'}</a>
+      </div>
+    </header>
+    {notes.length > 0 && <div class="notes">{notes.map(({note,project}) => <article class={'type-' + project.types[0]}>
+      <p class="meta"><time datetime={day(note.data.date)}>{displayDate(note.data.date,lang)}</time> <span>{project.title}</span></p>
+      <h2><a href={url(note)}>{note.data.title}</a></h2>
+      <p>{note.data.summary}</p>
+    </article>)}</div>}
+    {entries.length > 0 && <div class={page}>{entries.map(entry => {
+      const photo = entry.collection === 'recipes' && entry.data.photos.find(p => p.kind === 'image')
+      return <article class:list={{photo}}>
+        {photo && <img src={asset(photo.src)} alt={photo.alt} loading="lazy" />}
+        <div lang={entry.data.lang}>
+          <h2><a href={url(entry)}>{entry.data.title}</a></h2>
+          <p>{entry.data.summary}</p>
+          <p class="meta" {lang}>
+            <time datetime={day(entry.data.date)}>{displayDate(entry.data.date, lang)}</time>
+            {entry.collection === 'blog' && <span lang={entry.data.lang}>{entry.data.category}</span>}
+            {zh && entry.data.lang === 'en' && <span>英文</span>}
+          </p>
+        </div>
+      </article>
+    })}</div>}
+  </div>
+</Shell>
+
+<style>
+  .archive { padding-block:clamp(16px,2.4vw,40px) var(--section); overflow-wrap:anywhere }
+  header { display:grid; grid-template-columns:minmax(max-content,4fr) minmax(0,7fr); gap:16px 8%; align-items:end; margin-bottom:clamp(40px,6vw,80px) }
+  h1 { font-size:clamp(3.25rem,9vw,7.5rem); line-height:.95 }
+  header p { max-width:40ch; font-size:clamp(1.1875rem,1.8vw,1.5rem); line-height:1.45 }
+  a { color:var(--ink); text-decoration-color:var(--mint); text-decoration-thickness:2px }
+  a:hover { color:var(--teal) }
+  .feed { display:inline-flex; align-items:center; min-height:44px; font-weight:750 }
+  .meta { display:flex; flex-wrap:wrap; gap:2px 16px; font-size:.9375rem; color:var(--muted) }
+  .meta time { color:var(--ink); font-weight:700 }
+
+  .notes { columns:2; column-gap:8% }
+  .notes article { break-inside:avoid; padding-bottom:44px }
+  .notes .meta { align-items:center }
+  .notes time::before { content:''; display:inline-block; width:22px; height:10px; border-radius:3px; margin-right:9px; background:var(--c) }
+  .type-ai { --c:var(--mint) }
+  .type-software { --c:var(--ink) }
+  .type-hardware { --c:var(--coral) }
+  .type-web { --c:#86b1dc }
+  .notes h2 { font-size:clamp(1.5rem,2.5vw,2.125rem); margin:8px 0 }
+  .notes h2 + p { color:var(--muted); font-size:1.0625rem }
+
+  .blog article { padding-bottom:clamp(36px,4.5vw,64px) }
+  .blog h2 { font-size:clamp(1.875rem,4vw,3.25rem); max-width:22ch }
+  .blog h2 + p { max-width:60ch; margin:14px 0 10px; font-size:1.1875rem }
+  .blog article:not(:first-child) h2 { font-size:clamp(1.625rem,2.8vw,2.375rem); max-width:34ch }
+  .recipes { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr)); gap:40px 24px; align-items:start }
+  .recipes img { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:6px; margin-bottom:16px }
+  .recipes h2 { font-size:1.75rem }
+  .recipes h2 + p { margin:8px 0 }
+  .recipes article:not(.photo) { background:var(--paper); border-radius:6px; padding:24px }
+  @media(max-width:760px) {
+    header { grid-template-columns:minmax(0,1fr) }
+    .notes { columns:1 }
+  }
+</style>

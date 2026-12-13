@@ -1,0 +1,87 @@
+---
+import { getEntry, render } from 'astro:content'
+import Shell from '../../../../layouts/Shell.astro'
+import Exterior from '../../../../features/projects/Exterior.astro'
+import { locales, href, asset } from '../../../../lib/routes'
+export const getStaticPaths = locales
+const {lang} = Astro.props
+const zh = lang === 'zh'
+const project = (await getEntry('projects', zh?'zh/split-alice':'split-alice'))!
+const {Content} = await render(project)
+const notes = await Promise.all(project.data.buildLog.map(async id => {
+  const note = (await getEntry('notes',id))!
+  return { ...note.data, ...await render(note) }
+}))
+const fmt = new Intl.DateTimeFormat(zh?'zh-CN':'en-CA',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'})
+---
+<Shell lang={lang} page="projects" title={project.data.title} description={project.data.summary}
+  schema="CreativeWork" image={project.data.media[0].src} alternate={href('projects/split-alice',zh?'en':'zh')}>
+  <article class="wrap">
+    <a class="back" href={href('projects',lang)}>{zh?'所有项目':'All projects'}</a>
+    <header>
+      <h1>Split Alice</h1>
+      <p>{zh?'我想要一把能贴合双手角度的键盘，所以从头设计了一把。旁边还有配套的音频扩展坞。':'I wanted a keyboard that could follow the angle of my hands, so I’m designing one from scratch, with an audio dock to sit beside it.'}</p>
+    </header>
+    <Exterior zh={zh}/>
+    <section class="words">
+      <div>
+        <h2>{zh?'合拢或分开':'Together or apart'}</h2>
+        <Content/>
+      </div>
+      <div>
+        <h2>{zh?'抬起内侧':'Lifting the inner edges'}</h2>
+        <p>{zh?'隐藏的磁铁固定底部配重和可拆支架。支架有 5°、10° 和 15° 三档，让左右手可以各自向外倾斜。':'Hidden magnets hold the underside weight and detachable frames in place. The frames raise the inside edges by 5°, 10° or 15°, so each hand can tilt outward.'}</p>
+        <figure>
+          <img src={asset('ask/kb-tent-detail-2000.webp')} width="2000" height="1125" loading="lazy" alt={zh?'从侧面看，一半键盘靠支架抬起':'Side view of one half resting on its raised frame'}/>
+          <figcaption>{zh?'支架细节，CAD 渲染图':'The frame from the side, CAD render'}</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="dock">
+      <div class="intro">
+        <h2>{zh?'桌面扩展坞':'The dock'}</h2>
+        <p>{zh?'倾斜的面板把触摸屏、麦克风增益和输出音量旋钮放在手边。除了连接键盘和扩展 USB 接口，扩展坞还集成了 XLR 麦克风输入、耳机直通监听和全尺寸 SD 卡槽。':'The sloped face puts microphone gain and output volume beside a touchscreen. Alongside the keyboard connection and extra USB ports, the dock brings an XLR microphone input, direct headphone monitoring and a full-size SD slot to the desk.'}</p>
+      </div>
+      <Exterior dock zh={zh}/>
+    </section>
+    <section id="log">
+      <h2>{zh?'怎么走到这一版':'How the design got here'}</h2>
+      <ol>{notes.map(({date,title,Content:Body}) =>
+        <li>
+          <time datetime={date.toISOString().slice(0,10)}>{fmt.format(date)}</time>
+          <h3>{title}</h3>
+          <Body/>
+        </li>
+      )}</ol>
+    </section>
+  </article>
+</Shell>
+<style>
+  article { padding-block:8px var(--section) }
+  .back { display:inline-flex; align-items:center; min-height:44px; font-weight:750 }
+  header, .intro { display:grid; grid-template-columns:1fr 1fr; gap:16px 6%; align-items:end }
+  header { margin:20px 0 32px }
+  h1 { font-size:clamp(2.75rem,7.4vw,6rem); white-space:nowrap }
+  header p { font-size:clamp(1.1875rem,1.7vw,1.5rem); line-height:1.45; text-wrap:pretty }
+  .words { display:grid; grid-template-columns:5fr 7fr; gap:48px 8%; margin-top:clamp(64px,8vw,112px) }
+  .words h2 { margin-bottom:20px; font-size:clamp(1.75rem,2.8vw,2.375rem) }
+  .words, .intro p, li { font-size:1.125rem; line-height:1.65 }
+  .words :global(p + p), li :global(p + p) { margin-top:1em }
+  figure { margin:28px 0 0 }
+  figure img { display:block; width:100%; height:auto; border-radius:6px }
+  figcaption { margin-top:8px; font-size:.9375rem; color:var(--muted) }
+  #dock { margin-top:clamp(72px,10vw,144px); scroll-margin-top:24px }
+  .intro { margin-bottom:32px; align-items:start }
+  #dock h2, #log h2 { font-size:clamp(2.25rem,4.6vw,4rem) }
+  #log { margin-top:clamp(72px,10vw,144px) }
+  ol { list-style:none; margin:40px 0 0; padding:0; columns:2; column-gap:8% }
+  li { break-inside:avoid; padding-bottom:44px }
+  time { display:flex; align-items:center; gap:9px; font-size:.9375rem; font-weight:700; color:var(--muted) }
+  time::before { content:''; width:22px; height:10px; background:var(--coral); border-radius:3px }
+  h3 { margin:8px 0 12px; font-size:clamp(1.375rem,2vw,1.75rem) }
+  @media(max-width:900px) {
+    header, .intro, .words { grid-template-columns:minmax(0,1fr) }
+    header { margin:12px 0 24px }
+    ol { columns:1 }
+  }
+</style>

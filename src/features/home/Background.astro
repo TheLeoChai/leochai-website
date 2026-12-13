@@ -1,0 +1,94 @@
+---
+import { getCollection } from 'astro:content'
+import { href, type Lang } from '../../lib/routes'
+import { email, profiles } from '../../lib/profile'
+import { resume } from './resume'
+interface Props { lang: Lang }
+const { lang } = Astro.props
+const zh = lang === 'zh'
+const t = (en: string, cn: string) => zh ? cn : en
+const { skills, jobs } = resume(lang)
+const recipes = (await getCollection('recipes')).length > 0
+const month = (date: string) => new Intl.DateTimeFormat(zh ? 'zh-CN' : 'en-CA', {
+  month: 'short', year: 'numeric', timeZone: 'UTC',
+}).format(new Date(date + '-01T00:00:00Z'))
+---
+<div class="history">
+  <div class="wrap">
+    <section aria-labelledby="work">
+      <h2 id="work">{t('Work history','工作经历')}</h2>
+      <ol>
+        {jobs.map(({ company, from, to, role, work }) =>
+          <li>
+            <h3>{company}</h3>
+            <span class="dates">
+              {from ? <><time datetime={from}>{month(from)}</time> – </> : t('to ', '至 ')}<time datetime={to}>{month(to)}</time>
+            </span>
+            <p><strong>{role}</strong> {work}</p>
+          </li>
+        )}
+      </ol>
+    </section>
+    <div class="aside">
+      <section aria-labelledby="education">
+        <h2 id="education">{t('Education','教育经历')}</h2>
+        <p>{t('Double degree, 2020 to 2025','双学位，2020 至 2025 年')}</p>
+        <p><strong>{t('Computer Science','计算机科学')}</strong><br />{t('University of Waterloo','滑铁卢大学')}</p>
+        <p><strong>{t('Business Administration','工商管理')}</strong><br />{t('Wilfrid Laurier University','威尔弗里德·劳里埃大学')}</p>
+      </section>
+      <section aria-labelledby="skills">
+        <h2 id="skills">{t('Skills, and where to see them','技能与对应项目')}</h2>
+        <dl>
+          {skills.map(({ name, where }) =>
+            <div>
+              <dt>{name}</dt>
+              <dd>{where.map(([label, slug], i) => <>{i > 0 && t(', ', '、')}<a href={href('projects/' + slug, lang)}>{label}</a></>)}</dd>
+            </div>
+          )}
+        </dl>
+      </section>
+    </div>
+  </div>
+</div>
+<section class="wrap personal" aria-labelledby="personal">
+  <h2 id="personal">{t('Outside work','工作之外')}</h2>
+  <p>{zh
+    ? <>我在设计一款分体式键盘 <a href={href('projects/split-alice',lang)}>Split Alice</a>，还写了一个 Python 工具，给低温慢煮棒定时调温。我也{recipes ? <a href={href('recipes',lang)}>做菜</a> : '做菜'}，也<a href="https://www.instagram.com/theleo.jpg">摄影</a>。</>
+    : <>I’m designing a split keyboard called <a href={href('projects/split-alice',lang)}>Split Alice</a>, and I wrote a Python tool that changes the temperature of my sous vide cooker on a schedule. I also {recipes ? <a href={href('recipes',lang)}>cook</a> : 'cook'} and <a href="https://www.instagram.com/theleo.jpg">take photos</a>.</>}</p>
+</section>
+<section class="wrap contact" aria-labelledby="contact">
+  <h2 id="contact">{t('Get in touch','联系我')}</h2>
+  <a class="mail" href={'mailto:'+email}>{email}</a>
+  <p>{Object.entries(profiles).map(([name,url]) => <a href={url}>{name}</a>)}</p>
+</section>
+<style>
+  h2 { font-size: 1.5rem; line-height: 1.2; letter-spacing: -.02em; scroll-margin-top: 32px }
+  a { color: var(--ink); text-decoration-color: var(--mint); text-decoration-thickness: 2px }
+  a:hover { color: var(--teal) }
+  dl { margin: 14px 0 0; display: grid; gap: 12px }
+  dt { font-weight: 700 }
+  dd { margin: 0; color: var(--muted) }
+  .history { background: var(--paper); padding-block: clamp(56px,6vw,88px) }
+  .history > div { display: grid; grid-template-columns: minmax(0,8fr) minmax(0,4fr); gap: clamp(48px,7vw,104px) }
+  ol { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 28px }
+  li { display: grid; grid-template-columns: 1fr auto; column-gap: 24px; align-items: baseline }
+  h3 { font-size: clamp(1.375rem,2.3vw,2rem); line-height: 1.15; letter-spacing: -.025em }
+  .dates { font-variant-numeric: tabular-nums; font-weight: 600 }
+  li p { grid-column: 1/-1; margin-top: 4px; color: var(--muted); max-width: 64ch }
+  strong { color: var(--ink); font-weight: 700 }
+  .aside { display: grid; align-content: start; gap: 48px }
+  .aside p { margin-top: 12px; color: var(--muted) }
+  .personal { padding-top: clamp(56px,7vw,104px) }
+  .personal p { margin-top: 12px; max-width: 44ch; font-size: clamp(1.125rem,1.6vw,1.375rem); line-height: 1.5; color: var(--muted) }
+  .contact { padding-block: clamp(56px,7vw,104px) clamp(48px,6vw,88px) }
+  .mail { display: inline-block; margin-top: 14px; font: 780 clamp(1.75rem,6.4vw,5.5rem)/1.1 var(--display); letter-spacing: -.04em; text-decoration: none; overflow-wrap: anywhere }
+  .contact p { display: flex; gap: 28px; margin-top: 10px }
+  .contact p a { font-weight: 750; display: inline-flex; align-items: center; min-height: 44px }
+  @media(max-width: 900px) {
+    .history > div { grid-template-columns: minmax(0,1fr); gap: 52px }
+  }
+  @media(max-width: 680px) {
+    li { grid-template-columns: 1fr }
+    .dates { order: -1; font-size: .9rem; color: var(--muted) }
+  }
+</style>

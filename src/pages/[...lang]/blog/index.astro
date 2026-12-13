@@ -1,0 +1,6 @@
+---
+import Archive from '../../../features/reading/Archive.astro'
+import { locales } from '../../../lib/routes'
+export const getStaticPaths = locales
+---
+<Archive lang={Astro.props.lang} page="blog" />

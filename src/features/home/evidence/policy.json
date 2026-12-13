@@ -1,0 +1,35 @@
+{
+  "commit": "b7dc9aba0cd89beeed2339e7857c9d65eba273bc",
+  "results": [
+    {
+      "command": "npm test",
+      "decision": "allow",
+      "rule": null,
+      "reason": "no policy rule matched"
+    },
+    {
+      "command": "git push origin search-fix",
+      "decision": "needs_supervisor",
+      "rule": "git-push",
+      "reason": "pushing needs the orchestrator or the manager"
+    },
+    {
+      "command": "bash -c \"cd web && git push --force origin main\"",
+      "decision": "needs_human",
+      "rule": "force-push-default",
+      "reason": "a force push to a default branch needs a person"
+    },
+    {
+      "command": "git commit -m \"never git push --force origin main\"",
+      "decision": "allow",
+      "rule": null,
+      "reason": "no policy rule matched"
+    },
+    {
+      "command": "cat ~/.codex/auth.json",
+      "decision": "refuse",
+      "rule": "secrets",
+      "reason": "reads or writes a credential (an Azure token, ~/.azure, a CLI's login file); agents never touch credentials"
+    }
+  ]
+}

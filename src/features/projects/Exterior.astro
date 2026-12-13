@@ -1,0 +1,168 @@
+---
+import { asset } from '../../lib/routes'
+interface Props { dock?: boolean; zh: boolean }
+const { dock = false, zh } = Astro.props
+const t = (en: string, cn: string) => zh ? cn : en
+const image = (name: string, w: number) => asset(`ask/${name}-${w}.webp`)
+const views: [string, string, string][] = dock ? [
+  ['dock-cnc-hero', t('Front','正面'), t('Knobs and screen on the sloped face, ports along the front.','斜面上是旋钮和屏幕，接口排在正面。')],
+  ['dock-cnc-rear', t('Back','背面'), t('The XLR microphone input sits at the back with the other cables.','XLR 麦克风输入和其他接线都在背面。')],
+  ['dock-cnc-top', t('From above','俯视'), t('Two knobs, two buttons and the touchscreen.','两个旋钮、两个按键和一块触摸屏。')],
+  ['dock-print-hero', t('Printed version','打印版'), t('The same dock with a printed enclosure, here in pink.','同一款扩展坞，换成粉色的打印外壳。')],
+] : [
+  ['kb-hero', t('Together','合拢'), t('Joined along the middle, it works as one Alice keyboard.','沿中缝合拢，就是一把完整的 Alice 键盘。')],
+  ['kb-split', t('Apart','分开'), t('Each half can sit at its own angle.','左右两半可以各自调整角度。')],
+  ['kb-tented', t('Tented','抬起内侧'), t('The inner edges rise so each hand tilts outward.','抬高内侧，让双手向外倾斜。')],
+  ['kb-tilt', t('Raised back','垫高后侧'), t('A separate wedge sets the slope from front to back.','另一块楔形垫负责调节前后坡度。')],
+  ['kb-top', t('From above','俯视'), t('Macro keys on the far left, navigation keys on the far right.','最左边是宏键，最右边是导航键。')],
+  ['kb-rear', t('Back','背面'), t('USB-C moved here from the inside edge in V2.','V2 把 USB-C 从内侧移到了这里。')],
+  ['kb-underside', t('Underneath','底部'), t('The brass weight sits flush with the base.','黄铜配重与底面齐平。')],
+]
+const models = dock ? [['dock', t('Dock','扩展坞')]] : [['left', t('Left half','左半')], ['right', t('Right half','右半')]]
+const angles = [
+  ['25deg 60deg 78%', t('Corner','斜侧')], ['0deg 72deg 78%', t('Front','正面')], ['180deg 68deg 78%', t('Back','背面')],
+  ['0deg 0deg 78%', t('Top','顶部')], ['0deg 165deg 78%', t('Underneath','底部')],
+]
+---
+<figure class="exterior" data-exterior>
+  <div class="stage">
+    <img width="2000" height="1125" loading={dock ? 'lazy' : 'eager'} src={image(views[0][0],2000)}
+      srcset={`${image(views[0][0],800)} 800w, ${image(views[0][0],2000)} 2000w`} sizes="(min-width:1300px) 1240px, 100vw"
+      alt={views[0][2]} />
+    <div class="angles" role="group" aria-label={t('Turn the model','转动模型')} hidden>
+      {angles.map(([orbit,name]) => <button type="button" data-orbit={orbit}>{name}</button>)}
+    </div>
+  </div>
+  <figcaption>
+    <p role="status">{views[0][2]}</p>
+    <p class="source" data-model={t('CAD model, Dec 9, 2026. Keycaps are simplified and some openings are left empty.','CAD 模型，2026 年 12 月 9 日。键帽经过简化，部分开孔留空。')}>{t('CAD render, Dec 4, 2026','CAD 渲染图，2026 年 12 月 4 日')}</p>
+  </figcaption>
+  <div class="strip">
+    {views.map(([name,label,text],i) => <a href={image(name,2000)} data-view data-small={image(name,800)} data-text={text} aria-current={i ? undefined : 'true'}>
+      <img src={image(name,800)} width="800" height="450" loading="lazy" alt="" />{label}
+    </a>)}
+    {models.map(([file,name]) => <button type="button" data-file={asset(`ask/${file}.glb`)} aria-pressed="false" hidden>
+      <span>3D</span>{name}
+    </button>)}
+  </div>
+</figure>
+<script>
+  const zh = document.documentElement.lang.startsWith('zh')
+  const calm = matchMedia('(prefers-reduced-motion: reduce)')
+  for (const figure of document.querySelectorAll<HTMLElement>('[data-exterior]')) {
+    const stage = figure.querySelector<HTMLElement>('.stage')!
+    const image = stage.querySelector('img')!
+    const angles = stage.querySelector<HTMLElement>('.angles')!
+    const status = figure.querySelector<HTMLElement>('[role=status]')!
+    const source = figure.querySelector<HTMLElement>('.source')!
+    const dated = source.textContent!
+    const views = [...figure.querySelectorAll<HTMLAnchorElement>('[data-view]')]
+    const models = [...figure.querySelectorAll<HTMLButtonElement>('[data-file]')]
+    let current: HTMLElement = views[0]
+
+    function choose(next: HTMLElement) {
+      current = next
+      for (const view of views) view.removeAttribute('aria-current')
+      if (next.matches('[data-view]')) next.setAttribute('aria-current','true')
+      for (const model of models) model.setAttribute('aria-pressed', String(model === next))
+    }
+    function show(view: HTMLAnchorElement) {
+      choose(view)
+      stage.querySelector('model-viewer')?.remove()
+      angles.hidden = true
+      image.style.visibility = ''
+      image.srcset = `${view.dataset.small} 800w, ${view.href} 2000w`
+      image.src = view.href
+      image.alt = status.textContent = view.dataset.text!
+      source.textContent = dated
+      if (!calm.matches) image.animate({opacity:[.25,1]},{duration:260,easing:'ease-out'})
+    }
+    for (const view of views) view.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey) return
+      event.preventDefault()
+      show(view)
+    })
+    for (const model of models) {
+      model.hidden = false
+      model.addEventListener('click', async () => {
+        if (current === model) return
+        const before = views.includes(current as HTMLAnchorElement) ? current as HTMLAnchorElement : views[0]
+        choose(model)
+        stage.querySelector('model-viewer')?.remove()
+        angles.hidden = true
+        image.style.visibility = ''
+        status.textContent = zh ? '正在载入三维模型…' : 'Loading the 3D model…'
+        function failed() {
+          if (current !== model) return
+          show(before)
+          status.textContent = zh ? '三维模型载入失败，可以再试一次。' : 'The 3D model didn’t load. You can try again.'
+        }
+        try {
+          await import('@google/model-viewer')
+          if (current !== model) return
+          const viewer = document.createElement('model-viewer')
+          for (const [key,value] of Object.entries({
+            src:model.dataset.file!, alt:model.textContent!.trim(), 'camera-controls':'', 'disable-pan':'', 'disable-zoom':'',
+            'interaction-prompt':'none', 'touch-action':'pan-y', exposure:'1.15', 'shadow-intensity':'.7', 'shadow-softness':'1',
+            'camera-orbit':'25deg 60deg 78%', 'min-camera-orbit':'auto 0deg auto', 'max-camera-orbit':'auto 180deg auto',
+            'interpolation-decay':calm.matches ? '0' : '90',
+          })) viewer.setAttribute(key,value)
+          viewer.addEventListener('error',failed)
+          viewer.addEventListener('load',() => {
+            if (!viewer.isConnected) return
+            // The exported metal is nearly black here. Use the finishes from the renders.
+            for (const { pbrMetallicRoughness:pbr } of viewer.model!.materials) {
+              if (pbr.metallicFactor < .75) continue
+              const [r,g,b] = pbr.baseColorFactor
+              if (g > r && r < .1) pbr.setBaseColorFactor([.21,.31,.23,1])
+              if (r > b * 2) pbr.setBaseColorFactor([.72,.5,.27,1])
+              pbr.setMetallicFactor(.25)
+              pbr.setRoughnessFactor(.5)
+            }
+            image.style.visibility = 'hidden'
+            angles.hidden = false
+            status.textContent = zh ? '拖动模型，或按方向键转动。' : 'Drag to turn it, or use the arrow keys.'
+            source.textContent = source.dataset.model!
+          })
+          stage.prepend(viewer)
+        } catch { failed() }
+      })
+    }
+    angles.addEventListener('click', event => {
+      const orbit = (event.target as HTMLElement).closest<HTMLElement>('[data-orbit]')?.dataset.orbit
+      const viewer = stage.querySelector('model-viewer')
+      if (!orbit || !viewer) return
+      viewer.resetTurntableRotation(0)
+      viewer.cameraOrbit = orbit
+      if (calm.matches) viewer.jumpCameraToGoal()
+    })
+  }
+</script>
+<style>
+  figure { margin:0 }
+  .stage { position:relative; aspect-ratio:16/9; max-height:min(78svh,700px); width:100%; border-radius:6px; overflow:hidden; background:#dbe5e9 }
+  .stage > img, .stage :global(model-viewer) { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; --poster-color:transparent }
+  .stage :global(model-viewer:focus-within) { outline:3px solid var(--teal); outline-offset:-4px; border-radius:6px }
+  .angles { position:absolute; z-index:1; left:12px; bottom:12px; display:flex; flex-wrap:wrap; gap:4px }
+  .angles[hidden], .strip [hidden] { display:none }
+  .angles button { min-height:44px; padding:6px 14px; border:0; border-radius:6px; background:var(--paper); color:var(--ink); font:700 .9375rem var(--body); cursor:pointer }
+  .angles button:hover { background:var(--mint) }
+  figcaption { display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 32px; padding:14px 2px 18px }
+  figcaption p { font-size:1.0625rem; font-weight:700 }
+  figcaption .source { font-size:.9375rem; font-weight:500; color:var(--muted) }
+  .strip { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); gap:6px }
+  .strip > * { padding:0 0 8px; border:0; border-radius:6px; overflow:hidden; background:var(--paper); color:var(--ink); font:700 .875rem/1.3 var(--body); text-align:center; text-decoration:none; cursor:pointer; min-width:0 }
+  .strip img, .strip span { display:block; width:100%; aspect-ratio:16/10; object-fit:cover; margin-bottom:8px }
+  .strip span { display:grid; place-items:center; background:#d8f3f0; font:780 1.75rem var(--display); letter-spacing:-.03em }
+  .strip > :hover { background:#d8f3f0 }
+  .strip > [aria-current=true], .strip > [aria-pressed=true] { background:var(--mint); outline:3px solid var(--mint) }
+  .strip > :focus-visible { outline:3px solid var(--teal); outline-offset:3px }
+  @media(max-width:900px) {
+    .stage:has(.angles:not([hidden])) { aspect-ratio:1 }
+    .stage > :global(model-viewer) { height:calc(100% - 56px) }
+    .strip { display:flex; overflow-x:auto; scroll-snap-type:x proximity; margin-inline:calc(var(--gutter) * -1); padding:4px var(--gutter) 8px }
+    .strip > * { flex:0 0 128px; scroll-snap-align:center }
+    .angles { inset-inline:6px; bottom:6px; flex-wrap:nowrap }
+    .angles button { flex:1 1 auto; padding-inline:4px; font-size:.8125rem }
+  }
+</style>

@@ -1,0 +1,104 @@
+---
+import { href, type Lang } from '../../lib/routes'
+import { email, profiles } from '../../lib/profile'
+import Bracket from './Bracket.astro'
+import policy from './evidence/policy.json'
+interface Props { lang: Lang }
+const { lang } = Astro.props
+const zh = lang === 'zh'
+const t = (en: string, cn: string) => zh ? cn : en
+const source = `https://github.com/TheLeoChai/openprojects/blob/${policy.commit}/src/policy/evaluate.ts`
+const verdicts: Record<string, string> = {
+  allow: t('Runs', '放行'),
+  needs_supervisor: t('Asks the lead agent', '请示主智能体'),
+  needs_human: t('Asks a person', '请示真人'),
+  refuse: t('Refused', '拒绝'),
+}
+// `caught` is the part of the command that the matching rule acted on.
+const readings: Record<string, { caught?: string, why: string }> = {
+  'npm test': { why: t('No rule matches.', '没有匹配任何规则。') },
+  'git push origin search-fix': {
+    caught: 'git push origin search-fix',
+    why: t('Pushing is for the agent in charge to approve.', '推送代码要先经主智能体批准。'),
+  },
+  'bash -c "cd web && git push --force origin main"': {
+    caught: 'git push --force origin main',
+    why: t('A force push to main, tucked inside a script.', '脚本里藏着对 main 的强制推送。'),
+  },
+  'git commit -m "never git push --force origin main"': {
+    why: t('The same words, but only in a commit message.', '同样的文字，但只是提交说明。'),
+  },
+  'cat ~/.codex/auth.json': {
+    caught: '~/.codex/auth.json',
+    why: t('That file holds a login. No agent may read it.', '文件里存着登录凭证，任何智能体都不能读取。'),
+  },
+}
+const rows = policy.results.map(({ command, decision }) => {
+  const { caught, why } = readings[command]
+  const [before, after] = caught ? command.split(caught) : [command, '']
+  return { before, caught, after, why, decision }
+})
+---
+<div class="wrap intro">
+  <h1>{zh ? <>我是 Leo Chai。<span>我开发软件和 AI 系统，</span><span>也用智能体自动完成编程工作。</span></> : 'I’m Leo Chai. I build software and AI systems, and I automate coding work with agents.'}</h1>
+  <p class="ways">
+    <a class="work" href={href('projects',lang)}>{t('See my projects','查看项目')}</a>
+    <a href="#work">{t('Work history','工作经历')}</a>
+    {Object.entries(profiles).map(([name,url]) => <a href={url}>{name}</a>)}
+    <a href={'mailto:'+email}>{email}</a>
+  </p>
+</div>
+<section class="gate" aria-labelledby="gate">
+  <div>
+    <h2 id="gate">{t('When a coding agent wants to run a command, my code reads it first.', '编程智能体想执行命令时，先由我写的代码检查。')}</h2>
+    <ul>
+      {rows.map(({ before, caught, after, why, decision }) =>
+        <li>
+          <code>{before}{caught && <Bracket>{caught}</Bracket>}{after}</code>
+          <strong class={decision}>{verdicts[decision]}</strong>
+          <span>{why}</span>
+        </li>
+      )}
+    </ul>
+    <p class="note">
+      {t('Real output from the optional guardrail rules in OpenProjects. The commands were checked, not run. ', '以上是 OpenProjects 可选防护规则的实际输出。这些命令只做了检查，没有执行。')}
+      <a href={source}>{t('Read the evaluator', '查看判断代码')}</a>
+    </p>
+  </div>
+</section>
+<style>
+  .intro { padding-block: clamp(24px,3.4vw,52px) clamp(32px,3.4vw,48px) }
+  h1 { max-width: 25ch; font-size: clamp(2.35rem,5.1vw,4.75rem); line-height: 1.02; letter-spacing: -.038em }
+  h1:lang(zh) { max-width: 17em; font-size: clamp(2rem,4.5vw,4.25rem) }
+  h1 span { display: inline-block }
+  .ways { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; margin-top: clamp(18px,2.2vw,32px) }
+  .ways a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 750; text-decoration-color: var(--mint); text-decoration-thickness: 2px }
+  .ways .work { padding: 12px 22px; background: var(--ink); color: var(--paper); border-radius: 6px; text-decoration: none }
+  .ways .work:hover { background: var(--teal) }
+  .gate { background: var(--paper); margin-left: max(var(--gutter) - 32px, (100% - 1240px) / 2 - 32px); border-radius: 6px 0 0 6px }
+  .gate > div { max-width: calc(1240px + 32px); margin-right: var(--gutter); padding: clamp(26px,2.4vw,36px) 0 clamp(24px,2.4vw,36px) 32px }
+  h2 { font-size: clamp(1.35rem,2vw,1.75rem); line-height: 1.2; letter-spacing: -.02em }
+  ul { list-style: none; padding: 0; margin: clamp(12px,1.2vw,18px) 0 0; display: grid; grid-template-columns: minmax(0,max-content) max-content minmax(0,1fr); column-gap: clamp(24px,3vw,48px) }
+  li { display: grid; grid-column: 1/-1; grid-template-columns: subgrid; align-items: baseline; padding-block: 8px }
+  code { font: 500 clamp(.875rem,1.15vw,1rem)/1.6 var(--mono); font-variant-ligatures: none; overflow-wrap: anywhere }
+  strong { font: 750 1.1875rem/1.3 var(--display); letter-spacing: -.015em }
+  .allow { color: var(--teal) }
+  .refuse { color: #b93418 }
+  li > span { color: var(--muted) }
+  .note { margin-top: 20px; color: var(--muted); font-size: .9rem }
+  .note a { color: inherit }
+  @media(max-width: 1100px) {
+    ul { grid-template-columns: max-content minmax(0,1fr); column-gap: 20px }
+    li { padding-block: 13px; row-gap: 4px }
+    code { grid-column: 1/-1 }
+  }
+  @media(max-width: 680px) {
+    .gate { margin-left: 0; border-radius: 0 }
+    .gate > div { margin-inline: var(--gutter); padding-left: 0 }
+    .ways { gap: 0 22px }
+    .ways .work { margin-bottom: 6px }
+    ul { grid-template-columns: minmax(0,1fr) }
+    li { row-gap: 2px }
+    li > span { font-size: .9375rem }
+  }
+</style>

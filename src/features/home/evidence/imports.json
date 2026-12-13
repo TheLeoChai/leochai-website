@@ -1,0 +1,50 @@
+{
+  "arbitrate": {},
+  "core": {},
+  "express": {
+    "mind": 1
+  },
+  "interp": {
+    "llm": 1
+  },
+  "llm": {
+    "core": 5,
+    "runtime": 1
+  },
+  "memory": {
+    "core": 13,
+    "llm": 4,
+    "mind": 1,
+    "perception": 5,
+    "runtime": 1,
+    "state": 1
+  },
+  "mind": {
+    "core": 2,
+    "memory": 5,
+    "state": 4
+  },
+  "perception": {
+    "core": 8,
+    "llm": 6,
+    "memory": 16,
+    "mind": 1,
+    "runtime": 1
+  },
+  "runtime": {
+    "core": 15,
+    "llm": 13,
+    "memory": 13,
+    "mind": 2,
+    "perception": 28
+  },
+  "state": {
+    "core": 9,
+    "express": 3,
+    "mind": 9,
+    "perception": 2
+  },
+  "world": {
+    "core": 6
+  }
+}

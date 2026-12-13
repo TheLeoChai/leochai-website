@@ -1,0 +1,44 @@
+---
+import type { Lang } from '../../../lib/routes'
+interface Props { lang:Lang }
+const zh = Astro.props.lang === 'zh'
+const t = (en:string,cn:string) => zh ? cn : en
+interface Step { name:string; code:string; me?:boolean; out?:string; outCode?:string }
+const path: Step[] = [
+  { name:t('Found','发现职位'), code:'new', out:t('Ruled out','不符合条件'), outCode:'filtered_out' },
+  { name:t('Scored','打分'), code:'scored', out:t('No longer open','职位已过期'), outCode:'expired' },
+  { name:t('Shown in Discord','送到 Discord'), code:'sent_to_discord' },
+  { name:t('I choose to pursue it','我决定要不要申请'), code:'approved', me:true, out:t('Not for me','不合适'), outCode:'skipped' },
+  { name:t('Form filled','填写表单'), code:'filling', out:t('Needs my answer','等我回答'), outCode:'waiting_user' },
+  { name:t('I approve this version','我批准这一版'), code:'review_ready', me:true, out:t('If the form changes, I review it again','表单一变就重新审核') },
+  { name:t('Submitted once','只提交一次'), code:'submitted', out:t('Unclear result, held for me to check','结果不明，留给我核实'), outCode:'submission_uncertain' },
+]
+---
+<figure class="exhibit">
+  <figcaption>
+    <strong>{t('Two decisions stay with me','有两步必须由我决定')}</strong>
+    {t('The path of one listing. State names are from the code.','一个职位的流转过程，状态名来自代码。')}
+  </figcaption>
+  <ol>{path.map(step => <li class:list={{me:step.me}}>
+    <div><strong>{step.name}</strong><code>{step.code}</code></div>
+    {step.out && <p>{step.out}{step.outCode && <code>{step.outCode}</code>}</p>}
+  </li>)}</ol>
+</figure>
+<style>
+  ol { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:6px }
+  li { display:grid; grid-template-rows:148px auto; align-items:end }
+  li div { height:104px; padding:12px; border-radius:6px; background:var(--ice); display:flex; flex-direction:column; justify-content:space-between }
+  .me div { height:148px; background:#bfeee8 }
+  li strong { font-size:.9375rem; line-height:1.3; text-wrap:balance }
+  .me strong { font-size:1.0625rem }
+  code { font-size:.75rem; overflow-wrap:anywhere }
+  p { align-self:start; margin:10px 4px 0; font-size:.875rem; line-height:1.4; color:var(--muted); border-top:0 }
+  p code { display:block; margin-top:4px }
+  @media(max-width:960px) {
+    ol { grid-template-columns:minmax(0,1fr) }
+    li { grid-template-rows:auto; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:12px; align-items:center }
+    li div, .me div { height:auto; min-height:64px; gap:4px }
+    .me div { min-height:92px }
+    p { align-self:center; margin:0; padding:0; border-top:0 }
+  }
+</style>

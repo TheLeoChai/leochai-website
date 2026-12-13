@@ -1,12 +1,11 @@
 # personal-api
 
 Live content API for leochai.com — serves posts and photo albums to the site,
-plus a run log. This is the backend currently running on the NAS behind
-`https://api.leochai.com`.
+plus a run log. It runs behind `https://api.leochai.com`.
 
 **Code repo: [TheLeoChai/personal-api](https://github.com/TheLeoChai/personal-api)**
-— source recovered from the live container (2026-09-10); that repo holds the
-code, dev compose, prod-stack reference, and deploy runbook. This folder
+holds the
+code, dev compose and deploy runbook. This folder
 keeps the contract snapshot + entry for the site's services list.
 
 ## What it demos
@@ -26,24 +25,8 @@ Known surface: `GET/POST /api/posts`, `GET/PUT/DELETE /api/posts/{slug}`,
 
 ## Where it's hosted
 
-NAS (kawaiinas) Docker stack: Caddy (TLS for `api.leochai.com`) →
-`uvicorn app.main:app :8081` (FastAPI) + postgres (`personal` db) + redis +
-worker. Full stack details: [`../../docs/infra.md`](../../docs/infra.md).
+A self-hosted Docker stack: Caddy for TLS, FastAPI, Postgres, Redis and a worker.
 
-## How to run locally
+## How to run locally and deploy
 
-⚠️ **Not possible yet — the source is not in any repo.** The code lives
-inside the root-only Docker stack. To recover it (needs root/docker access):
-
-```bash
-docker cp <personal-api-container>:/app ./services/personal-api/src
-```
-
-Then move the source into this folder, commit it, and develop here with
-`uvicorn` + a local postgres. Until then, this folder holds only the API
-contract so frontend work can proceed against the live URL.
-
-## Deploy
-
-Rebuild the container from this folder's source once recovered; keep Caddy
-routing unchanged. Update `docs/infra.md` when that happens.
+See the [personal-api](https://github.com/TheLeoChai/personal-api) repository.

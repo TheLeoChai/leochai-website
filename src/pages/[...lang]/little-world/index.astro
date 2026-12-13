@@ -1,0 +1,79 @@
+---
+import Shell from '../../../layouts/Shell.astro'
+import { asset, locales, pages } from '../../../lib/routes'
+import { packs } from '../../../../vendor/little-world/sources.json'
+
+export const getStaticPaths = locales
+const { lang } = Astro.props
+const zh = lang === 'zh'
+const poster = 'reading/world/poster.png'
+const t = (en: string, cn: string) => zh ? cn : en
+const description = zh
+  ? 'Leo Chai 是一名软件工程师，专注于 AI 系统和智能体自动化。AI 模拟是一个正在搭建的像素世界。'
+  : 'Leo Chai is a software engineer working on AI systems and agent automation. AI Simulation is a small pixel world in progress, built for AI characters to live in.'
+const people = [
+  ['gardener',t('The gardener','园丁')],
+  ['maker',t('The maker','手艺人')],
+  ['cook',t('The cook','厨师')],
+]
+const [farm, town, characters] = packs
+---
+<Shell {lang} page="little-world" {description} image={poster}>
+  <header class="wrap">
+    <h1>{pages['little-world'][zh ? 1 : 0]}</h1>
+    <p>{t('A small island I’m building for AI characters to live on. For now I wrote the day by hand, so nobody here is thinking yet.','我在搭建一座小岛，以后让 AI 角色住进来。现在岛上的一天由我提前写好，还没有谁在思考。')}</p>
+  </header>
+  <figure>
+    <div class="island">
+      <img src={asset(poster)} width="512" height="320" alt={t(
+        'A gardener, a maker and a cook gather for lunch beside a vegetable patch on a tiny pixel island.',
+        '像素画中，园丁、手艺人和厨师围坐在岛上菜园旁的餐桌边。')} />
+      <canvas hidden id="courtyard" width="512" height="320" aria-hidden="true"></canvas>
+    </div>
+    <div class="wrap below">
+      <ul>
+        {people.map(([id,name]) => <li><strong>{name}</strong><span data-doing={id}>{t('is having lunch.','正在吃午饭。')}</span></li>)}
+      </ul>
+      <button hidden type="button" id="play-world">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path class="play" d="M3 1v14l12-7z"/><path class="pause" d="M2 1h4v14H2zM10 1h4v14h-4z"/></svg>
+        <span data-play={t('Play','播放')} data-pause={t('Pause','暂停')}>{t('Play','播放')}</span>
+      </button>
+    </div>
+    <figcaption class="wrap">
+      <span>{t('Tiles by ','场景素材 ')}{farm.creator}, <a href={farm.page}>Tiny Farm</a> {t('and','和')} <a href={town.page}>Tiny Town</a></span>
+      <span>{t('Characters by ','角色素材 ')}{characters.creator}, <a href={characters.page}>Puny Characters</a></span>
+      <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>
+    </figcaption>
+  </figure>
+</Shell>
+<script>
+  import { setupWorld } from '../../../features/reading/world/loop'
+  setupWorld()
+</script>
+<style>
+  header { display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); gap:12px 6%; align-items:end; padding-block:clamp(8px,1.4vw,24px) 28px }
+  h1 { font-size:clamp(2.75rem,7vw,6rem); line-height:.95 }
+  header p { font-size:clamp(1.0625rem,1.4vw,1.25rem); line-height:1.45 }
+  /* The island fills the width of the window and keeps the table and beds in view. */
+  .island { position:relative; height:clamp(340px,74svh,860px); overflow:hidden; image-rendering:pixelated; background:#e6eff7 }
+  img, canvas { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 62% }
+  canvas[hidden], button[hidden] { display:none }
+  .below { display:flex; justify-content:space-between; align-items:center; gap:20px 40px; padding-block:20px 28px }
+  ul { list-style:none; margin:0; padding:0; flex:1; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px 24px }
+  strong { display:block; font:760 1.25rem/1.3 var(--display); letter-spacing:-.02em }
+  button { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-width:118px; min-height:48px; padding:8px 20px; border:0; border-radius:6px; background:var(--ink); color:var(--paper); font-weight:750 }
+  button:hover { background:var(--teal) }
+  button[data-state=on] .play, button[data-state=off] .pause { display:none }
+  figcaption { display:flex; flex-wrap:wrap; gap:4px 24px; padding-bottom:56px; font-size:.875rem; color:var(--muted) }
+  figcaption a { color:inherit }
+  @media(max-width:760px) {
+    header { grid-template-columns:minmax(0,1fr); padding-bottom:20px }
+    .island { height:min(58svh,420px) }
+    img, canvas { object-position:54% 78% }
+    .below { flex-direction:column; align-items:stretch; gap:16px }
+    ul { grid-template-columns:minmax(0,1fr); gap:6px }
+    li { display:grid; grid-template-columns:118px 1fr; align-items:baseline }
+    strong { font-size:1.0625rem }
+    button { align-self:start }
+  }
+</style>

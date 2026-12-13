@@ -1,27 +1,19 @@
-# Agent instructions
+# Working on Leo Chai’s website
 
-Personal website for Leo Chai. Live at https://leochai.com (frontend on GitHub Pages).
+Read [DESIGN.md](DESIGN.md) before frontend work. This repository is public: keep planning notes, infrastructure details and private names out of it. Lead with software, AI systems and agent automation. Keep the approved navigation and typography. Use only genuine project media or accurate diagrams. Keep keyboard imagery off Home and never create substitute renders. AI Simulation (the little-world folder) has its own tab.
 
-Current design/order/process revision: read `docs/little-world-direction.md` before frontend work. Little World precedes Home redesign; Wave 1 Home was rejected and CP2 is not approved. It overrides conflicting earlier visual and handoff rules. Author source in `content/` and `assets/`; `site/` is generated output. This prototype session must not publish.
+## Scope and evidence
 
-## Structure
+- Work locally in your assigned worktree. The orchestrator manages page branches and merges.
+- Remaining work uses Claude agents: Opus for anything visible, Sonnet for non-visual tasks.
+- Use the supplied research with EDITORIAL.md taking priority. Keep unconfirmed claims, private evidence and identifying details out of public files. Label hardware CAD renders.
+- Write source in src/, Markdown in content/ and public assets in public/. Keep licensed art and attribution. Never edit generated site/ directly. GitHub Pages serves static files only.
+- Run npm run check, npm run build:preview and npm run build. Exercise both locales, keyboard, reduced motion and no-script reading. Inspect 390, 768 and 1440 px for visible changes.
 
-- `site/` — static frontend only. **No server-side runtime is possible here**: GitHub Pages serves static files. No Node/Python servers, no APIs.
-- `services/<project-name>/` — one self-contained folder per backend demo. Each has its own README stating: what it demos, how to run it locally, where it is hosted, and its public URL (if live).
-- `docs/` — infrastructure documentation. `docs/infra.md` is the inventory of the NAS (kawaiinas), DNS, DDNS, and Caddy setup; keep it current when infra changes.
-- `tasks/` — markdown task specs for kimaki scheduled/delegated sessions.
+## Boundaries
 
-## Deploy
+Never commit secrets, credentials, tokens or .env files. Use .env.example with placeholders. Everything prefixed PUBLIC_ can reach the browser.
 
-- Frontend: `./scripts/publish.sh` (copies `site/` to the `gh-pages` branch; Pages builds it directly).
-- Preview URL: https://theleochai.github.io/leochai-website/
-- Do NOT use GitHub Actions: the account is currently locked for Actions due to a billing issue (owner must resolve at github.com/settings/billing). Revisit after that's fixed.
-- Custom domain `leochai.com` is still bound to the old repo `TheLeoChai.github.io`. Cutover steps are in `README.md`. Don't touch the old repo without asking Leo.
+Publish with scripts/publish.sh, only with Leo’s approval. Never force-push main or gh-pages. Keep public/CNAME (www.leochai.com) and public/.nojekyll. Do not use GitHub Actions.
 
-## Rules
-
-- Never commit secrets (`.env`, API keys, tokens). Keep a `.env.example` instead.
-- Never force-push `main` or `gh-pages`.
-- The Pages domain is `leochai.com` (CNAME in `site/CNAME` + Pages settings). Don't remove it.
-- Backend hosting decisions (NAS tunnel vs cloud) must be recorded in `services/README.md` before building on them.
-- When adding a new demo service, also add a card/link for it in `site/` so visitors can actually reach and test it.
+Record hosting decisions in services/README.md before building a backend. Each demo in services/ needs a README covering purpose, local setup, hosting and public URL if live. Link it from the authored frontend.

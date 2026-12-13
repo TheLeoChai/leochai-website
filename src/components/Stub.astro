@@ -1,0 +1,11 @@
+---
+import Shell from '../layouts/Shell.astro'
+import { pages, type Page, type Lang } from '../lib/routes'
+interface Props { lang: Lang, page: Page }
+const { lang, page } = Astro.props
+const title = pages[page][lang === 'zh' ? 1 : 0]
+const description = lang === 'zh' ? title + '页面正在制作中。' : title + ' is in progress.'
+---
+<Shell {lang} {page} {description} draft>
+  <article class="wrap section"><h1>{title}</h1><p>{description}</p></article>
+</Shell>

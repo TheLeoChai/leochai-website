@@ -1,0 +1,47 @@
+---
+import { Code } from 'astro:components'
+import type { Lang } from '../../../lib/routes'
+import flow from '../../home/evidence/check.yaml?raw'
+import report from '../../home/evidence/check.json'
+interface Props { lang:Lang }
+const { lang } = Astro.props
+const zh = lang === 'zh'
+const t = (en:string,cn:string) => zh ? cn : en
+const steps = flow.trim().split('\n').filter(line => line.startsWith('  - ')).map(line => line.slice(2))
+const meaning: [string,string][] = [
+  ['navigate',t('Open the page in Edge','在 Edge 里打开网页')],
+  ['click',t('Press it the way a visitor would','像访客一样点下去')],
+  ['expect_url_matches',t('Did it go to the right address?','地址对不对？')],
+  ['expect_text_visible',t('Did the content appear?','内容出来了吗？')],
+  ['expect_no_console_errors',t('Did the page’s scripts run cleanly?','页面脚本有没有报错？')],
+  ['expect_no_network_errors',t('Did every request succeed?','请求都成功了吗？')],
+]
+const rows = steps.map(code => ({ code, check:code.includes('expect_'), says:meaning.find(([name]) => code.includes(name))![1] }))
+const { status, summary } = report
+const ran = new Intl.DateTimeFormat(zh ? 'zh-CN' : 'en-CA',{dateStyle:'long',timeZone:'America/Toronto'}).format(report.started_at * 1000)
+---
+<figure class="exhibit flowfile">
+  <figcaption>
+    <strong>{t('One file holds the steps and what should be true after them','操作步骤和预期结果写在同一个文件里')}</strong>
+    {t(`A real run against a draft of this website, ${ran}.`,`${ran}对本网站草稿的一次真实测试。`)}
+  </figcaption>
+  <ol>{rows.map(({code,check,says}) => <li class:list={{check}}><code>{code}</code><span>{says}</span></li>)}</ol>
+  <div class="report">
+    <p>{t('The report it returned','返回的报告')}</p>
+    <Code code={JSON.stringify({status,summary},null,2)} lang="json" theme="css-variables" />
+  </div>
+</figure>
+<style>
+  .flowfile { display:grid; grid-template-columns:minmax(0,1fr) 320px; gap:24px 40px }
+  figcaption { grid-column:1/-1; margin:0 }
+  ol { list-style:none; margin:0; padding:0; display:grid; gap:4px }
+  li { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:16px; align-items:center; background:var(--ice); border-radius:6px; padding:10px 14px }
+  li.check { background:#d8f3f0 }
+  li code { font-size:.8125rem; overflow-wrap:anywhere; line-height:1.5 }
+  li span { font-size:.9375rem }
+  .check span { font-weight:700 }
+  .report { align-self:center }
+  .report p { font-weight:750; margin-bottom:8px }
+  @media(max-width:1000px) { .flowfile { grid-template-columns:minmax(0,1fr) } }
+  @media(max-width:560px) { li { grid-template-columns:minmax(0,1fr); gap:2px } }
+</style>

@@ -1,0 +1,7 @@
+---
+import Archive from '../../../features/reading/Archive.astro'
+import { getCollection } from 'astro:content'
+import { locales } from '../../../lib/routes'
+export const getStaticPaths = async () => (await getCollection('recipes')).length ? locales() : []
+---
+<Archive lang={Astro.props.lang} page="recipes" />
