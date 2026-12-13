@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Leo Chai</title>
+    <link>https://theleochai.github.io/leochai-website/</link>
+    <description>Blog posts, recipes and project notes from Leo Chai’s personal site.</description>
+    <atom:link href="https://theleochai.github.io/leochai-website/rss.xml" rel="self" type="application/rss+xml" />
+    <item xml:lang="en">
+      <title>Renaming a tool with saved sessions</title>
+      <link>https://theleochai.github.io/leochai-website/notes/openprojects-rename/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/openprojects-rename/</guid>
+      <description>Existing configurations still referred to Agent Hub.</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>给已有会话的工具改名</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/openprojects-rename/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/openprojects-rename/</guid>
+      <description>旧配置里还写着 Agent Hub。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>The lid still caught</title>
+      <link>https://theleochai.github.io/leochai-website/notes/split-alice-clearance/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/split-alice-clearance/</guid>
+      <description>The dock lid clipped an internal part as it swung open in CAD.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>上盖还是会碰到内部零件</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/split-alice-clearance/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/split-alice-clearance/</guid>
+      <description>在 CAD 里，扩展坞上盖直接翻开时仍会碰到内部零件。</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Keeping a source with assistant activity</title>
+      <link>https://theleochai.github.io/leochai-website/notes/peak-sources/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/peak-sources/</guid>
+      <description>I added a record of assistant activity with limits on where it can be recalled.</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>给助手的活动记录保留出处</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/peak-sources/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/peak-sources/</guid>
+      <description>保存助手的活动时，我也限定了以后能在哪些范围内检索它。</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>What belongs in the offline cache?</title>
+      <link>https://theleochai.github.io/leochai-website/notes/photo-bot-offline/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/photo-bot-offline/</guid>
+      <description>An ordered slideshow needs more than a folder full of photos.</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>离线缓存里该存什么？</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/photo-bot-offline/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/photo-bot-offline/</guid>
+      <description>要让相框按顺序播放，光把照片存下来还不够。</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Where the voice test ended</title>
+      <link>https://theleochai.github.io/leochai-website/notes/peak-voice/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/peak-voice/</guid>
+      <description>The WeChat bridge worked, with two checks still open on the phone and in live chat.</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>语音测试做到了哪一步？</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/peak-voice/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/peak-voice/</guid>
+      <description>微信语音桥接已验证，手机播放和对话中切换模式还要分开测。</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Two ways to change the angle</title>
+      <link>https://theleochai.github.io/leochai-website/notes/split-alice-angles/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/split-alice-angles/</guid>
+      <description>The December renders show the halves together and apart.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>两个方向的倾角</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/split-alice-angles/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/split-alice-angles/</guid>
+      <description>这组渲染图展示了键盘合拢和分开的样子。</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Two implementations, one set of callers</title>
+      <link>https://theleochai.github.io/leochai-website/notes/mcp-browser-merge/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/mcp-browser-merge/</guid>
+      <description>Existing callers depended on tool names as well as behavior.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>合并代码时保留原有接口</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/mcp-browser-merge/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/mcp-browser-merge/</guid>
+      <description>调用方既依赖工具的行为，也依赖工具名。</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Take the lift out of the case</title>
+      <link>https://theleochai.github.io/leochai-website/notes/split-alice-frame/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/split-alice-frame/</guid>
+      <description>Full-height keycaps, sound-damping layers and a removable weight already compete for space.</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>把支架移到外壳之外</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/split-alice-frame/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/split-alice-frame/</guid>
+      <description>全高键帽、消音层和可拆配重已经占去了不少空间。</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>When should memory return nothing?</title>
+      <link>https://theleochai.github.io/leochai-website/notes/ai-society-recall/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/ai-society-recall/</guid>
+      <description>A useful recall test needs questions with no relevant memory.</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>什么时候应该查无结果？</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/ai-society-recall/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/ai-society-recall/</guid>
+      <description>检验记忆检索时，也要看那些本来就没有相关记录的问题。</description>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>What if the same memory keeps coming back?</title>
+      <link>https://theleochai.github.io/leochai-website/notes/ai-society-replay/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/ai-society-replay/</guid>
+      <description>An offline simulation let me examine how repeated recall could amplify a reaction.</description>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>同一段回忆反复出现时</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/ai-society-replay/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/ai-society-replay/</guid>
+      <description>我用离线模拟研究反复回想怎样放大情绪反应。</description>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Is the opening still there?</title>
+      <link>https://theleochai.github.io/leochai-website/notes/job-agent-availability/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/job-agent-availability/</guid>
+      <description>A failed availability check leaves the posting’s status unknown.</description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>职位还在招吗？</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/job-agent-availability/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/job-agent-availability/</guid>
+      <description>网页查不到，职位也可能仍然开放。</description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Two queues for one recording</title>
+      <link>https://theleochai.github.io/leochai-website/notes/peak-queue/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/peak-queue/</guid>
+      <description>The recorder and the desktop can go offline at different times.</description>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>一段录音，两处排队</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/peak-queue/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/peak-queue/</guid>
+      <description>录音器和桌面电脑不一定同时在线。</description>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>A place for the weight</title>
+      <link>https://theleochai.github.io/leochai-website/notes/split-alice-weight/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/split-alice-weight/</guid>
+      <description>The full top cover came back in V0.14.</description>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>给配重留位置</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/split-alice-weight/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/split-alice-weight/</guid>
+      <description>V0.14 恢复了完整的上盖。</description>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>The extra 12 mm</title>
+      <link>https://theleochai.github.io/leochai-website/notes/split-alice-lift/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/split-alice-lift/</guid>
+      <description>The first lift used articulated feet and a pin to lock the angle.</description>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>多出来的 12 毫米</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/split-alice-lift/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/split-alice-lift/</guid>
+      <description>早期方案用活动支脚抬高键盘，再用插销锁住角度。</description>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>When an adapter crashes</title>
+      <link>https://theleochai.github.io/leochai-website/notes/openprojects-cleanup/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/openprojects-cleanup/</guid>
+      <description>A failed session can leave child processes running.</description>
+      <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>适配器退出后，谁还在跑？</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/openprojects-cleanup/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/openprojects-cleanup/</guid>
+      <description>会话中断时，子进程可能还在运行。</description>
+      <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Which commit did the reviewer see?</title>
+      <link>https://theleochai.github.io/leochai-website/notes/pr-review-watcher-w90-revision/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/pr-review-watcher-w90-revision/</guid>
+      <description>A new push can make a review stale before it reaches GitHub.</description>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>评审时看到的是哪次提交？</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/pr-review-watcher-w90-revision/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/pr-review-watcher-w90-revision/</guid>
+      <description>模型还在读代码时，新的提交就可能让评审意见过时。</description>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>A blocked form can wait</title>
+      <link>https://theleochai.github.io/leochai-website/notes/job-agent-queue/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/job-agent-queue/</guid>
+      <description>One application awaiting attention could hold up the queue.</description>
+      <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>先处理下一份申请</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/job-agent-queue/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/job-agent-queue/</guid>
+      <description>一张卡住的表单可能拖住整条队列。</description>
+      <pubDate>Sun, 27 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Read-only access to job outputs</title>
+      <link>https://theleochai.github.io/leochai-website/notes/gpu-worker-artifacts/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/gpu-worker-artifacts/</guid>
+      <description>Collecting a result only needs read access to the saved files.</description>
+      <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>只读取回任务结果</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/gpu-worker-artifacts/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/gpu-worker-artifacts/</guid>
+      <description>取回结果只需要读取文件的权限。</description>
+      <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Keeping a review open</title>
+      <link>https://theleochai.github.io/leochai-website/notes/openprojects-discussion/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/openprojects-discussion/</guid>
+      <description>A follow-up question needs the context of the first reply.</description>
+      <pubDate>Wed, 26 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>让评审可以追问</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/openprojects-discussion/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/openprojects-discussion/</guid>
+      <description>要追问一条意见，得保留上一轮讨论的上下文。</description>
+      <pubDate>Wed, 26 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Which proposal did the veto block?</title>
+      <link>https://theleochai.github.io/leochai-website/notes/ai-society-veto/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/ai-society-veto/</guid>
+      <description>Two veto records could end up with the same identifier.</description>
+      <pubDate>Tue, 25 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>被否决的是哪条提议？</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/ai-society-veto/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/ai-society-veto/</guid>
+      <description>两条否决记录可能拿到相同的标识符。</description>
+      <pubDate>Tue, 25 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>When a parser makes a good answer worse</title>
+      <link>https://theleochai.github.io/leochai-website/notes/ai-society-negation/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/ai-society-negation/</guid>
+      <description>The interpretation pilot exposed a cost to automatically repairing model output.</description>
+      <pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>越改越错的语义解析</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/ai-society-negation/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/ai-society-negation/</guid>
+      <description>一次试验让我看到了自动纠正模型输出的代价。</description>
+      <pubDate>Sun, 23 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Restoring a DiveIn discussion</title>
+      <link>https://theleochai.github.io/leochai-website/notes/leos-opencode-revert/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/leos-opencode-revert/</guid>
+      <description>A revert needs to account for the history of a side conversation.</description>
+      <pubDate>Sun, 16 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>回退时找回旁支对话</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/leos-opencode-revert/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/leos-opencode-revert/</guid>
+      <description>主会话回退时，还得顾及旁支的历史记录。</description>
+      <pubDate>Sun, 16 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Making room before the limit</title>
+      <link>https://theleochai.github.io/leochai-website/notes/leos-opencode-compaction/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/leos-opencode-compaction/</guid>
+      <description>The timing of context compaction matters in a long session.</description>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>给长对话留出余量</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/leos-opencode-compaction/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/leos-opencode-compaction/</guid>
+      <description>压缩上下文，时机也很重要。</description>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>When two boxes almost touch</title>
+      <link>https://theleochai.github.io/leochai-website/notes/boxvisualizer-clearance/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/boxvisualizer-clearance/</guid>
+      <description>Adding a manual editor exposed a distinction between avoiding overlap and leaving enough room.</description>
+      <pubDate>Wed, 08 Apr 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>两个箱子之间还差多少</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/boxvisualizer-clearance/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/boxvisualizer-clearance/</guid>
+      <description>加入手动编辑功能后，判断箱子能不能放下，还得看间距是否足够。</description>
+      <pubDate>Wed, 08 Apr 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>The camera worked on its own</title>
+      <link>https://theleochai.github.io/leochai-website/notes/peak-bench/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/peak-bench/</guid>
+      <description>Getting a picture was only the first test on the ESP32-S3 module.</description>
+      <pubDate>Sun, 15 Feb 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>摄像头终于拍到了画面</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/peak-bench/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/peak-bench/</guid>
+      <description>在 ESP32-S3 模块上拍到照片，只完成了第一项测试。</description>
+      <pubDate>Sun, 15 Feb 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>A capture that tripped an assertion</title>
+      <link>https://theleochai.github.io/leochai-website/notes/chessengine-moves/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/chessengine-moves/</guid>
+      <description>A king capture exposed an assumption in the team’s move handling.</description>
+      <pubDate>Sun, 14 Dec 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>一次触发断言的吃子</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/chessengine-moves/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/chessengine-moves/</guid>
+      <description>一条涉及吃王的走法暴露了引擎处理走法时的一个假设。</description>
+      <pubDate>Sun, 14 Dec 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Discussing a recipe on a fixed page</title>
+      <link>https://theleochai.github.io/leochai-website/notes/recipe-collaboration-editor-demo-with-velt-document/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/recipe-collaboration-editor-demo-with-velt-document/</guid>
+      <description>The viewer gives a conversation a common reference point.</description>
+      <pubDate>Mon, 21 Jul 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>对着同一页食谱讨论</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/recipe-collaboration-editor-demo-with-velt-document/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/recipe-collaboration-editor-demo-with-velt-document/</guid>
+      <description>固定的文档让参与讨论的人有了共同的参照。</description>
+      <pubDate>Mon, 21 Jul 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>What the OCR notebooks needed</title>
+      <link>https://theleochai.github.io/leochai-website/notes/auto-tiktok-repost-notebooks/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/auto-tiktok-repost-notebooks/</guid>
+      <description>The upload captured experiments with different setup requirements.</description>
+      <pubDate>Wed, 16 Jul 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Finding the portal comes first</title>
+      <link>https://theleochai.github.io/leochai-website/notes/jobfinding-portals/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/jobfinding-portals/</guid>
+      <description>A keyword search needs a reliable list of places to look.</description>
+      <pubDate>Wed, 16 Jul 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Giving Python integers a width</title>
+      <link>https://theleochai.github.io/leochai-website/notes/mips-emulator-registers/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/mips-emulator-registers/</guid>
+      <description>The notebook uses a custom type to model a 32-bit register.</description>
+      <pubDate>Wed, 16 Jul 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>几套 OCR 工具各需要什么</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/auto-tiktok-repost-notebooks/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/auto-tiktok-repost-notebooks/</guid>
+      <description>这次上传记录了不同实验对运行环境的要求。</description>
+      <pubDate>Wed, 16 Jul 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>先找到招聘入口</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/jobfinding-portals/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/jobfinding-portals/</guid>
+      <description>按关键词查职位，得先知道去哪儿查。</description>
+      <pubDate>Wed, 16 Jul 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>给 Python 整数限定字长</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/mips-emulator-registers/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/mips-emulator-registers/</guid>
+      <description>笔记本用自定义类型模拟 32 位寄存器。</description>
+      <pubDate>Wed, 16 Jul 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Email verification across two clients</title>
+      <link>https://theleochai.github.io/leochai-website/notes/covrai-verification/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/covrai-verification/</guid>
+      <description>A signup change touched both the web app and the browser extension.</description>
+      <pubDate>Tue, 14 Jan 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>两端都要处理邮箱验证</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/covrai-verification/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/covrai-verification/</guid>
+      <description>注册流程改动时，网页和浏览器扩展都得跟着改。</description>
+      <pubDate>Tue, 14 Jan 2025 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Reading a posting in the extension</title>
+      <link>https://theleochai.github.io/leochai-website/notes/covrai-extraction/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/covrai-extraction/</guid>
+      <description>Job sites put the same information in different places.</description>
+      <pubDate>Sat, 07 Sep 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>在扩展里读懂招聘页面</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/covrai-extraction/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/covrai-extraction/</guid>
+      <description>同一类职位信息，在不同网站上可能放在完全不同的位置。</description>
+      <pubDate>Sat, 07 Sep 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>One expression, two implementations</title>
+      <link>https://theleochai.github.io/leochai-website/notes/circuit-expression-calculator-gates/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/circuit-expression-calculator-gates/</guid>
+      <description>A second implementation gave me another way to check the behaviour of a gate expression.</description>
+      <pubDate>Tue, 11 Jun 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>同一个表达式，两种实现</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/circuit-expression-calculator-gates/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/circuit-expression-calculator-gates/</guid>
+      <description>同一组输入可以用来对照两个版本的计算结果。</description>
+      <pubDate>Tue, 11 Jun 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Keeping a result in the chosen format</title>
+      <link>https://theleochai.github.io/leochai-website/notes/pyfloat-normalization/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/pyfloat-normalization/</guid>
+      <description>Normalization has to follow the same parameters as the operands.</description>
+      <pubDate>Tue, 28 May 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>让运算结果符合选定的格式</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/pyfloat-normalization/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/pyfloat-normalization/</guid>
+      <description>运算结果也得按输入时选定的参数做规格化。</description>
+      <pubDate>Tue, 28 May 2024 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>What runs in the hackathon archive?</title>
+      <link>https://theleochai.github.io/leochai-website/notes/f-hacks-archive/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/f-hacks-archive/</guid>
+      <description>The Python entry point shows how far the archived code goes.</description>
+      <pubDate>Sat, 20 Jun 2020 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>黑客松代码能运行到哪一步？</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/f-hacks-archive/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/f-hacks-archive/</guid>
+      <description>从 Python 入口文件可以看出这份代码做到了哪一步。</description>
+      <pubDate>Sat, 20 Jun 2020 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Anatomy of a Forge example</title>
+      <link>https://theleochai.github.io/leochai-website/notes/co-co-structure/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/co-co-structure/</guid>
+      <description>The two commits give a small example of how a mod project fits together.</description>
+      <pubDate>Fri, 10 Apr 2020 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>Forge 示例里有什么</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/co-co-structure/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/co-co-structure/</guid>
+      <description>两次提交留下了一个小例子，可以用来看模组项目的结构。</description>
+      <pubDate>Fri, 10 Apr 2020 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>One menu across the club site</title>
+      <link>https://theleochai.github.io/leochai-website/notes/film-club-navigation/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/film-club-navigation/</guid>
+      <description>The film club pages share their navigation through PHP.</description>
+      <pubDate>Thu, 05 Sep 2019 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>全站共用一份菜单</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/film-club-navigation/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/film-club-navigation/</guid>
+      <description>电影社的各个页面通过 PHP 共用导航。</description>
+      <pubDate>Thu, 05 Sep 2019 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Where the slideshow runs</title>
+      <link>https://theleochai.github.io/leochai-website/notes/compsci-pages/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/compsci-pages/</guid>
+      <description>The club site splits page assembly and interaction between PHP and JavaScript.</description>
+      <pubDate>Tue, 21 May 2019 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>图片在哪里轮播</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/compsci-pages/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/compsci-pages/</guid>
+      <description>网站把页面拼装和轮播交互分别交给 PHP 和 JavaScript。</description>
+      <pubDate>Tue, 21 May 2019 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="en">
+      <title>Reading a robot one sketch at a time</title>
+      <link>https://theleochai.github.io/leochai-website/notes/arduino-sketches/</link>
+      <guid>https://theleochai.github.io/leochai-website/notes/arduino-sketches/</guid>
+      <description>The archive separates individual sensor and motor experiments from the code that combines them.</description>
+      <pubDate>Wed, 07 Nov 2018 00:00:00 GMT</pubDate>
+    </item>
+    <item xml:lang="zh-Hans">
+      <title>从一段小程序看懂一个动作</title>
+      <link>https://theleochai.github.io/leochai-website/zh/notes/arduino-sketches/</link>
+      <guid>https://theleochai.github.io/leochai-website/zh/notes/arduino-sketches/</guid>
+      <description>从单独的传感器和电机实验，可以一路读到组合多项功能的代码。</description>
+      <pubDate>Wed, 07 Nov 2018 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

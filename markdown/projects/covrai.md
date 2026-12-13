@@ -1,0 +1,15 @@
+# Covr-AI
+
+A team-built cover letter generator that combines a job posting with résumé details and a document template.
+
+[Web version](https://theleochai.github.io/leochai-website/projects/covrai/)
+
+The job description is already open in the browser. Why type it in again? I worked on the Chromium extension that reads the posting and sends its details to our Python server. The server uses a language model to draft the letter from the job and résumé information, then applies a document template.
+
+## Getting a posting off the page
+
+Each job site lays out its pages differently. I revised how the extension recognized sites and extracted details, worked on text extraction on the server and kept the extension compatible as the request format changed. I also worked on the file download step.
+
+## Following an account across two interfaces
+
+The web app handled accounts and résumé screens. My work on signup and email verification spanned the website and the extension, including fixes to redirects and cookies. I also fixed formatting and user data initialization in the team’s supporting tools.
